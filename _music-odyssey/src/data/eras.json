@@ -1,0 +1,32 @@
+[
+  {
+    "id": "ancient-medieval", "roman": "I", "title": "The Ancient and Medieval Worlds", "shortTitle": "Ancient & Medieval",
+    "titleZh": "古代与中世纪", "dates": "Antiquity – c. 1400", "firstChapter": 1, "lastChapter": 6,
+    "summary": "从古希腊的音乐观念到中世纪圣咏与复调，循着口传、仪式与手抄谱，看见西方音乐早期的记录方式。"
+  },
+  {
+    "id": "renaissance", "roman": "II", "title": "The Renaissance", "shortTitle": "Renaissance",
+    "titleZh": "文艺复兴", "dates": "c. 1400 – 1600", "firstChapter": 7, "lastChapter": 12,
+    "summary": "在礼拜堂与宫廷之间，探索复调写作、宗教改革和音乐印刷如何改变作品的创作与传播。"
+  },
+  {
+    "id": "seventeenth-century", "roman": "III", "title": "The Seventeenth Century", "shortTitle": "17th Century",
+    "titleZh": "十七世纪", "dates": "c. 1600 – 1700", "firstChapter": 13, "lastChapter": 17,
+    "summary": "从通奏低音到歌剧舞台，听见音乐如何表现语言、角色与情感，并在欧洲各地形成不同传统。"
+  },
+  {
+    "id": "eighteenth-century", "roman": "IV", "title": "The Eighteenth Century", "shortTitle": "18th Century",
+    "titleZh": "十八世纪", "dates": "c. 1700 – 1800", "firstChapter": 18, "lastChapter": 23,
+    "summary": "从晚期巴洛克到古典风格，在公共音乐会、沙龙与歌剧院中考察新的听众和体裁。"
+  },
+  {
+    "id": "nineteenth-century", "roman": "V", "title": "The Nineteenth Century", "shortTitle": "19th Century",
+    "titleZh": "十九世纪", "dates": "c. 1800 – 1900", "firstChapter": 24, "lastChapter": 30,
+    "summary": "沿着艺术歌曲、管弦乐和歌剧的线索，观察亲密的个人表达如何与宏大的公共舞台并存。"
+  },
+  {
+    "id": "twentieth-century", "roman": "VI", "title": "The Twentieth Century and After", "shortTitle": "20th Century & After",
+    "titleZh": "二十世纪及以后", "dates": "c. 1900 – Today", "firstChapter": 31, "lastChapter": 39,
+    "summary": "穿过现代主义、爵士与战后实验，考察作曲家如何用新声音、新媒介与不同听觉传统拓展音乐的边界。"
+  }
+]

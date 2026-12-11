@@ -1,0 +1,65 @@
+[
+  { "id": 1, "eraId": "ancient-medieval", "title": "Music in Antiquity" },
+  { "id": 2, "eraId": "ancient-medieval", "title": "The Christian Church in the First Millennium" },
+  { "id": 3, "eraId": "ancient-medieval", "title": "Roman Liturgy and Chant" },
+  { "id": 4, "eraId": "ancient-medieval", "title": "Song and Dance Music to 1300" },
+  {
+    "id": 5, "eraId": "ancient-medieval", "title": "Polyphony through the Thirteenth Century",
+    "context": "在巴黎圣母院复调传统中，既有圣咏可以充当缓慢延展的低声部，上方声部则使用更活跃的节奏。听辨时先跟住低声部，再观察各声部怎样组织时间。",
+    "events": [{ "date": "c. 1200", "title": "Notre Dame polyphony", "note": "巴黎圣母院复调传统兴盛时期。" }]
+  },
+  { "id": 6, "eraId": "ancient-medieval", "title": "French and Italian Music in the Fourteenth Century" },
+  { "id": 7, "eraId": "renaissance", "title": "The Age of the Renaissance" },
+  {
+    "id": 8, "eraId": "renaissance", "title": "England and Burgundy in the Fifteenth Century",
+    "context": "十五世纪的宫廷与宗教机构为作曲家提供了跨地区工作的机会。Du Fay 为佛罗伦萨主教座堂奉献典礼创作的经文歌，可以联系作品结构与仪式场合来听。",
+    "events": [{ "date": "1436", "title": "Nuper rosarum flores", "note": "为佛罗伦萨主教座堂的奉献典礼创作。" }]
+  },
+  { "id": 9, "eraId": "renaissance", "title": "Franco-Flemish Composers, 1450–1520" },
+  { "id": 10, "eraId": "renaissance", "title": "Madrigal and Secular Song in the Sixteenth Century" },
+  { "id": 11, "eraId": "renaissance", "title": "Sacred Music in the Era of the Reformation" },
+  { "id": 12, "eraId": "renaissance", "title": "Instrumental Music in the Sixteenth Century" },
+  { "id": 13, "eraId": "seventeenth-century", "title": "New Styles in the Seventeenth Century" },
+  {
+    "id": 14, "eraId": "seventeenth-century", "title": "The Invention of Opera",
+    "context": "早期歌剧把有节奏的言语、器乐与舞台行动组织在同一部作品里。听 Monteverdi 的 L’Orfeo 时，可以留意宣叙性的段落与舞曲、合唱之间的转换。",
+    "events": [{ "date": "1607", "title": "L’Orfeo in Mantua", "note": "Monteverdi 的歌剧 L’Orfeo 在曼图亚演出。" }]
+  },
+  { "id": 15, "eraId": "seventeenth-century", "title": "Music for Chamber and Church in the Early Seventeenth Century" },
+  { "id": 16, "eraId": "seventeenth-century", "title": "France, England, Spain, and the New World in the Seventeenth Century" },
+  { "id": 17, "eraId": "seventeenth-century", "title": "Italy and Germany in the Late Seventeenth Century" },
+  { "id": 18, "eraId": "eighteenth-century", "title": "The Early Eighteenth Century in Italy and France" },
+  { "id": 19, "eraId": "eighteenth-century", "title": "German Composers of the Late Baroque" },
+  { "id": 20, "eraId": "eighteenth-century", "title": "Musical Taste and Style in the Enlightenment" },
+  { "id": 21, "eraId": "eighteenth-century", "title": "Opera and Vocal Music in the Early Classic Period" },
+  { "id": 22, "eraId": "eighteenth-century", "title": "Instrumental Music: Sonata, Symphony, and Concerto" },
+  {
+    "id": 23, "eraId": "eighteenth-century", "title": "Classic Music in the Late Eighteenth Century",
+    "context": "十八世纪晚期的器乐体裁能容纳多种写作传统。Mozart 的 K. 551 终乐章是一例：可以同时追踪大型段落的组织，以及几条主题在不同声部中的组合。",
+    "events": [{ "date": "1788", "title": "Mozart’s final symphonies", "note": "Mozart 完成最后三首交响曲，包括 K. 551。" }]
+  },
+  { "id": 24, "eraId": "nineteenth-century", "title": "Revolution and Change" },
+  {
+    "id": 25, "eraId": "nineteenth-century", "title": "The Romantic Generation: Song and Piano Music",
+    "context": "德语艺术歌曲把诗歌、歌唱与钢琴放进一个紧凑的体裁。以 Erlkönig 为例，钢琴持续的三连音和歌者的音区变化分别提示了哪些叙事信息？",
+    "events": [{ "date": "1815", "title": "Schubert composes Erlkönig", "note": "作品取材于 Goethe 的同名叙事诗。" }]
+  },
+  { "id": 26, "eraId": "nineteenth-century", "title": "Romanticism in Classic Forms: Orchestral, Chamber, and Choral Music" },
+  { "id": 27, "eraId": "nineteenth-century", "title": "Romantic Opera and Musical Theater" },
+  { "id": 28, "eraId": "nineteenth-century", "title": "Opera and Musical Theater in the Later Nineteenth Century" },
+  { "id": 29, "eraId": "nineteenth-century", "title": "Late Romanticism in Germany and Austria" },
+  { "id": 30, "eraId": "nineteenth-century", "title": "Diverging Traditions in the Later Nineteenth Century" },
+  { "id": 31, "eraId": "twentieth-century", "title": "The Early Twentieth Century" },
+  {
+    "id": 32, "eraId": "twentieth-century", "title": "Modernism and the Classical Tradition",
+    "context": "在 Le Sacre du printemps 中，反复的音型可以与不断变换的重音同时出现。听辨时可区分材料重复的周期与听觉上不规则的脉冲。",
+    "events": [{ "date": "1913", "title": "Le Sacre du printemps in Paris", "note": "Stravinsky 的芭蕾音乐随 Ballets Russes 的演出首演。" }]
+  },
+  { "id": 33, "eraId": "twentieth-century", "title": "Radical Modernists" },
+  { "id": 34, "eraId": "twentieth-century", "title": "Between the World Wars: Jazz and Popular Music" },
+  { "id": 35, "eraId": "twentieth-century", "title": "Between the World Wars: The Classical Tradition" },
+  { "id": 36, "eraId": "twentieth-century", "title": "Postwar Crosscurrents" },
+  { "id": 37, "eraId": "twentieth-century", "title": "The Avant-Garde" },
+  { "id": 38, "eraId": "twentieth-century", "title": "The Late Twentieth Century" },
+  { "id": 39, "eraId": "twentieth-century", "title": "The Twenty-First Century" }
+]

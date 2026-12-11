@@ -1,0 +1,17 @@
+{
+  "civilization": ["plainchant", "organum", "counterpoint"],
+  "timeline": {
+    "id": "order-three-works",
+    "items": [
+      { "workId": "erlkonig", "year": 1815 },
+      { "workId": "nuper", "year": 1436 },
+      { "workId": "orfeo", "year": 1607 }
+    ]
+  },
+  "detective": {
+    "id": "identify-early-opera",
+    "workId": "orfeo",
+    "clues": ["首演于十七世纪初的曼图亚。", "主人公借歌声和竖琴试图进入冥界。", "作曲家也以其牧歌闻名。"]
+  },
+  "cards": { "id": "recall-three-terms", "conceptIds": ["organum", "recitative", "ostinato"] }
+}

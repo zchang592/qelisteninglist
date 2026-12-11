@@ -1,0 +1,180 @@
+[data-era="ancient-medieval"] {
+  --era-bg: #ebe0c5;
+  --era-panel: #f6ecd4;
+  --era-ink: #2f271c;
+  --era-muted: #5e503e;
+  --era-line: #bcaa88;
+  --era-accent: #72502d;
+  --era-hover: #57391e;
+  --era-button-text: #fff4db;
+  --era-swatch: #65482e;
+  --era-card-ink: #523a27;
+  --era-font: 'Cormorant Garamond', Georgia, 'Songti SC', serif;
+  --era-thumb-position: 50% 41%;
+}
+[data-era="renaissance"] {
+  --era-bg: #e8eadc;
+  --era-panel: #f4f0e3;
+  --era-ink: #2b3d33;
+  --era-muted: #4b6154;
+  --era-line: #bac3ac;
+  --era-accent: #3e624e;
+  --era-hover: #2e4939;
+  --era-button-text: #fdfff3;
+  --era-swatch: #3f5749;
+  --era-card-ink: #365345;
+  --era-font: 'Cormorant Garamond', Georgia, 'Songti SC', serif;
+  --era-thumb-position: 50% 48%;
+}
+[data-era="seventeenth-century"] {
+  --era-bg: #271b1c;
+  --era-panel: #392528;
+  --era-ink: #faeddb;
+  --era-muted: #e1c8b7;
+  --era-line: #72504d;
+  --era-accent: #e6b978;
+  --era-hover: #f4cf97;
+  --era-button-text: #291a16;
+  --era-swatch: #7c3846;
+  --era-card-ink: #723746;
+  --era-font: 'Instrument Serif', Georgia, 'Songti SC', serif;
+  --era-thumb-position: 50% 55%;
+}
+[data-era="eighteenth-century"] {
+  --era-bg: #eef0ed;
+  --era-panel: #f7f6ee;
+  --era-ink: #334656;
+  --era-muted: #4b606d;
+  --era-line: #b7c2c5;
+  --era-accent: #3e6078;
+  --era-hover: #2d4c63;
+  --era-button-text: #fffdf6;
+  --era-swatch: #476175;
+  --era-card-ink: #3d586b;
+  --era-font: 'Instrument Serif', Georgia, 'Songti SC', serif;
+  --era-thumb-position: 50% 59%;
+}
+[data-era="nineteenth-century"] {
+  --era-bg: #27343c;
+  --era-panel: #33444a;
+  --era-ink: #f5ede0;
+  --era-muted: #d4ccc0;
+  --era-line: #647579;
+  --era-accent: #e3c5a6;
+  --era-hover: #f6d9b9;
+  --era-button-text: #2b363b;
+  --era-swatch: #3c5251;
+  --era-card-ink: #3b4f52;
+  --era-font: 'Cormorant Garamond', Georgia, 'Songti SC', serif;
+  --era-thumb-position: 50% 53%;
+}
+[data-era="twentieth-century"] {
+  --era-bg: #eeece3;
+  --era-panel: #faf8ef;
+  --era-ink: #202020;
+  --era-muted: #4f4b44;
+  --era-line: #b7afa2;
+  --era-accent: #a82f27;
+  --era-hover: #7f241e;
+  --era-button-text: #fff6e9;
+  --era-swatch: #334f95;
+  --era-card-ink: #2e2e2c;
+  --era-font: 'Space Grotesk Variable', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  --era-thumb-position: 50% 49%;
+}
+.era-card[data-era="seventeenth-century"] .era-index,
+.era-card[data-era="nineteenth-century"] .era-index,
+.atlas-era-group[data-era="seventeenth-century"] .atlas-era-thumb span,
+.atlas-era-group[data-era="nineteenth-century"] .atlas-era-thumb span { color: #fcf0e1; }
+
+.era-page[data-era="ancient-medieval"] .era-exhibit-art {
+  padding: 10px;
+  outline: 1px solid var(--line);
+  outline-offset: 5px;
+  border: 1px solid #a59470;
+}
+.era-page[data-era="ancient-medieval"] .era-exhibit-art img { aspect-ratio: 1.28; }
+.era-page[data-era="ancient-medieval"] .era-exhibit-figure { padding: 7px; }
+.era-page[data-era="ancient-medieval"] .era-exhibit-figure figcaption { padding-top: 12px; }
+
+.era-page[data-era="renaissance"] .era-exhibit { grid-template-columns: minmax(0, .83fr) minmax(0, 1fr); gap: clamp(20px, 6vw, 105px); }
+.era-page[data-era="renaissance"] .era-exhibit-figure { grid-column: 1; grid-row: 1; max-width: 470px; justify-self: center; }
+.era-page[data-era="renaissance"] .era-exhibit-copy { grid-column: 2; grid-row: 1; text-align: center; }
+.era-page[data-era="renaissance"] .era-exhibit-copy .eyebrow { justify-content: center; }
+.era-page[data-era="renaissance"] .era-summary { margin-inline: auto; }
+.era-page[data-era="renaissance"] .era-exhibit-art { padding: 10px; border: 1px solid #8b9c85; border-radius: 50% 50% 0 0 / 44% 44% 0 0; }
+.era-page[data-era="renaissance"] .era-exhibit-art img { aspect-ratio: 1.04; border-radius: inherit; }
+.era-page[data-era="renaissance"] .era-exhibit-figure figcaption { text-align: center; }
+
+.era-page[data-era="seventeenth-century"] .era-exhibit { grid-template-columns: 1fr; gap: 0; min-height: 475px; isolation: isolate; }
+.era-page[data-era="seventeenth-century"] .era-exhibit-copy { grid-area: 1 / 1; z-index: 1; max-width: min(54%, 620px); padding-block: 20px; }
+.era-page[data-era="seventeenth-century"] .era-exhibit h1 { font-style: italic; }
+.era-page[data-era="seventeenth-century"] .era-exhibit-figure { grid-area: 1 / 1; align-self: stretch; justify-self: end; width: 72%; position: relative; }
+.era-page[data-era="seventeenth-century"] .era-exhibit-art { height: 100%; }
+.era-page[data-era="seventeenth-century"] .era-exhibit-art::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, var(--paper) 0%, #271b1c30 45%, transparent 75%);
+}
+.era-page[data-era="seventeenth-century"] .era-exhibit-art img { height: 100%; min-height: 100%; }
+.era-page[data-era="seventeenth-century"] .era-exhibit-figure figcaption { position: absolute; bottom: 8px; right: 8px; background: var(--paper); padding: 4px 7px; }
+
+.era-page[data-era="eighteenth-century"] .era-exhibit { grid-template-columns: 1fr; gap: 20px; text-align: center; padding-block: 16px 31px; }
+.era-page[data-era="eighteenth-century"] .era-exhibit-copy .eyebrow { justify-content: center; }
+.era-page[data-era="eighteenth-century"] .era-exhibit h1 { font-size: clamp(3rem, 6.6vw, 6rem); letter-spacing: -.02em; }
+.era-page[data-era="eighteenth-century"] .era-summary { margin-inline: auto; }
+.era-page[data-era="eighteenth-century"] .era-exhibit-figure { width: min(100%, 680px); justify-self: center; }
+.era-page[data-era="eighteenth-century"] .era-exhibit-art { border-block: 1px solid #8398a4; padding-block: 7px; }
+.era-page[data-era="eighteenth-century"] .era-exhibit-art img { aspect-ratio: 2.6; }
+.era-page[data-era="eighteenth-century"] .era-exhibit-figure figcaption { text-align: center; }
+
+.era-page[data-era="nineteenth-century"] .era-exhibit {
+  grid-template-columns: 1fr;
+  gap: 0;
+  align-items: end;
+  padding-block: 0 24px;
+  isolation: isolate;
+}
+.era-page[data-era="nineteenth-century"] .era-exhibit-figure { grid-area: 1 / 1; position: relative; align-self: stretch; }
+.era-page[data-era="nineteenth-century"] .era-exhibit-art { height: 100%; background: #283943; }
+.era-page[data-era="nineteenth-century"] .era-exhibit-art img { height: 100%; min-height: 440px; aspect-ratio: 2.8; object-position: 50% 44%; }
+.era-page[data-era="nineteenth-century"] .era-exhibit-art::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(85deg, #192932f5 0%, #192932ab 38%, #19293204 81%);
+}
+.era-page[data-era="nineteenth-century"] .era-exhibit-figure figcaption { position: absolute; bottom: 8px; right: 8px; background: #283943; padding: 4px 7px; }
+.era-page[data-era="nineteenth-century"] .era-exhibit-copy { grid-area: 1 / 1; padding: clamp(20px, 4.3vw, 62px); max-width: 680px; z-index: 1; }
+.era-page[data-era="nineteenth-century"] .era-exhibit h1 { font-style: italic; }
+.era-page[data-era="nineteenth-century"] .era-summary { color: #f4e8dc; }
+
+.era-page[data-era="twentieth-century"] .era-exhibit { gap: clamp(18px, 3vw, 48px); }
+.era-page[data-era="twentieth-century"] .era-exhibit h1 {
+  font-size: clamp(2.9rem, 5.5vw, 6.05rem);
+  text-transform: uppercase;
+  font-weight: 700;
+  line-height: .93;
+  letter-spacing: -.079em;
+}
+.era-page[data-era="twentieth-century"] .era-exhibit-copy { border-top: 3px solid var(--ink); padding-top: 16px; }
+.era-page[data-era="twentieth-century"] .era-exhibit-figure { padding-right: 9px; }
+.era-page[data-era="twentieth-century"] .era-exhibit-art { border: 2px solid var(--ink); box-shadow: 8px 8px 0 #375eac; }
+.era-page[data-era="twentieth-century"] .era-exhibit-art img { aspect-ratio: 1.19; }
+.era-page[data-era="twentieth-century"] .era-exhibit-figure figcaption { padding-top: 13px; }
+.era-page[data-era="twentieth-century"] h2, .chapter-page[data-era="twentieth-century"] h1, .chapter-page[data-era="twentieth-century"] h2 { letter-spacing: -.05em; font-weight: 650; }
+
+@media (max-width: 690px) {
+  .era-page[data-era="renaissance"] .era-exhibit { grid-template-columns: 1fr; gap: 20px; }
+  .era-page[data-era="renaissance"] .era-exhibit-copy { grid-area: auto; }
+  .era-page[data-era="renaissance"] .era-exhibit-figure { grid-area: auto; max-width: 340px; }
+  .era-page[data-era="seventeenth-century"] .era-exhibit-copy, .era-page[data-era="seventeenth-century"] .era-exhibit-figure { grid-area: auto; width: 100%; max-width: none; }
+  .era-page[data-era="seventeenth-century"] .era-exhibit-copy { padding-block: 0 19px; }
+  .era-page[data-era="seventeenth-century"] .era-exhibit-art::after { display: none; }
+  .era-page[data-era="eighteenth-century"] .era-exhibit-art img { aspect-ratio: 1.85; }
+  .era-page[data-era="nineteenth-century"] .era-exhibit { align-items: end; }
+  .era-page[data-era="nineteenth-century"] .era-exhibit-art img { min-height: 410px; aspect-ratio: .94; }
+  .era-page[data-era="nineteenth-century"] .era-exhibit-art::after { background: linear-gradient(0deg, #192932 0%, #192932ae 52%, #19293225 100%); }
+  .era-page[data-era="nineteenth-century"] .era-exhibit-copy { padding-bottom: 38px; }
+}

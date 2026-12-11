@@ -52,6 +52,8 @@ Browser tests use `CHROME_PATH` if set, then a system Chromium, then Playwright'
 
 Push static files to `main`. In GitHub **Settings → Pages**, select **Deploy from a branch → main → /(root)**. The expected production URL is <https://zchang592.github.io/qelisteninglist/>. Run the database migrations separately in Supabase before expecting comments and replies to persist.
 
+Music Odyssey is published by the same Pages source at <https://zchang592.github.io/qelisteninglist/music-odyssey/>. Edit `_music-odyssey/` and regenerate the static `music-odyssey/` directory before pushing. See the [Music Odyssey deployment instructions](_music-odyssey/README.md#github-pages).
+
 ## Design and assets
 
 The redesign follows [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)'s `design-taste-frontend` guidance for typography, spacing, restrained motion, real platform icons, keyboard access, and browser verification. This is a working catalog app: period navigation and readable work rows take precedence over the skill's company-landing-page sections and full-screen effects.

@@ -1,0 +1,10 @@
+[
+  { "id": "plainchant", "title": "Plainchant", "kind": "Concept", "chapterIds": [3, 5], "note": "西方教会礼仪中的单声部圣咏传统；部分复调作品以既有圣咏为材料。" },
+  { "id": "organum", "title": "Organum", "kind": "Technique", "chapterIds": [5], "note": "在既有圣咏旋律上加入一个或多个声部的早期复调做法。" },
+  { "id": "isorhythm", "title": "Isorhythm", "kind": "Technique", "chapterIds": [6, 8], "note": "以重复的节奏型组织旋律，节奏型与音高序列可以有不同的周期。" },
+  { "id": "recitative", "title": "Recitative", "kind": "Technique", "chapterIds": [14, 21], "note": "通过接近言语的节奏和重音传达对白或推进情节。" },
+  { "id": "continuo", "title": "Basso continuo", "kind": "Concept", "chapterIds": [13, 14], "note": "在给定低音线上实现和声的伴奏实践。" },
+  { "id": "counterpoint", "title": "Counterpoint", "kind": "Technique", "chapterIds": [5, 9, 23], "note": "处理同时进行的多个声部，兼顾线条的独立性与结合效果。" },
+  { "id": "lied", "title": "Lied", "kind": "Concept", "chapterIds": [25], "note": "在音乐史语境中常指以德语诗歌为文本的艺术歌曲。" },
+  { "id": "ostinato", "title": "Ostinato", "kind": "Technique", "chapterIds": [32], "note": "在一段音乐中持续或反复出现的音型。" }
+]

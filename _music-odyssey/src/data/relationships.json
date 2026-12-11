@@ -1,0 +1,5 @@
+[
+  { "id": "chant-organum", "from": "plainchant", "to": "organum", "kind": "Source material", "note": "已有圣咏为特定 organum 提供既定的旋律线。" },
+  { "id": "organum-counterpoint", "from": "organum", "to": "counterpoint", "kind": "Related practice", "note": "早期复调实践提供了观察声部组合的例子。" },
+  { "id": "continuo-recitative", "from": "continuo", "to": "recitative", "kind": "Accompaniment", "note": "早期歌剧的宣叙段落经常以通奏低音伴奏。" }
+]

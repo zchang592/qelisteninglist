@@ -1,0 +1,8 @@
+[
+  { "id": "perotin", "title": "Pérotin", "dates": "fl. c. 1200", "chapterIds": [5], "note": "与巴黎圣母院复调传统及四声部 organum 相关。" },
+  { "id": "du-fay", "title": "Guillaume Du Fay", "dates": "c. 1397–1474", "chapterIds": [8], "note": "在多地教会与宫廷工作，创作弥撒、经文歌与世俗歌曲。" },
+  { "id": "monteverdi", "title": "Claudio Monteverdi", "dates": "1567–1643", "chapterIds": [14], "note": "以牧歌与歌剧连接十六、十七世纪的声乐传统。" },
+  { "id": "mozart", "title": "Wolfgang Amadeus Mozart", "dates": "1756–1791", "chapterIds": [23], "note": "以歌剧、协奏曲、交响曲与室内乐见长。" },
+  { "id": "schubert", "title": "Franz Schubert", "dates": "1797–1828", "chapterIds": [25], "note": "在艺术歌曲中赋予钢琴独立的叙事作用。" },
+  { "id": "stravinsky", "title": "Igor Stravinsky", "dates": "1882–1971", "chapterIds": [32], "note": "早期芭蕾音乐以鲜明的配器、重复音型和复杂重音著称。" }
+]

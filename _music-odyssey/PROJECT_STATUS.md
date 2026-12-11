@@ -1,0 +1,19 @@
+# Project Status
+
+## Phase 01
+
+- 首页已接通六时期时间轴、继续阅读与学习入口。
+- Explore 含六个时期与 39 章，支持快速筛选及搜索。六个展厅有独立主题，章节共用十个学习区域的模板。
+- Training Arena 含科技树关联预览、时间轴排序示例、线索揭示、记忆卡与已有盲听入口。
+- Daily Study 按设备日期推荐章节。My Progress 保存本机阅读位置和章节收藏，其余区域展示空状态。
+- Listening Archive、聆听室和盲听测试由 QE Listening List 提供，两个站点通过导航入口互相跳转。
+- 类型检查与生产构建已通过。已在本地浏览器验证时期导航、章节筛选、收藏、移动菜单与训练入口。
+- 复用 `zchang592/qelisteninglist` 的 `main` 根目录发布设置，从 `_music-odyssey/` 构建到 `music-odyssey/`。正式地址为 <https://zchang592.github.io/qelisteninglist/music-odyssey/>。
+
+## 下一阶段
+
+1. Phase 02 完成游戏机制与基础学习记录。
+2. Phase 03 建立知识数据库、后台与批量导入。
+3. Phase 04 导入正式教材资料。
+4. Phase 05 接入现有 Supabase 账号、跨设备同步与 PWA。
+5. Phase 06 深度整合曲库、乐谱辨认与模拟考试。

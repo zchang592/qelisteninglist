@@ -1,0 +1,39 @@
+# Music Odyssey
+
+*A Journey Through Western Music History*
+
+面向作曲博士 QE 复习的西方音乐史学习网站。六个展厅与 39 章导航按照 Burkholder、Grout、Palisca 的 *A History of Western Music*（第 10 版，2019）编排。Phase 01 提供页面、导航和少量练习示例。
+
+## 本地运行
+
+需要 Node.js 22.12+ 和 npm。
+
+```sh
+npm ci
+npm run dev
+```
+
+访问 Vite 显示的 `/qelisteninglist/music-odyssey/` 地址。用 `npm run build` 做类型检查并生成本地 `dist/`。用 `npm run preview` 预览本地构建。
+
+## GitHub Pages
+
+使用 `zchang592/qelisteninglist` 的现有 GitHub Pages 设置，发布来源为 `main` 的根目录。Music Odyssey 地址为 <https://zchang592.github.io/qelisteninglist/music-odyssey/>。章节使用 `#/chapters/14` 形式的哈希路由。
+
+从本目录运行 `npm ci` 和 `npm run build:pages`，将生成的文件更新到仓库根目录下的 `music-odyssey/`。该命令会清理旧构建文件，再写入新产物。提交源码和构建产物并推送 `main`，由现有 Pages 机制发布。以下划线开头的源码目录由 Pages 的 Jekyll 构建排除。
+
+## 目录
+
+| 位置 | 内容 |
+| --- | --- |
+| `src/pages/`、`src/components/` | 页面和可复用组件 |
+| `src/styles/` | 基础设计变量、时期主题及响应式布局 |
+| `src/data/` | 可导入的 JSON 章节、人物、作品、概念、关系与练习示例 |
+| `src/lib/listening.ts` | QE 曲库、聆听室、盲听的链接和曲目 ID 适配 |
+| `src/lib/study.tsx` | 浏览器内最近阅读与章节收藏 |
+| `public/art/`、`public/licenses/` | WebP 插图与字体许可 |
+
+## 视觉素材
+
+`public/art/` 中的歌剧院与六个历史时期插图由 OpenAI ImageGen 为本项目生成，依据时期风格创作。随项目部署的 WebP 已裁切压缩。图像是示意插图，手抄谱也仅用于表现视觉风格。站点标志及图标为项目绘制的 SVG。Instrument Serif、Cormorant Garamond、DM Sans 与 Space Grotesk 由 Fontsource 分发，使用 SIL Open Font License 1.1，许可位于 [public/licenses](public/licenses/)。
+
+聆听由 [QE Listening List](https://zchang592.github.io/qelisteninglist/) 提供，两个站点可互相跳转。Music Odyssey 的部署产物不含教材或音频文件。
