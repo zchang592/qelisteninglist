@@ -34,6 +34,6 @@ npm run dev
 
 ## 视觉素材
 
-`public/art/` 中的歌剧院与六个历史时期插图由 OpenAI ImageGen 为本项目生成，依据时期风格创作。随项目部署的 WebP 已裁切压缩。图像是示意插图，手抄谱也仅用于表现视觉风格。站点标志及图标为项目绘制的 SVG。Instrument Serif、Cormorant Garamond、DM Sans 与 Space Grotesk 由 Fontsource 分发，使用 SIL Open Font License 1.1，许可位于 [public/licenses](public/licenses/)。
+`public/art/` 中的歌剧院与六个历史时期插图由 OpenAI ImageGen 为本项目生成，依据时期风格创作。随项目部署的 WebP 已裁切压缩。图像是示意插图，手抄谱也仅用于表现视觉风格。站点标志及图标为项目绘制的 SVG。Inter 由 Fontsource 分发，使用 SIL Open Font License 1.1，许可位于 [public/licenses](public/licenses/)。
 
 聆听由 [QE Listening List](https://zchang592.github.io/qelisteninglist/) 提供，两个站点可互相跳转。Music Odyssey 的部署产物不含教材或音频文件。

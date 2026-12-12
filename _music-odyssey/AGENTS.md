@@ -9,8 +9,8 @@
 ## 设计与代码
 
 - React、TypeScript、Vite、HashRouter。GitHub Pages 同时依赖 Vite 的 `/qelisteninglist/music-odyssey/` 基路径和哈希路由。
-- 全站基础色、字距、间距、控件写在 `src/styles/base.css`。六个时期的颜色、字体及展厅构图集中在 `src/styles/themes.css`，封面描述集中在 `src/lib/art.ts`。
-- 延续展览式构图、编辑排版与留白。历史时期可有不同字体、图像框法及气氛，共用一致的操作逻辑。
+- 全站基础色、字距、间距、控件写在 `src/styles/base.css`。六个时期的颜色及展厅构图集中在 `src/styles/themes.css`，封面描述集中在 `src/lib/art.ts`。
+- 延续展览式构图、编辑排版与留白。全站统一 Inter 与系统中文无衬线字体，标题 500–600 字重。使用现代极简排版，以图像构图与色彩区分展厅。
 - 选用公共领域、开放授权或原创素材，发布前压缩并在 README 记录出处及许可。教材、音频或乐谱的全文与资源须有明确授权。
 - 内容存放在 `src/data/*.json`。保留已分配的 ID，用章节 ID 和记录 ID 建立关联。扩充内容时优先更新数据文件和必要的数据校验。
 - 练习读取通用知识记录。新增机制时将规则与页面渲染分开。网站运行无需 AI API。

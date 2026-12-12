@@ -10,6 +10,10 @@
 - 类型检查与生产构建已通过。已在本地浏览器验证时期导航、章节筛选、收藏、移动菜单与训练入口。
 - 复用 `zchang592/qelisteninglist` 的 `main` 根目录发布设置，从 `_music-odyssey/` 构建到 `music-odyssey/`。正式地址为 <https://zchang592.github.io/qelisteninglist/music-odyssey/>。
 
+## Phase 01 Refine
+
+统一本地 Inter 字体、标题层级及触屏控件，沿用六个展厅的画作、构图和色彩。
+
 ## 下一阶段
 
 1. Phase 02 完成游戏机制与基础学习记录。
