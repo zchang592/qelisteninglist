@@ -1,8 +1,0 @@
-[
-  { "id": "viderunt", "title": "Viderunt omnes", "composerId": "perotin", "dates": "c. 1200", "chapterIds": [5], "note": "四声部设置。聆听时可辨认缓慢延展的圣咏低声部。" },
-  { "id": "nuper", "title": "Nuper rosarum flores", "composerId": "du-fay", "dates": "1436", "chapterIds": [8], "note": "为佛罗伦萨主教座堂奉献典礼而作的等节奏经文歌。" },
-  { "id": "orfeo", "title": "L’Orfeo", "composerId": "monteverdi", "dates": "1607", "chapterIds": [14], "qeWorkId": 12, "note": "听序曲的仪式感，及戏剧不同场面中的人声与器乐对照。" },
-  { "id": "jupiter", "title": "Symphony No. 41 in C major, K. 551", "composerId": "mozart", "dates": "1788", "chapterIds": [23], "note": "终乐章将对位写作纳入古典交响曲的结构。" },
-  { "id": "erlkonig", "title": "Erlkönig, D. 328", "composerId": "schubert", "dates": "1815", "chapterIds": [25], "note": "同一位歌者通过音区与语气区分叙述者和角色。" },
-  { "id": "sacre", "title": "Le Sacre du printemps", "composerId": "stravinsky", "dates": "1913", "chapterIds": [32], "note": "听重复和弦中的重音变化，以及乐器音色如何强化节奏。" }
-]

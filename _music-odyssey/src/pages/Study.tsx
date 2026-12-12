@@ -1,6 +1,7 @@
+import { StudyStats, Daily } from '../components/Records';
 import { Link } from 'react-router-dom';
 import { EmptyState, ExternalLink, PageIntro, TextLink, useTitle } from '../components/Elements';
-import { Icon, type IconName } from '../components/Icon';
+import { Icon } from '../components/Icon';
 import { chapterAt, chapterNumber, chapterPath, chapters, eras, eraPath } from '../data';
 import { artUrl, eraArt } from '../lib/art';
 import { listening } from '../lib/listening';
@@ -15,7 +16,8 @@ export function DailyStudy() {
   const date = new Intl.DateTimeFormat('en-GB', { dateStyle: 'long' }).format(today);
 
   return <div className="container simple-page">
-    <PageIntro label={date} title="Daily Study" description="从今天推荐的章节开始复习。"/>
+    <PageIntro label={date} title="Daily Study" description="按到期时间与风险安排回忆、年代和听辨。"/>
+    <Daily/>
     <article className="daily-feature" data-era={era.id}>
       <img {...eraArt(era)} width={512} height={512}/>
       <div className="daily-feature-copy">
@@ -28,13 +30,6 @@ export function DailyStudy() {
   </div>;
 }
 
-const later: { title: string; text: string; icon: IconName }[] = [
-  { title: 'Chapter Progress', text: '完成章节的记录将在学习进度功能上线后显示。', icon: 'book' },
-  { title: 'Knowledge Mastery', text: '知识点掌握情况将根据练习记录汇总。', icon: 'progress' },
-  { title: 'Review Mistakes', text: '训练中的错题将在这里集中回顾。', icon: 'cards' },
-  { title: 'Spaced Review', text: '复习计划将在记忆卡记录可用后生成。', icon: 'clock' },
-];
-
 export function Progress() {
   useTitle('My Progress');
   const { lastChapterId, bookmarkedIds, toggleBookmark } = useStudy();
@@ -42,7 +37,7 @@ export function Progress() {
   const bookmarks = chapters.filter((chapter) => bookmarkedIds.includes(chapter.id));
 
   return <div className="container simple-page">
-    <PageIntro label="个人学习中心" title="My Progress" description="阅读位置和收藏保存在当前浏览器。"/>
+    <PageIntro label="个人学习中心" title="My Progress" description="学习记录仅保存在当前浏览器，尚未跨设备同步。外站听辨记录单独保存。"/>
     <div className="progress-library">
       <section aria-labelledby="recent-title">
         <h2 id="recent-title" lang="en">Continue Your Journey</h2>
@@ -66,13 +61,7 @@ export function Progress() {
         </ul> : <EmptyState>收藏章节后，可在这里快速打开。</EmptyState>}
       </section>
     </div>
-    <div className="progress-placeholders">
-      {later.map((item) => <section key={item.title}>
-        <Icon name={item.icon} size={23}/>
-        <h2 lang="en">{item.title}</h2>
-        <p>{item.text}</p>
-      </section>)}
-    </div>
+    <StudyStats/>
   </div>;
 }
 

@@ -1,10 +1,7 @@
 import eraRecords from './eras.json';
 import chapterRecords from './chapters.json';
-import composerRecords from './composers.json';
-import workRecords from './works.json';
-import conceptRecords from './concepts.json';
-import relationshipRecords from './relationships.json';
-import questionRecords from './questions.json';
+import demo from './demo.json';
+import { packSchema, type Knowledge, type Pack } from './model';
 
 export interface Era {
   id: string;
@@ -38,48 +35,31 @@ export interface Chapter {
   references?: Reference[];
 }
 
-interface KnowledgeEntry {
-  id: string;
-  title: string;
-  note: string;
-  chapterIds: number[];
-  references?: Reference[];
-}
-
-export interface Composer extends KnowledgeEntry {
-  dates: string;
-}
-
-export interface Work extends KnowledgeEntry {
-  composerId: string;
-  dates: string;
-  qeWorkId?: number;
-  nawmNumber?: string;
-}
-
-export interface Concept extends KnowledgeEntry {
-  kind: 'Technique' | 'Concept';
-}
-
-export interface Relationship {
-  id: string;
-  from: string;
-  to: string;
-  kind: string;
-  note: string;
-}
-
+export const library: Pack = packSchema.parse(demo);
 export const eras: Era[] = eraRecords;
-export const chapters: Chapter[] = chapterRecords;
-export const composers: Composer[] = composerRecords;
-export const works: Work[] = workRecords;
-export const concepts: Concept[] = conceptRecords.map((entry) => ({
-  ...entry,
-  kind: entry.kind === 'Technique' ? 'Technique' : 'Concept',
+export const knowledge = library.knowledge;
+export const composers = knowledge.filter(item => item.type === 'Composer');
+export const concepts = knowledge.filter(item => ['Genre','Technique','Concept'].includes(item.type))
+  .map(item => ({ ...item, kind: item.type === 'Technique' ? 'Technique' : 'Concept' }));
+export const works = knowledge.filter(item => item.type === 'Work').map(item => {
+  const links = library.listening_links.filter(link => link.workId === item.id && link.mapping === 'confirmed');
+  return { ...item, qeWorkId: links.find(link => link.catalog === 'qe')?.catalogId,
+    nawmNumber: links.find(link => link.catalog === 'nawm8')?.catalogId };
+});
+export type Work = typeof works[number];
+export const relationships = library.relationships;
+export const chapters: Chapter[] = chapterRecords.map(chapter => ({
+  ...chapter,
+  ...library.chapters.find(record => record.id === chapter.id),
+  events: knowledge.filter(item => item.type === 'Event' && item.chapterIds.includes(chapter.id))
+    .map(item => ({ date: item.dates ?? '待确认', title: item.title, note: item.note })),
 }));
-export const relationships: Relationship[] = relationshipRecords;
-export const questions = questionRecords;
-
+export function node(id: string): Knowledge {
+  return knowledge.find(item => item.id === id)!;
+}
+export function demonstration(entry: Pick<Knowledge,'refs'>) {
+  return entry.refs.some(ref => ref.sourceId === 'demo');
+}
 export function chaptersIn(era: Era) {
   return chapters.filter((chapter) => chapter.eraId === era.id);
 }

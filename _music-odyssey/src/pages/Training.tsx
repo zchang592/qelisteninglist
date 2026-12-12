@@ -1,8 +1,12 @@
 import { useState } from 'react';
-import { Link, useParams } from 'react-router-dom';
+import { Link, useParams, useSearchParams } from 'react-router-dom';
 import { ExternalLink, NotFound, PageIntro, useTitle } from '../components/Elements';
 import { Icon, type IconName } from '../components/Icon';
-import { chapterPath, composers, concepts, questions, relationships, works } from '../data';
+import { chapters, eras, knowledge, demonstration } from '../data';
+import { ordered, tasks, dates, progressKey, rank } from '../lib/practice';
+import { Graph } from '../components/Graph';
+import { Session, timelineRounds, type Exercise } from '../components/Practice';
+import { useStudy } from '../lib/study';
 import { artUrl } from '../lib/art';
 import { listening } from '../lib/listening';
 
@@ -54,129 +58,13 @@ export function Training() {
   </>;
 }
 
-function Civilization() {
-  const ids = questions.civilization;
-  const [selected, setSelected] = useState(ids[0]);
-  const entry = concepts.find((concept) => concept.id === selected)!;
-  const edges = relationships.filter((edge) =>
-    ids.includes(edge.from) && ids.includes(edge.to) && (edge.from === selected || edge.to === selected));
-  return <>
-    <div className="civilization-tree" aria-label="音乐技法节点">
-      {ids.map((id) => <button type="button" key={id} aria-pressed={id === selected}
-        onClick={() => setSelected(id)}>
-        <span><Icon name="network" size={23}/></span>
-        {concepts.find((concept) => concept.id === id)?.title}
-      </button>)}
-    </div>
-    <div className="practice-result" aria-live="polite">
-      <h2 lang="en">{entry.title}</h2>
-      <p>{entry.note}</p>
-      {edges.map((edge) => <p key={edge.id}>{edge.note}</p>)}
-      <Link to={chapterPath(entry.chapterIds[0])} className="text-link">View related chapter<Icon name="right" size={17}/></Link>
-    </div>
-  </>;
-}
-
-function TimelineChallenge() {
-  const [items, setItems] = useState(questions.timeline.items);
-  const [revealed, setRevealed] = useState(false);
-  const byYear = [...questions.timeline.items].sort((a, b) => a.year - b.year);
-
-  function move(index: number, step: number) {
-    const next = [...items];
-    [next[index], next[index + step]] = [next[index + step], next[index]];
-    setItems(next);
-    setRevealed(false);
-  }
-
-  return <>
-    <p className="practice-instruction">用上下箭头将作品按创作年代从早到晚排列。</p>
-    <ol className="reorder-list">
-      {items.map((item, index) => {
-        const title = works.find((work) => work.id === item.workId)?.title;
-        return <li key={item.workId}>
-          <span className="eyebrow">{index + 1}</span><span lang="en">{title}</span>
-          <div>
-            <button type="button" className="icon-button" aria-label={'上移 ' + title} disabled={index === 0}
-              onClick={() => move(index, -1)}><Icon name="up" size={18}/></button>
-            <button type="button" className="icon-button" aria-label={'下移 ' + title} disabled={index === items.length - 1}
-              onClick={() => move(index, 1)}><Icon name="down" size={18}/></button>
-          </div>
-        </li>;
-      })}
-    </ol>
-    <button type="button" className="button button-outline" aria-expanded={revealed}
-      onClick={() => setRevealed(!revealed)}>{revealed ? 'Hide timeline' : 'Reveal timeline'}</button>
-    {revealed && <div className="practice-result" aria-live="polite">
-      <h2 lang="en">Chronological order</h2>
-      <ol className="answer-timeline">{byYear.map((item) => <li key={item.workId}>
-        <b>{item.year}</b> {works.find((work) => work.id === item.workId)?.title}
-      </li>)}</ol>
-    </div>}
-  </>;
-}
-
-function Detective() {
-  const { clues, workId } = questions.detective;
-  const [visible, setVisible] = useState(1);
-  const [answerOpen, setAnswerOpen] = useState(false);
-  const work = works.find((entry) => entry.id === workId)!;
-  const composer = composers.find((entry) => entry.id === work.composerId);
-  return <>
-    <ol className="clue-list" aria-live="polite">
-      {clues.slice(0, visible).map((clue, index) => <li key={clue}><span className="eyebrow">CLUE {index + 1}</span><p>{clue}</p></li>)}
-    </ol>
-    <div className="practice-actions">
-      {visible < clues.length && <button type="button" className="button button-outline" onClick={() => setVisible(visible + 1)}>
-        Next clue<Icon name="right" size={17}/>
-      </button>}
-      <button type="button" className="button" aria-expanded={answerOpen} onClick={() => setAnswerOpen(!answerOpen)}>
-        {answerOpen ? 'Hide answer' : 'Reveal answer'}
-      </button>
-    </div>
-    {answerOpen && <div className="practice-result" aria-live="polite">
-      <h2 lang="en">{work.title}</h2>
-      <p lang="en">{composer?.title} · {work.dates}</p>
-      <Link to={chapterPath(work.chapterIds[0])} className="text-link">View related chapter<Icon name="right" size={17}/></Link>
-    </div>}
-  </>;
-}
-
-function MemoryCards() {
-  const [index, setIndex] = useState(0);
-  const [flipped, setFlipped] = useState(false);
-  const cards = questions.cards.conceptIds;
-  const entry = concepts.find((concept) => concept.id === cards[index])!;
-  return <>
-    <button type="button" className="memory-card" aria-pressed={flipped} onClick={() => setFlipped(!flipped)}>
-      <span className="eyebrow" lang="en">{flipped ? 'DEFINITION' : 'TERM'} · {index + 1} / {cards.length}</span>
-      <strong lang="en">{entry.title}</strong>
-      {flipped && <span className="memory-definition">{entry.note}</span>}
-      <span className="memory-instruction">{flipped ? 'Flip to term' : 'Flip to definition'} <Icon name="cards" size={18}/></span>
-    </button>
-    <div className="practice-actions">
-      <button type="button" className="button button-outline" onClick={() => {
-        setIndex((index + 1) % cards.length);
-        setFlipped(false);
-      }}>Next card<Icon name="right" size={17}/></button>
-    </div>
-  </>;
-}
-
-const previews = {
-  civilization: Civilization,
-  timeline: TimelineChallenge,
-  detective: Detective,
-  memory: MemoryCards,
-};
-
 function TrainingRoom({ mode }: { mode: Mode }) {
   useTitle(mode.title);
-  const Preview = mode.id === 'listening' ? null : previews[mode.id];
+  const listeningMode = mode.id === 'listening';
   return <div className={'container practice-page mode-' + mode.id}>
     <Link to="/training" className="back-link"><Icon name="left" size={17}/>Training Arena</Link>
-    <PageIntro label={Preview ? '练习示例' : 'QE 盲听测试'} title={mode.title} description={mode.description}/>
-    {Preview ? <div className="practice-board"><Preview/></div> : <div className="practice-board practice-listening">
+    <PageIntro label={listeningMode ? 'QE 盲听测试' : '主动回忆'} title={mode.title} description={mode.description}/>
+    {!listeningMode ? <TrainingSetup key={location.hash} mode={mode}/> : <div className="practice-board practice-listening">
       <div>
         <h2 lang="en">Blind Listening Quiz</h2>
         <p>打开 QE Listening List，选择练习范围并开始盲听。</p>
@@ -191,4 +79,84 @@ export function TrainingMode() {
   const { modeId } = useParams();
   const mode = modes.find((entry) => entry.id === modeId);
   return mode ? <TrainingRoom key={mode.id} mode={mode}/> : <NotFound/>;
+}
+
+function TrainingSetup({ mode }: { mode: Mode }) {
+  const [params] = useSearchParams();
+  const retry = params.get('retry');
+  const target = params.get('node');
+  const [era,setEra] = useState('');
+  const [chapter,setChapter] = useState(params.get('chapter') ?? '');
+  const [level,setLevel] = useState('');
+  const [kind,setKind] = useState('composition');
+  const [count,setCount] = useState(5);
+  const [session,setSession] = useState<Exercise[]>();
+  const [empty,setEmpty] = useState(false);
+  const {stats} = useStudy();
+  const graph = mode.id === 'civilization';
+  const pool = knowledge.filter(n => (!era || n.eraIds.includes(era)) &&
+    (!chapter || n.chapterIds.includes(Number(chapter))) && (!level || mode.id!=='timeline' || n.difficulty===Number(level)));
+  function start() {
+    const queue: Exercise[] = [];
+    const game = mode.id;
+    if (game==='timeline') queue.push(...timelineRounds(pool,kind,count));
+    if (game==='memory' || game==='detective') {
+      const candidates = tasks.filter(q => (!target || q.ids.includes(target)) &&
+        (!level || q.difficulty===Number(level)) && (game==='detective' ? !!q.clues : !q.clues) &&
+        q.ids.some(id => pool.some(n => n.id===id)));
+      const byRisk = ordered(candidates,stats.items);
+      if (params.has('review')) {
+        byRisk.sort((a,b) => {
+          const score = (id: string) => rank(stats.nodes.get(progressKey(knowledge.find(n=>n.id===id)!)));
+          return Math.min(...a.ids.map(score))-Math.min(...b.ids.map(score));
+        });
+      }
+      queue.push(...byRisk.slice(0,count).map(task => ({ game,task })));
+    }
+    if (retry) {
+      queue.length=0;
+      if (game==='timeline') {
+        const [kind,...ids]=retry.split('/');
+        const items=knowledge.filter(n=>ids.includes(n.id));
+        queue.push(...timelineRounds(items,kind,1));
+      } else if (game==='memory' || game==='detective') {
+        const task=tasks.find(q=>q.id===retry);
+        if (task) queue.push({game,task});
+      }
+    }
+    setEmpty(!queue.length);
+    if (queue.length) setSession(queue);
+  }
+  return <div className="practice-board">
+    {session ? <Session initial={session} onExit={() => setSession(undefined)}/> : <>
+      {pool.some(demonstration) && <p className="notice">演示数据单独标记，练习记录仅存本机。</p>}
+      {retry && <p>重练上次题目 · <Link className="text-link" to={'/training/'+mode.id}>切换到自由练习</Link></p>}
+      {target && !graph && <p>专项训练 · {knowledge.find(n=>n.id===target)?.title}
+        <Link className="text-link" to={'/training/'+mode.id}>全部知识</Link></p>}
+      {!retry && <div className="controls">
+        <label>时期<select value={era} onChange={e=>{ setEra(e.target.value); setChapter(''); }}>
+          <option value="">全部时期</option>
+          {eras.map(n=><option key={n.id} value={n.id}>{n.shortTitle}</option>)}
+        </select></label>
+        <label>章节<select value={chapter} onChange={e=>setChapter(e.target.value)}>
+          <option value="">全部章节</option>
+          {chapters.filter(n=>!era || n.eraId===era).map(n=><option key={n.id} value={n.id}>{n.id} · {n.title}</option>)}
+        </select></label>
+        {!graph && <>
+          <label>难度<select value={level} onChange={e=>setLevel(e.target.value)}>
+            <option value="">全部难度</option><option value="1">基础</option><option value="2">进阶</option><option value="3">挑战</option>
+          </select></label>
+          <label>最多题量<select value={count} onChange={e=>setCount(Number(e.target.value))}>
+            {[1,3,5,10,20].map(n=><option key={n}>{n}</option>)}
+          </select></label>
+        </>}
+        {mode.id==='timeline' && <label>题型<select value={kind} onChange={e=>setKind(e.target.value)}>
+          {Object.entries(dates).filter(([id])=>id!=='death').map(([id,title])=><option key={id} value={id}>{title}排序</option>)}
+          <option value="era">时期归属</option><option value="place">放置历史事件</option>
+        </select></label>}
+      </div>}
+      {graph ? <Graph pool={pool} eras={eras} initial={target ?? ''}/> : <button className="button" onClick={start}>开始练习 →</button>}
+      {empty && <p role="status">此范围内没有足够的可用资料，请更换筛选条件。</p>}
+    </>}
+  </div>;
 }

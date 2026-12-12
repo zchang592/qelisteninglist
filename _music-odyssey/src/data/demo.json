@@ -1,0 +1,1029 @@
+{
+  "schema_version": "1.0",
+  "package_id": "demo-v1",
+  "sources": [
+    {
+      "id": "demo",
+      "type": "demo",
+      "title": "Music Odyssey · 机制演示（待教材核对）",
+      "status": "published",
+      "visibility": "public"
+    }
+  ],
+  "chapters": [
+    {
+      "id": 5,
+      "context": "在巴黎圣母院复调传统中，既有圣咏可以充当缓慢延展的低声部，上方声部则使用更活跃的节奏。听辨时先跟住低声部，再观察各声部怎样组织时间。",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "demo",
+          "chapter": "5"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "context": "十五世纪的宫廷与宗教机构为作曲家提供了跨地区工作的机会。Du Fay 为佛罗伦萨主教座堂奉献典礼创作的经文歌，可以联系作品结构与仪式场合来听。",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "demo",
+          "chapter": "8"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "context": "早期歌剧把有节奏的言语、器乐与舞台行动组织在同一部作品里。听 Monteverdi 的 L’Orfeo 时，可以留意宣叙性的段落与舞曲、合唱之间的转换。",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "demo",
+          "chapter": "14"
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "context": "十八世纪晚期的器乐体裁能容纳多种写作传统。Mozart 的 K. 551 终乐章是一例：可以同时追踪大型段落的组织，以及几条主题在不同声部中的组合。",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "demo",
+          "chapter": "23"
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "context": "德语艺术歌曲把诗歌、歌唱与钢琴放进一个紧凑的体裁。以 Erlkönig 为例，钢琴持续的三连音和歌者的音区变化分别提示了哪些叙事信息？",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "demo",
+          "chapter": "25"
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "context": "在 Le Sacre du printemps 中，反复的音型可以与不断变换的重音同时出现。听辨时可区分材料重复的周期与听觉上不规则的脉冲。",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "demo",
+          "chapter": "32"
+        }
+      ]
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "perotin",
+      "title": "Pérotin",
+      "dates": "fl. c. 1200",
+      "chapterIds": [
+        5
+      ],
+      "note": "与巴黎圣母院复调传统及四声部 organum 相关。",
+      "titleZh": "佩罗坦",
+      "aliases": [
+        "Pérotin"
+      ],
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "demo",
+          "chapter": "5"
+        }
+      ],
+      "type": "Composer",
+      "eraIds": [
+        "ancient-medieval"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "du-fay",
+      "title": "Guillaume Du Fay",
+      "dates": "c. 1397–1474",
+      "chapterIds": [
+        8
+      ],
+      "note": "在多地教会与宫廷工作，创作弥撒、经文歌与世俗歌曲。",
+      "titleZh": "杜费",
+      "aliases": [
+        "Du Fay",
+        "Dufay",
+        "迪费"
+      ],
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "demo",
+          "chapter": "8"
+        }
+      ],
+      "type": "Composer",
+      "eraIds": [
+        "renaissance"
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "monteverdi",
+      "title": "Claudio Monteverdi",
+      "dates": "1567–1643",
+      "chapterIds": [
+        14
+      ],
+      "note": "以牧歌与歌剧连接十六、十七世纪的声乐传统。",
+      "titleZh": "蒙特威尔第",
+      "aliases": [
+        "Monteverdi"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1567,
+        "kind": "birth"
+      },
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "demo",
+          "chapter": "14"
+        }
+      ],
+      "type": "Composer",
+      "eraIds": [
+        "seventeenth-century"
+      ],
+      "difficulty": 1,
+      "clues": [
+        "他的创作横跨两个世纪，作品涉及多声部世俗声乐。",
+        "他把新的独唱语言与舞曲、合唱结合在一部曼图亚舞台作品中。",
+        "L’Orfeo 的作曲家。"
+      ]
+    },
+    {
+      "id": "mozart",
+      "title": "Wolfgang Amadeus Mozart",
+      "dates": "1756–1791",
+      "chapterIds": [
+        23
+      ],
+      "note": "以歌剧、协奏曲、交响曲与室内乐见长。",
+      "titleZh": "莫扎特",
+      "aliases": [
+        "Mozart"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1756,
+        "kind": "birth"
+      },
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "demo",
+          "chapter": "23"
+        }
+      ],
+      "type": "Composer",
+      "eraIds": [
+        "eighteenth-century"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "schubert",
+      "title": "Franz Schubert",
+      "dates": "1797–1828",
+      "chapterIds": [
+        25
+      ],
+      "note": "在艺术歌曲中赋予钢琴独立的叙事作用。",
+      "titleZh": "舒伯特",
+      "aliases": [
+        "Schubert"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1797,
+        "kind": "birth"
+      },
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "demo",
+          "chapter": "25"
+        }
+      ],
+      "type": "Composer",
+      "eraIds": [
+        "nineteenth-century"
+      ],
+      "difficulty": 1,
+      "clues": [
+        "一个独唱者可以在不同音区扮演多个角色。",
+        "作品中钢琴三连音让人联想到马蹄。",
+        "写下 Erlkönig，生于 1797 年。"
+      ]
+    },
+    {
+      "id": "stravinsky",
+      "title": "Igor Stravinsky",
+      "dates": "1882–1971",
+      "chapterIds": [
+        32
+      ],
+      "note": "早期芭蕾音乐以鲜明的配器、重复音型和复杂重音著称。",
+      "titleZh": "斯特拉文斯基",
+      "aliases": [
+        "Stravinsky",
+        "斯特拉文斯基"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1882,
+        "kind": "birth"
+      },
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "demo",
+          "chapter": "32"
+        }
+      ],
+      "type": "Composer",
+      "eraIds": [
+        "twentieth-century"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "viderunt",
+      "title": "Viderunt omnes",
+      "composerId": "perotin",
+      "dates": "c. 1200",
+      "chapterIds": [
+        5
+      ],
+      "note": "四声部设置。聆听时可辨认缓慢延展的圣咏低声部。",
+      "titleZh": "众人看见",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "demo",
+          "chapter": "5"
+        }
+      ],
+      "type": "Work",
+      "eraIds": [
+        "ancient-medieval"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "nuper",
+      "title": "Nuper rosarum flores",
+      "composerId": "du-fay",
+      "dates": "1436",
+      "chapterIds": [
+        8
+      ],
+      "note": "为佛罗伦萨主教座堂奉献典礼而作的等节奏经文歌。",
+      "titleZh": "新近的玫瑰花",
+      "date": {
+        "precision": "exact",
+        "year": 1436,
+        "kind": "composition"
+      },
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "demo",
+          "chapter": "8"
+        }
+      ],
+      "type": "Work",
+      "eraIds": [
+        "renaissance"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "orfeo",
+      "title": "L’Orfeo",
+      "composerId": "monteverdi",
+      "dates": "1607",
+      "chapterIds": [
+        14
+      ],
+      "note": "听序曲的仪式感，及戏剧不同场面中的人声与器乐对照。",
+      "titleZh": "奥菲欧",
+      "aliases": [
+        "Orfeo",
+        "奥菲欧传奇"
+      ],
+      "clues": [
+        "首演于十七世纪初的曼图亚。",
+        "主人公借歌声和竖琴试图进入冥界。",
+        "作曲家也以其牧歌闻名。"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1607,
+        "kind": "premiere"
+      },
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "demo",
+          "chapter": "14"
+        }
+      ],
+      "type": "Work",
+      "eraIds": [
+        "seventeenth-century"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "jupiter",
+      "title": "Symphony No. 41 in C major, K. 551",
+      "composerId": "mozart",
+      "dates": "1788",
+      "chapterIds": [
+        23
+      ],
+      "note": "终乐章将对位写作纳入古典交响曲的结构。",
+      "titleZh": "朱庇特交响曲",
+      "date": {
+        "precision": "exact",
+        "year": 1788,
+        "kind": "composition"
+      },
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "demo",
+          "chapter": "23"
+        }
+      ],
+      "type": "Work",
+      "eraIds": [
+        "eighteenth-century"
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "erlkonig",
+      "title": "Erlkönig, D. 328",
+      "composerId": "schubert",
+      "dates": "1815",
+      "chapterIds": [
+        25
+      ],
+      "note": "同一位歌者通过音区与语气区分叙述者和角色。",
+      "titleZh": "魔王",
+      "date": {
+        "precision": "exact",
+        "year": 1815,
+        "kind": "composition"
+      },
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "demo",
+          "chapter": "25"
+        }
+      ],
+      "type": "Work",
+      "eraIds": [
+        "nineteenth-century"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "sacre",
+      "title": "Le Sacre du printemps",
+      "composerId": "stravinsky",
+      "dates": "1913",
+      "chapterIds": [
+        32
+      ],
+      "note": "听重复和弦中的重音变化，以及乐器音色如何强化节奏。",
+      "titleZh": "春之祭",
+      "aliases": [
+        "The Rite of Spring"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1913,
+        "kind": "premiere"
+      },
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "demo",
+          "chapter": "32"
+        }
+      ],
+      "type": "Work",
+      "eraIds": [
+        "twentieth-century"
+      ],
+      "difficulty": 2,
+      "clues": [
+        "重音常常与反复的基本脉冲错开。",
+        "1913 年巴黎的一部芭蕾作品。",
+        "Stravinsky 为 Ballets Russes 写的春季祭仪题材作品。"
+      ]
+    },
+    {
+      "id": "plainchant",
+      "title": "Plainchant",
+      "chapterIds": [
+        3,
+        5
+      ],
+      "note": "西方教会礼仪中的单声部圣咏传统；部分复调作品以既有圣咏为材料。",
+      "titleZh": "单声圣咏",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "demo",
+          "chapter": "3"
+        }
+      ],
+      "type": "Concept",
+      "eraIds": [
+        "ancient-medieval"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "organum",
+      "title": "Organum",
+      "chapterIds": [
+        5
+      ],
+      "note": "在既有圣咏旋律上加入一个或多个声部的早期复调做法。",
+      "titleZh": "奥尔加农",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "demo",
+          "chapter": "5"
+        }
+      ],
+      "type": "Technique",
+      "eraIds": [
+        "ancient-medieval"
+      ],
+      "difficulty": 2,
+      "clues": [
+        "多个声部结合，其中一条旋律来自已有礼仪曲调。",
+        "巴黎圣母院传统中可见低声部的长时值延展。",
+        "Pérotin 的四声部 Viderunt omnes 是这种早期复调的例子。"
+      ]
+    },
+    {
+      "id": "isorhythm",
+      "title": "Isorhythm",
+      "chapterIds": [
+        6,
+        8
+      ],
+      "note": "以重复的节奏型组织旋律，节奏型与音高序列可以有不同的周期。",
+      "titleZh": "等节奏",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "demo",
+          "chapter": "6"
+        }
+      ],
+      "type": "Technique",
+      "eraIds": [
+        "ancient-medieval",
+        "renaissance"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "recitative",
+      "title": "Recitative",
+      "chapterIds": [
+        14,
+        21
+      ],
+      "note": "通过接近言语的节奏和重音传达对白或推进情节。",
+      "titleZh": "宣叙调",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "demo",
+          "chapter": "14"
+        }
+      ],
+      "type": "Technique",
+      "eraIds": [
+        "seventeenth-century",
+        "eighteenth-century"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "continuo",
+      "title": "Basso continuo",
+      "chapterIds": [
+        13,
+        14
+      ],
+      "note": "在给定低音线上实现和声的伴奏实践。",
+      "titleZh": "通奏低音",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "demo",
+          "chapter": "13"
+        }
+      ],
+      "type": "Concept",
+      "eraIds": [
+        "seventeenth-century"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "counterpoint",
+      "title": "Counterpoint",
+      "chapterIds": [
+        5,
+        9,
+        23
+      ],
+      "note": "处理同时进行的多个声部，兼顾线条的独立性与结合效果。",
+      "titleZh": "对位法",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "demo",
+          "chapter": "5"
+        }
+      ],
+      "type": "Technique",
+      "eraIds": [
+        "ancient-medieval",
+        "renaissance",
+        "eighteenth-century"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "lied",
+      "title": "Lied",
+      "chapterIds": [
+        25
+      ],
+      "note": "在音乐史语境中常指以德语诗歌为文本的艺术歌曲。",
+      "titleZh": "艺术歌曲",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "demo",
+          "chapter": "25"
+        }
+      ],
+      "type": "Genre",
+      "eraIds": [
+        "nineteenth-century"
+      ],
+      "difficulty": 1,
+      "clues": [
+        "诗歌的叙事可以由伴奏织体承担。",
+        "常见编制为独唱与钢琴，文本使用德语。",
+        "Schubert 的 Erlkönig 所属的声乐体裁。"
+      ]
+    },
+    {
+      "id": "ostinato",
+      "title": "Ostinato",
+      "chapterIds": [
+        32
+      ],
+      "note": "在一段音乐中持续或反复出现的音型。",
+      "titleZh": "固定音型",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "demo",
+          "chapter": "32"
+        }
+      ],
+      "type": "Technique",
+      "eraIds": [
+        "twentieth-century"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "event-5",
+      "chapterIds": [
+        5
+      ],
+      "title": "Notre Dame polyphony",
+      "note": "巴黎圣母院复调传统兴盛时期。",
+      "dates": "c. 1200",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "demo",
+          "chapter": "5"
+        }
+      ],
+      "type": "Event",
+      "eraIds": [
+        "ancient-medieval"
+      ],
+      "difficulty": 1,
+      "date": {
+        "kind": "event",
+        "precision": "circa",
+        "year": 1200
+      }
+    },
+    {
+      "id": "event-8",
+      "chapterIds": [
+        8
+      ],
+      "title": "Nuper rosarum flores",
+      "note": "为佛罗伦萨主教座堂的奉献典礼创作。",
+      "dates": "1436",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "demo",
+          "chapter": "8"
+        }
+      ],
+      "type": "Event",
+      "eraIds": [
+        "renaissance"
+      ],
+      "difficulty": 3,
+      "date": {
+        "kind": "event",
+        "precision": "exact",
+        "year": 1436
+      }
+    },
+    {
+      "id": "event-14",
+      "chapterIds": [
+        14
+      ],
+      "title": "L’Orfeo in Mantua",
+      "note": "Monteverdi 的歌剧 L’Orfeo 在曼图亚演出。",
+      "dates": "1607",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "demo",
+          "chapter": "14"
+        }
+      ],
+      "type": "Event",
+      "eraIds": [
+        "seventeenth-century"
+      ],
+      "difficulty": 1,
+      "date": {
+        "kind": "event",
+        "precision": "exact",
+        "year": 1607
+      }
+    },
+    {
+      "id": "event-23",
+      "chapterIds": [
+        23
+      ],
+      "title": "Mozart’s final symphonies",
+      "note": "Mozart 完成最后三首交响曲，包括 K. 551。",
+      "dates": "1788",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "demo",
+          "chapter": "23"
+        }
+      ],
+      "type": "Event",
+      "eraIds": [
+        "eighteenth-century"
+      ],
+      "difficulty": 1,
+      "date": {
+        "kind": "event",
+        "precision": "exact",
+        "year": 1788
+      }
+    },
+    {
+      "id": "event-25",
+      "chapterIds": [
+        25
+      ],
+      "title": "Schubert composes Erlkönig",
+      "note": "作品取材于 Goethe 的同名叙事诗。",
+      "dates": "1815",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "demo",
+          "chapter": "25"
+        }
+      ],
+      "type": "Event",
+      "eraIds": [
+        "nineteenth-century"
+      ],
+      "difficulty": 1,
+      "date": {
+        "kind": "event",
+        "precision": "exact",
+        "year": 1815
+      }
+    },
+    {
+      "id": "event-32",
+      "chapterIds": [
+        32
+      ],
+      "title": "Le Sacre du printemps in Paris",
+      "note": "Stravinsky 的芭蕾音乐随 Ballets Russes 的演出首演。",
+      "dates": "1913",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "demo",
+          "chapter": "32"
+        }
+      ],
+      "type": "Event",
+      "eraIds": [
+        "twentieth-century"
+      ],
+      "difficulty": 1,
+      "date": {
+        "kind": "event",
+        "precision": "exact",
+        "year": 1913
+      },
+      "clues": [
+        "舞蹈与新管弦音响相互配合。",
+        "1913 年巴黎，Ballets Russes 参与演出。",
+        "Stravinsky 的 Le Sacre du printemps 首演。"
+      ],
+      "aliases": [
+        "春之祭首演",
+        "The Rite of Spring premiere",
+        "Le Sacre du printemps"
+      ]
+    },
+    {
+      "id": "notre-dame",
+      "title": "Notre-Dame de Paris",
+      "titleZh": "巴黎圣母院",
+      "note": "巴黎的主教座堂，相关复调传统常用于学习 organum。",
+      "chapterIds": [
+        5
+      ],
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "demo",
+          "chapter": "5"
+        }
+      ],
+      "type": "Institution",
+      "eraIds": [
+        "ancient-medieval"
+      ],
+      "difficulty": 1
+    }
+  ],
+  "relationships": [
+    {
+      "id": "chant-organum",
+      "from": "plainchant",
+      "to": "organum",
+      "kind": "Source material",
+      "note": "已有圣咏为特定 organum 提供既定的旋律线。",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "demo",
+          "chapter": "5"
+        }
+      ],
+      "basis": "study"
+    },
+    {
+      "id": "organum-counterpoint",
+      "from": "organum",
+      "to": "counterpoint",
+      "kind": "Related practice",
+      "note": "早期复调实践提供了观察声部组合的例子。",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "demo",
+          "chapter": "5"
+        }
+      ],
+      "basis": "study"
+    },
+    {
+      "id": "continuo-recitative",
+      "from": "continuo",
+      "to": "recitative",
+      "kind": "Accompaniment",
+      "note": "早期歌剧的宣叙段落经常以通奏低音伴奏。",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "demo",
+          "chapter": "14"
+        }
+      ],
+      "basis": "historical"
+    },
+    {
+      "id": "organum-viderunt",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "demo",
+          "chapter": "5"
+        }
+      ],
+      "basis": "historical",
+      "kind": "Example in",
+      "note": "四声部设置。聆听时可辨认缓慢延展的圣咏低声部。",
+      "from": "organum",
+      "to": "viderunt"
+    },
+    {
+      "id": "isorhythm-nuper",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "demo",
+          "chapter": "8"
+        }
+      ],
+      "basis": "historical",
+      "kind": "Example in",
+      "note": "为佛罗伦萨主教座堂奉献典礼而作的等节奏经文歌。",
+      "from": "isorhythm",
+      "to": "nuper"
+    },
+    {
+      "id": "counterpoint-jupiter",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "demo",
+          "chapter": "23"
+        }
+      ],
+      "basis": "historical",
+      "kind": "Example in",
+      "note": "终乐章将对位写作纳入古典交响曲的结构。",
+      "from": "counterpoint",
+      "to": "jupiter"
+    },
+    {
+      "id": "lied-erlkonig",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "demo",
+          "chapter": "25"
+        }
+      ],
+      "basis": "historical",
+      "kind": "Example in",
+      "note": "同一位歌者通过音区与语气区分叙述者和角色。",
+      "from": "lied",
+      "to": "erlkonig"
+    },
+    {
+      "id": "ostinato-sacre",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "demo",
+          "chapter": "32"
+        }
+      ],
+      "basis": "historical",
+      "kind": "Example in",
+      "note": "听重复和弦中的重音变化，以及乐器音色如何强化节奏。",
+      "from": "ostinato",
+      "to": "sacre"
+    },
+    {
+      "id": "recitative-orfeo",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "demo",
+          "chapter": "14"
+        }
+      ],
+      "basis": "historical",
+      "kind": "Example in",
+      "note": "听序曲的仪式感，及戏剧不同场面中的人声与器乐对照。",
+      "from": "recitative",
+      "to": "orfeo"
+    },
+    {
+      "id": "notre-dame-organum",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "demo",
+          "chapter": "5"
+        }
+      ],
+      "basis": "historical",
+      "kind": "Associated with",
+      "note": "在既有圣咏旋律上加入一个或多个声部的早期复调做法。",
+      "from": "notre-dame",
+      "to": "organum"
+    }
+  ],
+  "questions": [
+    {
+      "id": "compare-pattern",
+      "type": "Comparison",
+      "prompt": "Isorhythm 与 Ostinato 分别重复什么？",
+      "answer": "前者可将节奏周期与音高周期分离。后者指持续出现的固定音型。",
+      "explanation": "先判断重复的是节奏组织还是完整音型，再比较周期。",
+      "knowledgeIds": [
+        "isorhythm",
+        "ostinato"
+      ],
+      "difficulty": 3,
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "demo",
+          "chapter": "8"
+        }
+      ]
+    },
+    {
+      "id": "explain-piano",
+      "type": "How",
+      "prompt": "Erlkönig 中钢琴怎样参与叙事？",
+      "answer": "持续三连音让人联想到驰骋，维持紧迫感。",
+      "explanation": "自评时检查是否说明了节奏材料及其叙事作用。",
+      "knowledgeIds": [
+        "erlkonig"
+      ],
+      "difficulty": 2,
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "demo",
+          "chapter": "25"
+        }
+      ]
+    }
+  ],
+  "listening_links": [
+    {
+      "id": "demo-orfeo",
+      "workId": "orfeo",
+      "catalog": "qe",
+      "catalogId": 12,
+      "excerpt": "Overture",
+      "mapping": "confirmed",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "demo",
+          "chapter": "14"
+        }
+      ]
+    }
+  ]
+}

@@ -71,8 +71,8 @@ function ChapterReading({ chapter, era }: { chapter: ChapterRecord; era: Era }) 
       <ExternalLink href={listening.archive.href} className="text-link">Browse the Listening Archive</ExternalLink>
     </>,
     review: <>
-      <EmptyState>本章的复习题待导入。可在 Training Arena 试用练习示例。</EmptyState>
-      <TextLink to="/training">Training Arena</TextLink>
+      <EmptyState>可通过主动回忆练习本章已有的知识点。</EmptyState>
+      <TextLink to={'/training/memory?chapter='+chapter.id}>Memory Cards</TextLink>
     </>,
     references: <div className="reading-copy">
       <p lang="en">J. Peter Burkholder, Donald Jay Grout, and Claude V. Palisca.<br/>

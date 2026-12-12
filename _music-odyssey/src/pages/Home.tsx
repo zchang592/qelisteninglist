@@ -7,7 +7,7 @@ import { artUrl } from '../lib/art';
 import { useStudy } from '../lib/study';
 
 const desk: { title: string; description: string; path: string; icon: IconName }[] = [
-  { title: 'Daily Study', description: '打开一章，开始今日复习。', path: '/daily', icon: 'book' },
+  { title: 'Daily Study', description: '优先复习到期卡片与薄弱知识。', path: '/daily', icon: 'book' },
   { title: 'Training Arena', description: '从时间轴、推理与记忆卡练习回忆。', path: '/training', icon: 'arena' },
   { title: 'Listening Archive', description: '浏览 160 首 QE 曲目与录音。', path: '/listening', icon: 'record' },
   { title: 'My Progress', description: '回到最近阅读，查找收藏章节。', path: '/progress', icon: 'progress' },
