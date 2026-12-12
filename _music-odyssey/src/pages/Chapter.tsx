@@ -5,7 +5,7 @@ import { Link, useParams, useSearchParams } from 'react-router-dom';
 import { HistoricalTimeline, KnowledgeList } from '../components/ChapterIndex';
 import { EmptyState, ExternalLink, NotFound, TextLink, useTitle } from '../components/Elements';
 import { Icon } from '../components/Icon';
-import { chapterAt, chapterNumber, chapterPath, composers, concepts, eras, eraPath, relationships, works, type Chapter as ChapterRecord, type Era } from '../data';
+import { chapterAt, chapterNumber, chapterPath, concepts, eras, eraPath, relationships, works, type Chapter as ChapterRecord, type Era } from '../data';
 import { eraArt } from '../lib/art';
 import { listening, listeningForWork } from '../lib/listening';
 import { useStudy } from '../lib/study';
@@ -32,8 +32,11 @@ function ChapterReading({ chapter, era }: { chapter: ChapterRecord; era: Era }) 
   const related = (entry: { chapterIds: number[] }) => entry.chapterIds.includes(chapter.id);
   const record = library.chapters.find(c=>c.id===chapter.id);
   const entries = knowledge.filter(related);
-  const figures = knowledge.filter(n=>['Composer','Institution'].includes(n.type) && related(n));
-  const refs = [...record?.refs ?? [],...entries.flatMap(n=>n.refs)];
+  const figures = knowledge.filter(n=>['Composer','Performer','Institution'].includes(n.type) && related(n));
+  const refs = [
+    ...record?.refs ?? [], ...record?.sections?.flatMap(s=>s.refs) ?? [], ...entries.flatMap(n=>n.refs),
+    ...library.listening_links.filter(l=>entries.some(n=>n.id===l.workId)).flatMap(l=>l.refs),
+  ];
   const prompts = library.questions.filter(q=>q.knowledgeIds.some(id=>entries.some(n=>n.id===id)));
   const pieces = works.filter(related);
   const chapterConcepts = concepts.filter(related);
@@ -47,7 +50,7 @@ function ChapterReading({ chapter, era }: { chapter: ChapterRecord; era: Era }) 
 
   const panels = {
     context: chapter.context
-      ? <><p className="reading-copy">{chapter.context}</p>
+      ? <>{record?.refs.some(r=>r.sourceId==='ahwm10') && <p className="eyebrow">教材专题 · {entries.length} 个知识点 · 复习建议仅供参考</p>}<p className="reading-copy">{chapter.context}</p>
         {record?.sections?.map(s=><section key={s.heading}><h3>{s.heading}</h3><p className="reading-copy">{s.body}</p><Sources refs={s.refs}/></section>)}</>
       : <EmptyState>本章的历史背景待导入。可切换到其他学习区域。</EmptyState>,
     figures: figures.length ? <KnowledgeList entries={figures}/> : <EmptyState>本章的人物资料待导入。</EmptyState>,
@@ -67,8 +70,10 @@ function ChapterReading({ chapter, era }: { chapter: ChapterRecord; era: Era }) 
         const links = library.listening_links.filter(l=>l.workId===work.id);
         return <li key={work.id}>
           <h3>{work.title}</h3>
+          <small>{work.composerId && node(work.composerId).title+' · '}{era.titleZh}</small>
           <p>{work.listening ?? '声音线索待听辨核查。'}</p>
-          {links.map(l=><div key={l.id}><p>{l.catalog}:{String(l.catalogId).padStart(3,'0')} · {l.excerpt} · {l.mapping}</p>
+          {work.listening && <Sources refs={work.refs}/>}
+          {links.map(l=><div key={l.id}><p>{l.catalog}:{String(l.catalogId).padStart(3,'0')} · {l.excerpt} · {{confirmed:'目录已核对',pending:'待核对',unmatched:'未匹配'}[l.mapping]}</p>
             <Sources refs={l.refs}/></div>)}
           <ExternalLink href={listeningForWork(work).href} className="text-link">{listeningForWork(work).title}</ExternalLink>
         </li>;
@@ -132,7 +137,7 @@ function ChapterReading({ chapter, era }: { chapter: ChapterRecord; era: Era }) 
         <h2 id="chapter-panel-title" lang="en">{label}</h2>
         {panels[active]}
         {active==='context' && record && <Sources refs={record.refs}/>}
-        {active==='timeline' && entries.filter(n=>n.type==='Event').map(n=><Sources key={n.id} refs={n.refs}/>)}
+
         {entries.length>0 && <div className="controls">
           <TextLink to={'/training/civilization?chapter='+chapter.id}>知识图谱</TextLink>
           <TextLink to={'/training/memory?chapter='+chapter.id}>主动回忆</TextLink>

@@ -1,0 +1,722 @@
+{
+  "schema_version": "1.0",
+  "package_id": "ahwm10-ch01-v1",
+  "sources": [
+    {
+      "id": "ahwm10",
+      "status": "published",
+      "title": "A History of Western Music",
+      "type": "textbook",
+      "visibility": "public",
+      "authors": "J. Peter Burkholder, Donald Jay Grout, Claude V. Palisca",
+      "edition": "10th ed.",
+      "year": 2019
+    }
+  ],
+  "chapters": [
+    {
+      "id": 1,
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "ahwm10",
+          "chapter": "1",
+          "printPage": "4",
+          "pdfPage": 41,
+          "locator": "1.pdf"
+        },
+        {
+          "sourceId": "ahwm10",
+          "chapter": "1",
+          "printPage": "5",
+          "pdfPage": 42,
+          "locator": "1.pdf"
+        },
+        {
+          "sourceId": "ahwm10",
+          "chapter": "1",
+          "printPage": "8",
+          "pdfPage": 45,
+          "locator": "1.pdf"
+        },
+        {
+          "sourceId": "ahwm10",
+          "chapter": "1",
+          "printPage": "12",
+          "pdfPage": 49,
+          "locator": "1.pdf"
+        },
+        {
+          "sourceId": "ahwm10",
+          "chapter": "1",
+          "printPage": "19",
+          "pdfPage": 56,
+          "locator": "1.pdf"
+        }
+      ],
+      "titleZh": "古代音乐",
+      "context": "古代音乐史要同时处理声音的消逝与证据的留存。乐器、图像、文字和记谱各能回答不同的问题。由美索不达米亚转向希腊与罗马时，尤其要区分后人继承的音乐思想与实际保存下来的曲调。",
+      "sections": [
+        {
+          "heading": "Music in Ancient Mesopotamia",
+          "body": "乌加里特泥板保留了祭歌文字和音乐符号。对符号的解读仍有分歧，记谱也可能只是提示已有旋律的工具。分析复原版本时应说明解读假设。",
+          "refs": [
+            {
+              "sourceId": "ahwm10",
+              "chapter": "1",
+              "section": "Music in Ancient Mesopotamia",
+              "printPage": "8",
+              "pdfPage": 45,
+              "locator": "1.pdf"
+            }
+          ]
+        },
+        {
+          "heading": "Music in Ancient Greece",
+          "body": "音程的数比、声区的排列与音乐塑造品格的作用，分别从数学、旋律与教育的角度处理音乐。相同地域名称在不同理论范畴中未必同义。",
+          "refs": [
+            {
+              "sourceId": "ahwm10",
+              "chapter": "1",
+              "section": "Music in Ancient Greece",
+              "printPage": "12",
+              "pdfPage": 49,
+              "locator": "1.pdf"
+            },
+            {
+              "sourceId": "ahwm10",
+              "chapter": "1",
+              "section": "Music in Ancient Greece",
+              "printPage": "13",
+              "pdfPage": 50,
+              "locator": "1.pdf"
+            },
+            {
+              "sourceId": "ahwm10",
+              "chapter": "1",
+              "section": "Music in Ancient Greece",
+              "printPage": "16",
+              "pdfPage": 53,
+              "locator": "1.pdf"
+            },
+            {
+              "sourceId": "ahwm10",
+              "chapter": "1",
+              "section": "Music in Ancient Greece",
+              "printPage": "17",
+              "pdfPage": 54,
+              "locator": "1.pdf"
+            }
+          ]
+        },
+        {
+          "heading": "The Greek Heritage",
+          "body": "通过罗马和后世的理论传统，古希腊音乐思想跨越了曲谱传承的断裂。中世纪教会理论与后来的复古实践是两种不同的接受方式。",
+          "refs": [
+            {
+              "sourceId": "ahwm10",
+              "chapter": "1",
+              "section": "The Greek Heritage",
+              "printPage": "19",
+              "pdfPage": 56,
+              "locator": "1.pdf"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "enheduanna",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "ahwm10",
+          "chapter": "1",
+          "printPage": "7",
+          "pdfPage": 44,
+          "locator": "1.pdf"
+        }
+      ],
+      "type": "Composer",
+      "title": "Enheduanna",
+      "titleZh": "恩赫杜安娜",
+      "note": "乌尔的女祭司，以赞歌创作著称。教材将她列为已知最早留名的作曲者。",
+      "chapterIds": [
+        1
+      ],
+      "eraIds": [
+        "ancient-medieval"
+      ],
+      "priority": "remember",
+      "dates": "fl. c. 2300 BCE",
+      "difficulty": 1,
+      "clues": [
+        "留名的依据是赞歌的文字传统。",
+        "在乌尔担任高阶女祭司。",
+        "约公元前 2300 年活动的阿卡德赞歌作者。"
+      ]
+    },
+    {
+      "id": "nikkal",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "ahwm10",
+          "chapter": "1",
+          "printPage": "8",
+          "pdfPage": 45,
+          "locator": "1.pdf"
+        }
+      ],
+      "type": "Work",
+      "title": "Hymn to Nikkal",
+      "note": "乌加里特泥板上的祭歌。符号保存与声音复原的可靠性需要分开讨论。",
+      "chapterIds": [
+        1
+      ],
+      "eraIds": [
+        "ancient-medieval"
+      ],
+      "priority": "remember",
+      "dates": "c. 1400–1250 BCE",
+      "disputed": true,
+      "difficulty": 1
+    },
+    {
+      "id": "aulos",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "ahwm10",
+          "chapter": "1",
+          "printPage": "9",
+          "pdfPage": 46,
+          "locator": "1.pdf"
+        }
+      ],
+      "type": "Concept",
+      "title": "Aulos",
+      "titleZh": "阿夫洛斯管",
+      "note": "带簧片和指孔的管乐器，常成对吹奏。图像可以提示演奏姿势，簧片细节还要依靠文献。",
+      "chapterIds": [
+        1
+      ],
+      "eraIds": [
+        "ancient-medieval"
+      ],
+      "priority": "identify",
+      "difficulty": 1
+    },
+    {
+      "id": "kithara",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "ahwm10",
+          "chapter": "1",
+          "printPage": "10",
+          "pdfPage": 47,
+          "locator": "1.pdf"
+        }
+      ],
+      "type": "Concept",
+      "title": "Kithara",
+      "note": "大型里拉琴，用于行列、宗教仪式及剧场等场合。",
+      "chapterIds": [
+        1
+      ],
+      "eraIds": [
+        "ancient-medieval"
+      ],
+      "priority": "identify",
+      "difficulty": 1
+    },
+    {
+      "id": "heterophony",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "ahwm10",
+          "chapter": "1",
+          "printPage": "11",
+          "pdfPage": 48,
+          "locator": "1.pdf"
+        }
+      ],
+      "type": "Technique",
+      "title": "Heterophony",
+      "titleZh": "支声织体",
+      "note": "同一旋律与它的变体同时发声。古代自伴唱是否使用这种织体，现有材料无法一概判定。",
+      "chapterIds": [
+        1
+      ],
+      "eraIds": [
+        "ancient-medieval"
+      ],
+      "priority": "understand",
+      "difficulty": 1
+    },
+    {
+      "id": "harmonia",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "ahwm10",
+          "chapter": "1",
+          "printPage": "12",
+          "pdfPage": 49,
+          "locator": "1.pdf"
+        }
+      ],
+      "type": "Concept",
+      "title": "Harmonia",
+      "note": "不同部分依秩序形成整体。音程比例是例子，这个概念也可用于更宏观的宇宙秩序。",
+      "chapterIds": [
+        1
+      ],
+      "eraIds": [
+        "ancient-medieval"
+      ],
+      "priority": "understand",
+      "points": [
+        "八度、五度、四度对应的简单比例为 2:1、3:2、4:3。",
+        "教材提醒，后人将发现归于 Pythagoras 并不足以证明他本人的音乐著述。"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "ethos",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "ahwm10",
+          "chapter": "1",
+          "printPage": "13",
+          "pdfPage": 50,
+          "locator": "1.pdf"
+        }
+      ],
+      "type": "Concept",
+      "title": "Ethos",
+      "titleZh": "品格与音乐",
+      "note": "在 Aristotle 关于教育的论述中，音乐能模仿并影响人的品格，因此节奏和旋律的选择具有教育意义。",
+      "chapterIds": [
+        1
+      ],
+      "eraIds": [
+        "ancient-medieval"
+      ],
+      "priority": "understand",
+      "difficulty": 1
+    },
+    {
+      "id": "tetrachord",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "ahwm10",
+          "chapter": "1",
+          "printPage": "14",
+          "pdfPage": 51,
+          "locator": "1.pdf"
+        }
+      ],
+      "type": "Concept",
+      "title": "Tetrachord",
+      "titleZh": "四音列",
+      "note": "四个音覆盖纯四度，外侧两音固定。内侧音的位置区分 diatonic、chromatic 和 enharmonic 三种 genus。",
+      "chapterIds": [
+        1
+      ],
+      "eraIds": [
+        "ancient-medieval"
+      ],
+      "priority": "understand",
+      "difficulty": 1,
+      "clues": [
+        "内部音级可以移动，外部边界固定。",
+        "三种 genus 改变内部的音程分配。",
+        "四个音合计跨越纯四度。"
+      ]
+    },
+    {
+      "id": "conjunction",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "ahwm10",
+          "chapter": "1",
+          "printPage": "15",
+          "pdfPage": 52,
+          "locator": "1.pdf"
+        }
+      ],
+      "type": "Technique",
+      "title": "Conjunct and disjunct tetrachords",
+      "note": "相邻四音列共享一音为 conjunct，以一个全音隔开则为 disjunct。两种连接都可扩展音域。",
+      "chapterIds": [
+        1
+      ],
+      "eraIds": [
+        "ancient-medieval"
+      ],
+      "priority": "understand",
+      "difficulty": 2
+    },
+    {
+      "id": "tonos",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "ahwm10",
+          "chapter": "1",
+          "printPage": "16",
+          "pdfPage": 53,
+          "locator": "1.pdf"
+        }
+      ],
+      "type": "Concept",
+      "title": "Tonos",
+      "note": "在部分希腊理论家的用法中，指处于特定音域的音列或音高集合，可借移调理解。",
+      "chapterIds": [
+        1
+      ],
+      "eraIds": [
+        "ancient-medieval"
+      ],
+      "priority": "understand",
+      "difficulty": 2
+    },
+    {
+      "id": "seikilos",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "ahwm10",
+          "chapter": "1",
+          "printPage": "17",
+          "pdfPage": 54,
+          "locator": "1.pdf"
+        }
+      ],
+      "type": "Work",
+      "title": "Epitaph of Seikilos",
+      "titleZh": "塞基洛斯墓志铭",
+      "note": "墓碑铭刻以字母记录音高，附加符号指示时值。旋律音域为八度，使用 Phrygian octave species。",
+      "chapterIds": [
+        1
+      ],
+      "eraIds": [
+        "ancient-medieval"
+      ],
+      "priority": "remember",
+      "dates": "c. 1st century CE",
+      "difficulty": 1,
+      "clues": [
+        "材料保留了音高与时值两类记号。",
+        "自然音旋律使用 Phrygian octave species。",
+        "这首短歌刻在一块墓碑上。"
+      ],
+      "listening": "结合谱例追踪自然音体系中的八度音域，注意基本时值延长至两倍或三倍的地方。具体录音版本待核查。"
+    },
+    {
+      "id": "orestes",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "ahwm10",
+          "chapter": "1",
+          "printPage": "18",
+          "pdfPage": 55,
+          "locator": "1.pdf"
+        }
+      ],
+      "type": "Work",
+      "title": "Orestes · choral fragment",
+      "note": "纸草仅保存合唱段若干行的中部。记谱中人声音符之间穿插器乐音符，体裁归属与作曲归属的证据应分别评价。",
+      "chapterIds": [
+        1
+      ],
+      "eraIds": [
+        "ancient-medieval"
+      ],
+      "priority": "remember",
+      "difficulty": 2,
+      "listening": "按教材描述，留意器乐插入和自然音体系以外的音程。残谱的 chromatic 或 enharmonic 解读仍有歧义。"
+    }
+  ],
+  "relationships": [
+    {
+      "id": "conjunction-tetrachord",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "ahwm10",
+          "chapter": "1",
+          "printPage": "15",
+          "pdfPage": 52,
+          "locator": "1.pdf"
+        }
+      ],
+      "from": "conjunction",
+      "to": "tetrachord",
+      "kind": "Uses",
+      "note": "先识别四度框架，再看边界音是共享还是相隔一个全音。",
+      "basis": "historical"
+    },
+    {
+      "id": "seikilos-orestes",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "ahwm10",
+          "chapter": "1",
+          "printPage": "17",
+          "pdfPage": 54,
+          "locator": "1.pdf"
+        },
+        {
+          "sourceId": "ahwm10",
+          "chapter": "1",
+          "printPage": "18",
+          "pdfPage": 55,
+          "locator": "1.pdf"
+        }
+      ],
+      "from": "seikilos",
+      "to": "orestes",
+      "kind": "Contrast with",
+      "note": "比较石刻与纸草、时值标记与器乐插入，并说明残缺程度如何影响解读。",
+      "basis": "study"
+    },
+    {
+      "id": "harmonia-ethos",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "ahwm10",
+          "chapter": "1",
+          "printPage": "12",
+          "pdfPage": 49,
+          "locator": "1.pdf"
+        },
+        {
+          "sourceId": "ahwm10",
+          "chapter": "1",
+          "printPage": "13",
+          "pdfPage": 50,
+          "locator": "1.pdf"
+        }
+      ],
+      "from": "harmonia",
+      "to": "ethos",
+      "kind": "Contrast with",
+      "note": "分别从秩序与品格两条线索理解音乐理论。",
+      "basis": "study"
+    },
+    {
+      "id": "tonos-seikilos",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "ahwm10",
+          "chapter": "1",
+          "printPage": "16",
+          "pdfPage": 53,
+          "locator": "1.pdf"
+        },
+        {
+          "sourceId": "ahwm10",
+          "chapter": "1",
+          "printPage": "17",
+          "pdfPage": 54,
+          "locator": "1.pdf"
+        }
+      ],
+      "from": "tonos",
+      "to": "seikilos",
+      "kind": "Associated with",
+      "note": "教材将此曲的 tonos 识别为 Iastian，同时用 Phrygian 描述其 octave species。",
+      "basis": "historical"
+    }
+  ],
+  "questions": [
+    {
+      "id": "ahwm-01-nikkal-why",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "ahwm10",
+          "chapter": "1",
+          "printPage": "8",
+          "pdfPage": 45,
+          "locator": "1.pdf"
+        }
+      ],
+      "type": "Why",
+      "prompt": "为什么保存近乎完整的泥板也不能确定唯一的演奏版本？",
+      "answer": "符号的音响含义尚未完全破解，演奏可能另依赖记忆与即兴。",
+      "explanation": "自评需区分物质材料、记谱解释与表演实践。",
+      "knowledgeIds": [
+        "nikkal"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "ahwm-01-tetrachord-comparison",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "ahwm10",
+          "chapter": "1",
+          "printPage": "14",
+          "pdfPage": 51,
+          "locator": "1.pdf"
+        },
+        {
+          "sourceId": "ahwm10",
+          "chapter": "1",
+          "printPage": "15",
+          "pdfPage": 52,
+          "locator": "1.pdf"
+        }
+      ],
+      "type": "Comparison",
+      "prompt": "改变 genus 和改变四音列连接方式分别改动了什么？",
+      "answer": "前者移动内侧音，后者改变相邻四音列的边界关系。",
+      "explanation": "举出任意两种 genus，再说明共音与全音分隔。",
+      "knowledgeIds": [
+        "tetrachord",
+        "conjunction"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "ahwm-01-seikilos-how",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "ahwm10",
+          "chapter": "1",
+          "printPage": "16",
+          "pdfPage": 53,
+          "locator": "1.pdf"
+        },
+        {
+          "sourceId": "ahwm10",
+          "chapter": "1",
+          "printPage": "17",
+          "pdfPage": 54,
+          "locator": "1.pdf"
+        }
+      ],
+      "type": "How",
+      "prompt": "为什么同一首墓志铭可以同时有 Phrygian 和 Iastian 两种标记？",
+      "answer": "前者描述八度种类，后者指 tonos，分类维度不同。",
+      "explanation": "避免将地区名、音程排列和声区视作同一个概念。",
+      "knowledgeIds": [
+        "seikilos",
+        "tonos"
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "ahwm-01-ethos-essay",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "ahwm10",
+          "chapter": "1",
+          "printPage": "12",
+          "pdfPage": 49,
+          "locator": "1.pdf"
+        },
+        {
+          "sourceId": "ahwm10",
+          "chapter": "1",
+          "printPage": "13",
+          "pdfPage": 50,
+          "locator": "1.pdf"
+        }
+      ],
+      "type": "Essay",
+      "prompt": "如何用音程数比和音乐教育说明希腊音乐思想的两种论证路径？",
+      "answer": "从协和音程的简单比例讨论秩序，再以模仿和品格解释教育作用。",
+      "explanation": "自评检查是否给出比例举例、Aristotle 的观点，以及两个论证分别回答的问题。",
+      "knowledgeIds": [
+        "ethos",
+        "harmonia"
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "ahwm-01-orestes-comparison",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "ahwm10",
+          "chapter": "1",
+          "printPage": "17",
+          "pdfPage": 54,
+          "locator": "1.pdf"
+        },
+        {
+          "sourceId": "ahwm10",
+          "chapter": "1",
+          "printPage": "18",
+          "pdfPage": 55,
+          "locator": "1.pdf"
+        }
+      ],
+      "type": "Comparison",
+      "prompt": "面对两种古希腊记谱材料，你会优先检查哪些差异？",
+      "answer": "石刻短歌有音高与节奏信息；纸草残片只存部分行文，还出现器乐插入。",
+      "explanation": "至少比较载体、完整性和可据以判断的音乐信息。",
+      "knowledgeIds": [
+        "orestes",
+        "seikilos"
+      ],
+      "difficulty": 2
+    }
+  ],
+  "listening_links": [
+    {
+      "id": "nawm8-1",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "ahwm10",
+          "chapter": "1",
+          "printPage": "17",
+          "pdfPage": 54,
+          "locator": "1.pdf"
+        }
+      ],
+      "workId": "seikilos",
+      "catalog": "nawm8",
+      "catalogId": 1,
+      "mapping": "confirmed",
+      "excerpt": "Epitaph of Seikilos"
+    },
+    {
+      "id": "nawm8-2",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "ahwm10",
+          "chapter": "1",
+          "printPage": "18",
+          "pdfPage": 55,
+          "locator": "1.pdf"
+        }
+      ],
+      "workId": "orestes",
+      "catalog": "nawm8",
+      "catalogId": 2,
+      "mapping": "confirmed",
+      "excerpt": "Orestes · choral fragment"
+    }
+  ]
+}

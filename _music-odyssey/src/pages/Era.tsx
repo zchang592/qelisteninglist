@@ -2,7 +2,7 @@ import { Link, useParams } from 'react-router-dom';
 import { ChapterIndex, HistoricalTimeline, KnowledgeList } from '../components/ChapterIndex';
 import { EmptyState, NotFound, TextLink, useTitle } from '../components/Elements';
 import { Icon } from '../components/Icon';
-import { chaptersIn, chapterPath, composers, library, knowledge, concepts, eras, eraPath, works, type Era as EraRecord } from '../data';
+import { chaptersIn, chapterPath, library, knowledge, concepts, eras, eraPath, works, type Era as EraRecord } from '../data';
 import { mastery, progressKey } from '../lib/practice';
 import { eraArt } from '../lib/art';
 import { useStudy } from '../lib/study';
@@ -13,7 +13,9 @@ function EraExhibit({ era }: { era: EraRecord }) {
   const chapterIds = new Set(group.map((chapter) => chapter.id));
   const inEra = (entry: { chapterIds: number[] }) => entry.chapterIds.some((id) => chapterIds.has(id));
   const techniques = concepts.filter((entry) => entry.kind === 'Technique' && inEra(entry));
-  const events = group.flatMap((chapter) => chapter.events ?? []);
+  const events = group.flatMap((chapter) => chapter.events ?? [])
+    .sort((a,b) => (a.year ?? Infinity)-(b.year ?? Infinity));
+  const figures = knowledge.filter(n=>['Composer','Performer','Institution'].includes(n.type) && inEra(n));
   const { lastChapterId, bookmarkedIds, stats } = useStudy();
   const recent = group.find((chapter) => chapter.id === lastChapterId);
   const saved = group.filter((chapter) => bookmarkedIds.includes(chapter.id));
@@ -62,19 +64,20 @@ function EraExhibit({ era }: { era: EraRecord }) {
       </div>
 
       <section className="era-collections" aria-labelledby="era-collection-title">
-        <p className="eyebrow"><span/>{library.package_id==='demo-v1'?'示例展品':'知识索引'}</p>
+        <p className="eyebrow"><span/>{library.package_id==='demo-v1'?'示例展品':'专题选读'}</p>
         <h2 id="era-collection-title" lang="en">In the Collection</h2>
         <div className="collection-grid">
-          <section><h3 lang="en">Key Figures</h3><KnowledgeList entries={composers.filter(inEra)}/></section>
-          <section><h3 lang="en">Key Works</h3><KnowledgeList entries={works.filter(inEra)}/></section>
+          <section><h3 lang="en">Key Figures</h3><KnowledgeList entries={figures.slice(0,4)}/></section>
+          <section><h3 lang="en">Key Works</h3><KnowledgeList entries={works.filter(inEra).slice(0,4)}/></section>
           <section><h3 lang="en">Musical Techniques</h3>
-            {techniques.length > 0 ? <KnowledgeList entries={techniques}/> : <p className="collection-empty">本时期的技法条目待导入。</p>}
+            {techniques.length > 0 ? <KnowledgeList entries={techniques.slice(0,4)}/> : <p className="collection-empty">本时期的技法条目待导入。</p>}
           </section>
         </div>
       </section>
 
       <section className="era-history" aria-labelledby="era-history-title">
         <h2 id="era-history-title" lang="en">Historical Development</h2>
+        <TextLink to={'/training/civilization?era='+era.id}>查看本时期知识图谱</TextLink>
         {events.length ? <HistoricalTimeline events={events}/> : <EmptyState>此时期的历史年表待导入。</EmptyState>}
       </section>
       <div className="era-next">

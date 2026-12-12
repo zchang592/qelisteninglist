@@ -2,7 +2,7 @@
 
 *A Journey Through Western Music History*
 
-面向作曲博士 QE 复习的西方音乐史学习网站。六个展厅与 39 章导航按照 Burkholder、Grout、Palisca 的 *A History of Western Music*（第 10 版，2019）编排。Phase 01 提供页面、导航和少量练习示例。
+面向作曲博士 QE 复习的西方音乐史学习网站。六个展厅与 39 章导航按照 Burkholder、Grout、Palisca 的 *A History of Western Music*（第 10 版，2019）编排。39 章均已发布首批专题与训练，具体覆盖和复核状态见 [内容进度](CONTENT_PROGRESS.md)。
 
 ## 本地运行
 
@@ -29,7 +29,7 @@ npm run dev
 | `src/styles/` | 基础设计变量、时期主题及响应式布局 |
 | `src/data/` | 可导入的 JSON 章节、人物、作品、概念、关系与练习示例 |
 | `src/lib/listening.ts` | QE 曲库、聆听室、盲听的链接和曲目 ID 适配 |
-| `src/lib/study.tsx` | 浏览器内最近阅读与章节收藏 |
+| `src/lib/study.tsx` | 本机阅读、收藏、练习、复习安排与备份 |
 | `public/art/`、`public/licenses/` | WebP 插图与字体许可 |
 
 ## 视觉素材
@@ -41,3 +41,5 @@ npm run dev
 ## 学习与内容管理
 
 [Training Arena](https://zchang592.github.io/qelisteninglist/music-odyssey/#/training) 和每日复习共用本机记录，可在 My Progress 导出和恢复。浏览器内内容整理请使用 [Content Studio](https://zchang592.github.io/qelisteninglist/music-odyssey/#/studio)，参考 [导入规范](CONTENT_SCHEMA.md) 与 [资料整理提示词](CONTENT_IMPORT_PROMPT.md)。
+
+[第 1 章样本包](public/ahwm10-ch01-v1.json) 可单独导入。网站使用 [合并后的正式包](src/data/catalog.json)，按教材核心程度提供复习建议。教师尚未确认考试范围。

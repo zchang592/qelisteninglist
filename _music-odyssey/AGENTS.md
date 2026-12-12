@@ -21,3 +21,8 @@
 - 保留曲目库、聆听室、盲听和 Music Odyssey 的互相跳转入口。按需读取 QE 配置，避免克隆或修改音频分支。
 - 音频与账号入口集中在适配层演进。保持既有 `qeWorkId`，用独立的 `nawmNumber` 保存教材选集编号。禁止把凭据或整套音频复制到仓库。
 - 云任务使用当前 checkout，只有用户要求时才创建 Git worktree。发布前运行 `npm run build:pages` 并核对基路径、哈希路由与外链。
+
+## 教材数据维护
+
+- 更新正式内容时同步维护 [CONTENT_PROGRESS.md](CONTENT_PROGRESS.md)。逐条保留教材页码、PDF 页序、版本及独立曲库来源。按章节区分已发布专题和人工复核进度。
+- 通过 `npm run content -- 路径.json` 预检，正式包合并时追加 `--publish`。原始教材、全文提取结果、私人笔记与录音保留在私有环境。

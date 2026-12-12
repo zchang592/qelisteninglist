@@ -113,7 +113,7 @@ export function Studio() {
       <label>搜索<input type="search" value={query} onChange={e=>setQuery(e.target.value)}/></label>
     </div>
     <p>目录 {eras.length} 个时期 · {chapters.length} 章 · {groups.map(g=>g+' '+data[g].length).join(' · ')}</p>
-    <p>{['Composer','Work','Concept','Technique','Genre','Institution','Event'].map(t=>t+' '+data.knowledge.filter(n=>n.type===t).length).join(' · ')}</p>
+    <p>{['Composer','Performer','Work','Concept','Technique','Genre','Institution','Event'].map(t=>t+' '+data.knowledge.filter(n=>n.type===t).length).join(' · ')}</p>
     <p>{['draft','reviewed','published'].map(t=>t+' '+rows.filter(r=>r.row.status===t).length).join(' · ')}</p>
     {dataset==='local' && <button className="plain" onClick={()=>setSelected(filtered.filter(r=>r.row.status!=='draft').map(r=>r.key))}>仅选入当前筛选中已审核的记录</button>}
     <div className="studio-grid">

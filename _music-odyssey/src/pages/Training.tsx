@@ -85,7 +85,7 @@ function TrainingSetup({ mode }: { mode: Mode }) {
   const [params] = useSearchParams();
   const retry = params.get('retry');
   const target = params.get('node');
-  const [era,setEra] = useState('');
+  const [era,setEra] = useState(params.get('era') ?? '');
   const [chapter,setChapter] = useState(params.get('chapter') ?? '');
   const [level,setLevel] = useState('');
   const [kind,setKind] = useState('composition');

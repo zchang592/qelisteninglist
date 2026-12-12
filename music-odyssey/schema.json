@@ -297,6 +297,7 @@
             "type": "string",
             "enum": [
               "Composer",
+              "Performer",
               "Work",
               "Genre",
               "Technique",

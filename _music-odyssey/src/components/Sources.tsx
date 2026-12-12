@@ -4,7 +4,7 @@ import type { Ref } from '../data/model';
 export function Sources({ refs }: { refs: Ref[] }) {
   return <details className="sources">
     <summary>Sources · 来源</summary>
-    {refs.map((ref,i) => {
+    {Array.from(new Map(refs.map(ref => [JSON.stringify(ref),ref])).values()).map((ref,i) => {
       const source = library.sources.find(entry => entry.id === ref.sourceId)!;
       return <p key={i}>
         {source.type === 'supplement' && '【补充知识】'}

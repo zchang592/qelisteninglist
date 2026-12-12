@@ -18,7 +18,7 @@ export function Graph({ pool, eras, initial }: { initial: string; pool: Knowledg
   const edges = relationships.filter(edge => [edge.from,edge.to].includes(center?.id));
   const connected = new Set(edges.flatMap(e => [e.from,e.to]));
   for (const n of knowledge) {
-    if (n.composerId === center?.id || n.id === center?.composerId) connected.add(n.id);
+    if (center && (n.composerId === center.id || n.id === center.composerId)) connected.add(n.id);
   }
   const neighbors = knowledge.filter(n => connected.has(n.id) && n.id !== center?.id);
   function select(id: string) {
@@ -69,6 +69,8 @@ export function Graph({ pool, eras, initial }: { initial: string; pool: Knowledg
         <small>{center.type} · {label(center)}</small>
         <h2>{center.title}</h2>
         <p>{center.note}</p>
+        {center.composerId && <p>作曲家 · {node(center.composerId).title}</p>}
+        {neighbors.length===0 && <p>尚无已核对的直接关联，可切换节点或阅读本章。</p>}
         <Sources refs={center.refs}/>
         {edges.map(edge => <div key={edge.id}>
           <p>{edge.basis === 'study' ? '学习关联' : '历史关联'} · {node(edge.from).title} / {edge.kind} / {node(edge.to).title}</p>

@@ -1,5 +1,5 @@
 import { z } from 'zod';
-import { demonstration, knowledge, library, node, relationships } from '../data';
+import { dateLabels, demonstration, knowledge, library, node, relationships } from '../data';
 import type { Knowledge, Ref } from '../data/model';
 
 export const grades = ['Again','Hard','Good','Easy'] as const;
@@ -75,7 +75,7 @@ export type Task = {
   id: string; ids: string[]; prompt: string; answer: string; explanation: string; difficulty: number;
   refs: Ref[]; aliases?: string[]; clues?: string[];
 };
-export const dates = { birth: '出生', composition: '创作', premiere: '首演', publication: '出版', event: '事件', death: '逝世' };
+export const dates = dateLabels;
 export function exact(item: Knowledge) {
   return !item.disputed && item.date?.precision === 'exact' ? item.date : undefined;
 }

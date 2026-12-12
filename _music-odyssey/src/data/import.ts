@@ -80,7 +80,7 @@ export function validate(value: unknown, base: Pack = emptyPack(), release = fal
     if (n.composerId && (n.type!=='Work' || nodes.get(n.composerId)?.type!=='Composer')) error(key,'作曲家引用无效');
     const d=n.date;
     if (d?.precision==='range' && d.end<d.year) error(key,'起止年份颠倒');
-    if (d && !({birth:['Composer'],death:['Composer'],event:['Event','Institution'],composition:['Work'],premiere:['Work'],publication:['Work']}[d.kind].includes(n.type))) error(key,'日期类型与实体不符');
+    if (d && !({birth:['Composer','Performer'],death:['Composer','Performer'],event:['Event','Institution'],composition:['Work'],premiere:['Work'],publication:['Work']}[d.kind].includes(n.type))) error(key,'日期类型与实体不符');
   }
   for (const e of full.relationships) {
     if (!nodes.has(e.from) || !nodes.has(e.to) || e.from===e.to) error('relationships/'+e.id,'关系端点无效');

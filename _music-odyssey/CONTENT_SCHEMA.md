@@ -21,3 +21,5 @@ git push origin HEAD:main
 ```
 
 发布文件仅包含原创整理及可公开来源定位。请保留教材、原始笔记、个人备份和未审核内容在仓库外。
+
+人物按资料中承担的角色区分。Composer 可作为作品的 composerId，Performer 通过有来源的关系关联演出或录音。两者均可记录出生和逝世年份。NAWM 同一编号下的子选段分别使用稳定 ID，保留 catalogId 的整数部分，完整编号及字母写入 excerpt。

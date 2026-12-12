@@ -25,6 +25,7 @@ export function HistoricalTimeline({ events }: { events: HistoricalEvent[] }) {
       <div>
         <h3 lang="en">{event.title}</h3>
         <p>{event.note}</p>
+        <Sources refs={event.refs}/>
       </div>
     </li>)}
   </ol>;
@@ -39,13 +40,16 @@ export function KnowledgeList({ entries }: {
       const priority = {remember:'必须记住',understand:'应该理解',identify:'建议辨认',extend:'扩展知识'};
       return <li key={entry.id}>
       {entry.dates && <span className="eyebrow" lang="en">{entry.dates}</span>}
-      <h3 lang="en">{entry.title}</h3>
+      <h3>{entry.title}{item.titleZh && <small> · {item.titleZh}</small>}</h3>
       {item.priority && <small>复习建议 · {priority[item.priority]}</small>}
       {item.composerId && <p>{node(item.composerId).title}</p>}
       <p>{entry.note}</p>
       {item.points?.map(point=><p key={point}>{point}</p>)}
       <Sources refs={item.refs}/>
-      <Link className="text-link" to={'/training/memory?node='+item.id}>训练 →</Link>
+      <div className="controls">
+        <Link className="text-link" to={'/training/memory?node='+item.id}>训练 →</Link>
+        <Link className="text-link" to={'/training/civilization?node='+item.id}>关联图谱</Link>
+      </div>
     </li>})}
   </ul>;
 }

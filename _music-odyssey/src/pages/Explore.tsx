@@ -4,6 +4,7 @@ import { ChapterIndex } from '../components/ChapterIndex';
 import { EmptyState, PageIntro, useTitle } from '../components/Elements';
 import { Timeline } from '../components/EraCards';
 import { Icon } from '../components/Icon';
+import { normalize } from '../lib/practice';
 import { knowledge, chaptersIn, chapterNumber, eras, eraPath } from '../data';
 import { eraArt } from '../lib/art';
 
@@ -12,12 +13,12 @@ export function Explore() {
   const [params, setParams] = useSearchParams();
   const [query, setQuery] = useState('');
   const eraFilter = eras.find((era) => era.id === params.get('era'));
-  const search = query.trim().toLocaleLowerCase();
+  const search = normalize(query);
   const groups = (eraFilter ? [eraFilter] : eras)
     .map((era) => ({ era, chapters: chaptersIn(era).filter((chapter) =>
       [chapter.title,chapter.context ?? '', ...knowledge.filter(n=>n.chapterIds.includes(chapter.id))
         .flatMap(n=>[n.title,n.titleZh ?? '',...n.aliases ?? [],...n.tags ?? []]), String(chapter.id), chapterNumber(chapter.id), era.title, era.titleZh]
-        .some((part) => part.toLocaleLowerCase().includes(search))
+        .some((part) => normalize(part).includes(search))
     ) }))
     .filter((group) => group.chapters.length > 0);
   const count = groups.reduce((sum, group) => sum + group.chapters.length, 0);

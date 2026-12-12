@@ -77,7 +77,7 @@ function Chronology({ exercise, finish, answered }: {
   const [order,setOrder] = useState(items);
   const [choice,setChoice] = useState('');
   const year = (n: Knowledge) => exact(n)!.year;
-  const correct = [...items].sort((a,b) => year(a)-year(b));
+  const correct = kind === 'era' ? items : [...items].sort((a,b) => year(a)-year(b));
   const single = kind === 'era' || kind === 'place';
   const event = items[0];
   const start = kind === 'place' ? Math.floor(year(event)/100)*100 : 0;
@@ -90,7 +90,7 @@ function Chronology({ exercise, finish, answered }: {
   return <>
     {single ? <>
       <h2>{event.title}</h2>
-      {kind === 'era' ? <label>选择所属时期
+      {kind === 'era' ? <label>按教材章节选择所属时期
         <select value={choice} disabled={answered} onChange={e => setChoice(e.target.value)}>
           <option value="">选择时期</option>
           {eras.map(era => <option value={era.id} key={era.id}>{era.title}</option>)}

@@ -28,7 +28,7 @@ export const entities = {
     sections: z.array(z.strictObject({ heading: text, body: text, refs: metadata.refs })).optional(),
   }),
   knowledge: z.strictObject({
-    id, ...metadata, type: z.enum(['Composer','Work','Genre','Technique','Concept','Event','Institution']),
+    id, ...metadata, type: z.enum(['Composer','Performer','Work','Genre','Technique','Concept','Event','Institution']),
     title: text, titleZh: text.optional(), aliases: z.array(text).optional(), note: text,
     chapterIds: z.array(chapterId).min(1), eraIds: z.array(id).min(1), tags: z.array(text).optional(),
     priority: z.enum(['remember','understand','identify','extend']).optional(), points: z.array(text).optional(),
