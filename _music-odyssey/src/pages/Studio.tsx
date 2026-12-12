@@ -1,3 +1,5 @@
+import { CloudDraft } from '../components/CloudDraft';
+import { useAccount } from '../lib/account';
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { PageIntro, useTitle } from '../components/Elements';
@@ -8,7 +10,7 @@ import { download } from '../lib/study';
 import { eras, chapters } from '../data';
 
 const format = (value: unknown) => JSON.stringify(value,null,2);
-function loadDraft() {
+function loadDraft(localKey:string) {
   try {
     return { pack:validate(JSON.parse(localStorage.getItem(localKey) ?? 'null') ?? emptyPack(),published), error:'' };
   } catch { return { pack:emptyPack(), error:'本地数据读取失败，请从备份恢复。' }; }
@@ -21,7 +23,9 @@ function title(row: Row) {
 }
 export function Studio() {
   useTitle('Content Studio');
-  const [initial]=useState(loadDraft);
+  const {user}=useAccount();
+  const workspace=user?localKey+':'+user.id:localKey;
+  const [initial]=useState(()=>loadDraft(workspace));
   const [draft,setDraft]=useState(initial.pack);
   const [message,setMessage]=useState(initial.error);
   const [pending,setPending]=useState<Pack>();
@@ -44,7 +48,7 @@ export function Studio() {
   }
   function save(pack: Pack) {
     validate(pack,published);
-    localStorage.setItem(localKey,format(pack));
+    localStorage.setItem(workspace,format(pack));
     setDraft(pack);
     setPending(undefined);
     setSelected([]);
@@ -68,7 +72,7 @@ export function Studio() {
   function output(preview=false) {
     const pack=releasePack(draft,selected,published);
     if (preview) {
-      localStorage.setItem(previewKey,format(pack));
+      sessionStorage.setItem(previewKey,format(pack));
       location.href='#/explore';
       location.reload();
     } else {
@@ -78,6 +82,7 @@ export function Studio() {
   }
   return <div className="container simple-page studio">
     <PageIntro title="Content Studio" label="本机内容工作区" description="在此浏览器整理、审核和预览资料。公开发布需导出已审核的内容包，再通过仓库构建。"/>
+    <CloudDraft draft={draft} stage={setPending}/>
     <div className="drop" onDragOver={e=>e.preventDefault()} onDrop={e=>{e.preventDefault();read(e.dataTransfer.files[0]);}}>
       <label>拖入或选择 JSON 内容包 <input type="file" accept=".json" onChange={e=>{read(e.target.files?.[0]);e.target.value='';}}/></label>
       <p><a href={import.meta.env.BASE_URL+'minimal.json'} download>最小示例 ↓</a> · <a href={import.meta.env.BASE_URL+'example.json'} download>完整示例 ↓</a> · <a href={import.meta.env.BASE_URL+'schema.json'} download>Schema ↓</a></p>

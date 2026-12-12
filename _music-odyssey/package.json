@@ -9,8 +9,8 @@
   "scripts": {
     "dev": "vite",
     "check": "tsc --noEmit",
-    "build": "npm run check && vite build",
-    "build:pages": "npm run build -- --outDir ../music-odyssey --emptyOutDir",
+    "build": "npm run check && vite build && node scripts/worker.mjs dist",
+    "build:pages": "npm run check && vite build --outDir ../music-odyssey --emptyOutDir && node scripts/worker.mjs ../music-odyssey",
     "preview": "vite preview",
     "content": "tsx scripts/content.ts"
   },

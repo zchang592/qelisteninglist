@@ -111,7 +111,7 @@ export function releasePack(draft: Pack, selected: string[], base: Pack) {
 export let previewActive = false;
 export function loadLibrary() {
   try {
-    const preview=localStorage.getItem(previewKey);
+    const preview=sessionStorage.getItem(previewKey);
     if (preview) {
       const merged=merge(published,validate(JSON.parse(preview),published,true));
       previewActive=true;

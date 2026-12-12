@@ -188,3 +188,11 @@ summary { cursor:pointer; }
 .studio, .studio pre, .sources { overflow-wrap:anywhere; }
 .studio [role=status] { white-space:pre-wrap; color:var(--accent); }
 @media(max-width:690px) { .studio-grid { grid-template-columns:1fr; } .studio-list {max-height:38vh;} }
+.od-panel { background:var(--paper-light); border-top:2px solid var(--accent); padding:clamp(16px,3vw,36px); margin:20px 0; line-height:1.65; overflow-wrap:anywhere; }
+.od-panel h2 {font-size:var(--section); line-height:1.2}
+.od-panel details {padding:12px 0;border-top:1px solid var(--line)}
+.od-panel summary {cursor:pointer}
+.od-panel p {margin:.6em 0}
+.od-avatar svg {display:block;width:48px}
+.od-toast {position:fixed;bottom:20px;left:50%;transform:translateX(-50%);z-index:100}
+.od-status {font-size:.8rem;color:var(--muted);padding-block:8px}

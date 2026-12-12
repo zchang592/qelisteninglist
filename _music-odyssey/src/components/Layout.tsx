@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Link, NavLink, Outlet, useLocation } from 'react-router-dom';
 import { Icon, Lyre } from './Icon';
+import { useStudy } from '../lib/study';
 import { previewKey } from '../data/import';
 import { listening } from '../lib/listening';
 
@@ -11,10 +12,11 @@ const sections = [
 ];
 
 export function Layout() {
+  const {status,needsChoice}=useStudy();
   const { pathname } = useLocation();
   const [menuOpen, setMenuOpen] = useState(false);
   let preview = false;
-  try { preview = !!localStorage.getItem(previewKey); } catch { /* Storage unavailable */ }
+  try { preview = !!sessionStorage.getItem(previewKey); } catch { /* Storage unavailable */ }
   const onAtlasPage = /^\/(eras|chapters)\//.test(pathname);
 
   useEffect(() => {
@@ -28,7 +30,7 @@ export function Layout() {
       document.getElementById('main-content')?.focus();
     }}>跳转至内容</a>
     {preview && <div className="container">本地预览 · 作答独立统计 <button className="plain" onClick={()=>{
-      localStorage.removeItem(previewKey);
+      sessionStorage.removeItem(previewKey);
       location.reload();
     }}>退出预览</button></div>}
     <header className="site-header">
@@ -58,6 +60,7 @@ export function Layout() {
       </div>
     </header>
     <main id="main-content" tabIndex={-1}>
+      {pathname!=='/progress'&&(needsChoice||status.includes('失败')||!navigator.onLine)&&<div className="container od-status"><Link to="/progress">{navigator.onLine?status:'离线学习'}{needsChoice?' · 请选择是否合并游客记录':''} →</Link></div>}
       <Outlet/>
     </main>
     <footer className="site-footer">

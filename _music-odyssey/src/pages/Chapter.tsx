@@ -46,7 +46,7 @@ function ChapterReading({ chapter, era }: { chapter: ChapterRecord; era: Era }) 
   const previous = chapterAt(chapter.id - 1);
   const next = chapterAt(chapter.id + 1);
 
-  useEffect(() => { rememberChapter(chapter.id); }, [chapter.id, rememberChapter]);
+  useEffect(() => { rememberChapter(chapter.id,active); }, [chapter.id, active, rememberChapter]);
 
   const panels = {
     context: chapter.context

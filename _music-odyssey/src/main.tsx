@@ -1,3 +1,5 @@
+import {AccountProvider} from './lib/account';
+import './lib/offline';
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import { HashRouter, Route, Routes } from 'react-router-dom';
@@ -21,7 +23,7 @@ import './styles/study.css';
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
     <HashRouter>
-      <StudyProvider>
+      <AccountProvider><StudyProvider>
         <Routes>
           <Route element={<Layout/>}>
             <Route path="studio" element={<Studio/>}/>
@@ -37,7 +39,7 @@ createRoot(document.getElementById('root')!).render(
             <Route path="*" element={<NotFound/>}/>
           </Route>
         </Routes>
-      </StudyProvider>
+      </StudyProvider></AccountProvider>
     </HashRouter>
   </StrictMode>,
 );

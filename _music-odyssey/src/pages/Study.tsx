@@ -1,3 +1,4 @@
+import { Account } from '../components/Account';
 import { StudyStats, Daily } from '../components/Records';
 import { Link } from 'react-router-dom';
 import { EmptyState, ExternalLink, PageIntro, TextLink, useTitle } from '../components/Elements';
@@ -32,19 +33,19 @@ export function DailyStudy() {
 
 export function Progress() {
   useTitle('My Progress');
-  const { lastChapterId, bookmarkedIds, toggleBookmark } = useStudy();
+  const { section,lastChapterId, bookmarkedIds, toggleBookmark } = useStudy();
   const recent = lastChapterId === null ? undefined : chapterAt(lastChapterId);
   const bookmarks = chapters.filter((chapter) => bookmarkedIds.includes(chapter.id));
 
   return <div className="container simple-page">
-    <PageIntro label="个人学习中心" title="My Progress" description="学习记录仅保存在当前浏览器，尚未跨设备同步。外站听辨记录单独保存。"/>
-    <div className="progress-library">
+    <PageIntro label="个人学习中心" title="My Progress" description="登录后可同步学习记录。原站听辨成绩单独保存。"/>
+    <Account/><div className="progress-library">
       <section aria-labelledby="recent-title">
         <h2 id="recent-title" lang="en">Continue Your Journey</h2>
         {recent ? <div className="recent-chapter">
           <p className="eyebrow" lang="en">CHAPTER {chapterNumber(recent.id)}</p>
           <h3 lang="en">{recent.title}</h3>
-          <TextLink to={chapterPath(recent.id)}>Continue reading</TextLink>
+          <TextLink to={chapterPath(recent.id)+"?section="+encodeURIComponent(section)}>Continue reading</TextLink>
         </div> : <>
           <EmptyState>还未打开章节。从历史探索开始你的阅读。</EmptyState>
           <TextLink to="/explore">Explore the Atlas</TextLink>

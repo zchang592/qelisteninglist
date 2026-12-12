@@ -15,7 +15,7 @@ const desk: { title: string; description: string; path: string; icon: IconName }
 
 export function Home() {
   useTitle();
-  const { lastChapterId } = useStudy();
+  const { lastChapterId, section } = useStudy();
   const resume = lastChapterId === null ? undefined : chapterAt(lastChapterId);
 
   return <>
@@ -27,7 +27,7 @@ export function Home() {
         <p className="hero-description">沿六个历史时期，探索西方音乐的作品、技法与流变。</p>
         <div className="hero-actions">
           <Link className="button" to="/explore" lang="en">Explore the Atlas<Icon name="right" size={19}/></Link>
-          <TextLink to={chapterPath(resume?.id ?? 1)}>Continue Your Journey</TextLink>
+          <TextLink to={chapterPath(resume?.id ?? 1)+'?section='+encodeURIComponent(section)}>Continue Your Journey</TextLink>
         </div>
         {resume && <p className="resume-label">上次阅读 <span lang="en">{resume.title}</span></p>}
       </div>

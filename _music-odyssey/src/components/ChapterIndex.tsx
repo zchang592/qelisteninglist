@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { chapterNumber, chapterPath, type Chapter, type HistoricalEvent } from '../data';
 import { Sources } from './Sources';
+import { useStudy } from '../lib/study';
 import { node } from '../data';
 import { Icon } from './Icon';
 
@@ -34,6 +35,7 @@ export function HistoricalTimeline({ events }: { events: HistoricalEvent[] }) {
 export function KnowledgeList({ entries }: {
   entries: { id: string; title: string; note: string; dates?: string }[];
 }) {
+  const {stars,toggleStar}=useStudy();
   return <ul className="knowledge-list">
     {entries.map((entry) => {
       const item = node(entry.id);
@@ -49,6 +51,7 @@ export function KnowledgeList({ entries }: {
       <div className="controls">
         <Link className="text-link" to={'/training/memory?node='+item.id}>训练 →</Link>
         <Link className="text-link" to={'/training/civilization?node='+item.id}>关联图谱</Link>
+        <button className="plain text-link" aria-pressed={stars.includes(item.id)} onClick={()=>toggleStar(item.id)}>{stars.includes(item.id)?'已收藏':'收藏'}</button>
       </div>
     </li>})}
   </ul>;

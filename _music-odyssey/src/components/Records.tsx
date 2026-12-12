@@ -8,8 +8,8 @@ import { ExternalLink } from './Elements';
 import { Session, timelineRounds, type Exercise } from './Practice';
 
 export function Daily() {
-  const {stats} = useStudy();
-  const [minutes,setMinutes] = useState(15);
+  const {stats,minutes:goal} = useStudy();
+  const [minutes,setMinutes] = useState(goal);
   const [queue,setQueue] = useState<Exercise[]>();
   function plan() {
     const cards = ordered(tasks.filter(q=>!q.clues),stats.items);
@@ -42,7 +42,7 @@ function Backup() {
   const [incoming,setIncoming] = useState<ReturnType<typeof parseBackup>>();
   const [message,setMessage] = useState('');
   function apply(merge: boolean) {
-    if (!incoming || (!merge && !confirm('替换会覆盖此浏览器的全部学习记录。确定继续？'))) return;
+    if (!incoming || (!merge && !confirm('替换会覆盖当前学习记录，登录后还会同步替换云端记录。确定继续？'))) return;
     try {
       restore(incoming,merge);
       setMessage('记录已恢复');

@@ -43,3 +43,7 @@ npm run dev
 [Training Arena](https://zchang592.github.io/qelisteninglist/music-odyssey/#/training) 和每日复习共用本机记录，可在 My Progress 导出和恢复。浏览器内内容整理请使用 [Content Studio](https://zchang592.github.io/qelisteninglist/music-odyssey/#/studio)，参考 [导入规范](CONTENT_SCHEMA.md) 与 [资料整理提示词](CONTENT_IMPORT_PROMPT.md)。
 
 [第 1 章样本包](public/ahwm10-ch01-v1.json) 可单独导入。网站使用 [合并后的正式包](src/data/catalog.json)，按教材核心程度提供复习建议。教师尚未确认考试范围。
+
+## 账号与离线
+
+[My Progress](https://zchang592.github.io/qelisteninglist/music-odyssey/#/progress) 提供登录、同步状态、备份及安装说明。游客继续在本机学习。云端启用与限制见 [同步说明](SYNC.md)。
