@@ -24,3 +24,7 @@
 3. Phase 04 导入正式教材资料。
 4. Phase 05 接入现有 Supabase 账号、跨设备同步与 PWA。
 5. Phase 06 深度整合曲库、乐谱辨认与模拟考试。
+
+## Phase 03
+
+Content Studio 位于 `#/studio`。本地导入、冲突预览、编辑、审核、备份、试读和发布包导出共用 1.0 模型。静态站以仓库 catalog.json 为正式内容。导入说明见 [CONTENT_SCHEMA.md](CONTENT_SCHEMA.md)，整理指令见 [CONTENT_IMPORT_PROMPT.md](CONTENT_IMPORT_PROMPT.md)。

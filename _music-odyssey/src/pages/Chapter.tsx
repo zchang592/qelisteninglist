@@ -1,3 +1,5 @@
+import { Sources } from '../components/Sources';
+import { library, knowledge, node } from '../data';
 import { useEffect } from 'react';
 import { Link, useParams, useSearchParams } from 'react-router-dom';
 import { HistoricalTimeline, KnowledgeList } from '../components/ChapterIndex';
@@ -28,12 +30,16 @@ function ChapterReading({ chapter, era }: { chapter: ChapterRecord; era: Era }) 
   const bookmarked = bookmarkedIds.includes(chapter.id);
   const [active, label] = sections.find(([key]) => key === params.get('section')) ?? sections[0];
   const related = (entry: { chapterIds: number[] }) => entry.chapterIds.includes(chapter.id);
-  const figures = composers.filter(related);
+  const record = library.chapters.find(c=>c.id===chapter.id);
+  const entries = knowledge.filter(related);
+  const figures = knowledge.filter(n=>['Composer','Institution'].includes(n.type) && related(n));
+  const refs = [...record?.refs ?? [],...entries.flatMap(n=>n.refs)];
+  const prompts = library.questions.filter(q=>q.knowledgeIds.some(id=>entries.some(n=>n.id===id)));
   const pieces = works.filter(related);
   const chapterConcepts = concepts.filter(related);
   const techniques = chapterConcepts.filter((entry) => entry.kind === 'Technique');
   const terms = chapterConcepts.filter((entry) => entry.kind === 'Concept');
-  const edges = relationships.filter((edge) => chapterConcepts.some((entry) => entry.id === edge.from || entry.id === edge.to));
+  const edges = relationships.filter((edge) => entries.some((entry) => entry.id === edge.from || entry.id === edge.to));
   const previous = chapterAt(chapter.id - 1);
   const next = chapterAt(chapter.id + 1);
 
@@ -41,7 +47,8 @@ function ChapterReading({ chapter, era }: { chapter: ChapterRecord; era: Era }) 
 
   const panels = {
     context: chapter.context
-      ? <p className="reading-copy">{chapter.context}</p>
+      ? <><p className="reading-copy">{chapter.context}</p>
+        {record?.sections?.map(s=><section key={s.heading}><h3>{s.heading}</h3><p className="reading-copy">{s.body}</p><Sources refs={s.refs}/></section>)}</>
       : <EmptyState>本章的历史背景待导入。可切换到其他学习区域。</EmptyState>,
     figures: figures.length ? <KnowledgeList entries={figures}/> : <EmptyState>本章的人物资料待导入。</EmptyState>,
     works: pieces.length ? <KnowledgeList entries={pieces}/> : <EmptyState>本章的代表作品待导入。</EmptyState>,
@@ -51,19 +58,19 @@ function ChapterReading({ chapter, era }: { chapter: ChapterRecord; era: Era }) 
     connections: edges.length ? <ul className="knowledge-list">
       {edges.map((edge) => <li key={edge.id}>
         <span className="eyebrow" lang="en">{edge.kind}</span>
-        <h3 lang="en">{concepts.find((entry) => entry.id === edge.from)?.title} → {concepts.find((entry) => entry.id === edge.to)?.title}</h3>
-        <p>{edge.note}</p>
+        <h3 lang="en">{node(edge.from).title} → {node(edge.to).title}</h3>
+        <p>{edge.basis==='study'?'学习关联':'历史关联'} · {edge.note}</p><Sources refs={edge.refs}/>
       </li>)}
     </ul> : <EmptyState>人物、作品与概念的关联待导入。</EmptyState>,
     listening: pieces.length ? <ul className="knowledge-list listening-list">
       {pieces.map((work) => {
-        const target = listeningForWork(work);
+        const links = library.listening_links.filter(l=>l.workId===work.id);
         return <li key={work.id}>
-          <h3 lang="en">{work.title}</h3>
-          <p>{work.note}</p>
-          {target.qeWorkId !== undefined && <p className="eyebrow" lang="en">QE work {chapterNumber(target.qeWorkId)}</p>}
-          {work.nawmNumber && <p className="eyebrow" lang="en">NAWM {work.nawmNumber}</p>}
-          <ExternalLink href={target.href} className="text-link">{target.title}</ExternalLink>
+          <h3>{work.title}</h3>
+          <p>{work.listening ?? '声音线索待听辨核查。'}</p>
+          {links.map(l=><div key={l.id}><p>{l.catalog}:{String(l.catalogId).padStart(3,'0')} · {l.excerpt} · {l.mapping}</p>
+            <Sources refs={l.refs}/></div>)}
+          <ExternalLink href={listeningForWork(work).href} className="text-link">{listeningForWork(work).title}</ExternalLink>
         </li>;
       })}
     </ul> : <>
@@ -71,16 +78,13 @@ function ChapterReading({ chapter, era }: { chapter: ChapterRecord; era: Era }) 
       <ExternalLink href={listening.archive.href} className="text-link">Browse the Listening Archive</ExternalLink>
     </>,
     review: <>
-      <EmptyState>可通过主动回忆练习本章已有的知识点。</EmptyState>
-      <TextLink to={'/training/memory?chapter='+chapter.id}>Memory Cards</TextLink>
+      {prompts.map(q=><details key={q.id} className="sources">
+        <summary>{q.prompt}</summary><p>{q.answer}</p><p>{q.explanation}</p><Sources refs={q.refs}/>
+      </details>)}
+      {entries.length ? <TextLink to={'/training/memory?chapter='+chapter.id}>Memory Cards</TextLink>
+        : <EmptyState>本章复习资料待导入。</EmptyState>}
     </>,
-    references: <div className="reading-copy">
-      <p lang="en">J. Peter Burkholder, Donald Jay Grout, and Claude V. Palisca.<br/>
-        <cite>A History of Western Music</cite>, 10th ed., 2019. Chapter {chapter.id}.</p>
-      {chapter.references?.map((reference) => (
-        <p key={reference.label}>{reference.label}{reference.pages && ' · ' + reference.pages}</p>
-      ))}
-    </div>,
+    references: refs.length ? <Sources refs={refs}/> : <EmptyState>本章暂无已导入来源。</EmptyState>,
   };
 
   return <article className="chapter-page" data-era={era.id}>
@@ -127,6 +131,12 @@ function ChapterReading({ chapter, era }: { chapter: ChapterRecord; era: Era }) 
       <section className="chapter-panel" aria-labelledby="chapter-panel-title">
         <h2 id="chapter-panel-title" lang="en">{label}</h2>
         {panels[active]}
+        {active==='context' && record && <Sources refs={record.refs}/>}
+        {active==='timeline' && entries.filter(n=>n.type==='Event').map(n=><Sources key={n.id} refs={n.refs}/>)}
+        {entries.length>0 && <div className="controls">
+          <TextLink to={'/training/civilization?chapter='+chapter.id}>知识图谱</TextLink>
+          <TextLink to={'/training/memory?chapter='+chapter.id}>主动回忆</TextLink>
+        </div>}
       </section>
       <div className="chapter-pager">
         {previous && <Link to={chapterPath(previous.id)}>

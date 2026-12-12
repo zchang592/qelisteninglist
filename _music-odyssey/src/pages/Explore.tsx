@@ -4,7 +4,7 @@ import { ChapterIndex } from '../components/ChapterIndex';
 import { EmptyState, PageIntro, useTitle } from '../components/Elements';
 import { Timeline } from '../components/EraCards';
 import { Icon } from '../components/Icon';
-import { chaptersIn, chapterNumber, eras, eraPath } from '../data';
+import { knowledge, chaptersIn, chapterNumber, eras, eraPath } from '../data';
 import { eraArt } from '../lib/art';
 
 export function Explore() {
@@ -15,7 +15,8 @@ export function Explore() {
   const search = query.trim().toLocaleLowerCase();
   const groups = (eraFilter ? [eraFilter] : eras)
     .map((era) => ({ era, chapters: chaptersIn(era).filter((chapter) =>
-      [chapter.title, String(chapter.id), chapterNumber(chapter.id), era.title, era.titleZh]
+      [chapter.title,chapter.context ?? '', ...knowledge.filter(n=>n.chapterIds.includes(chapter.id))
+        .flatMap(n=>[n.title,n.titleZh ?? '',...n.aliases ?? [],...n.tags ?? []]), String(chapter.id), chapterNumber(chapter.id), era.title, era.titleZh]
         .some((part) => part.toLocaleLowerCase().includes(search))
     ) }))
     .filter((group) => group.chapters.length > 0);
@@ -44,7 +45,7 @@ export function Explore() {
           </label>
           <label className="filter-search">
             <Icon name="search" size={18}/><span className="sr-only">搜索章节</span>
-            <input type="search" value={query} placeholder="搜索章节" onChange={(event) => setQuery(event.target.value)}/>
+            <input type="search" value={query} placeholder="章节、人物、术语" onChange={(event) => setQuery(event.target.value)}/>
           </label>
         </div>
       </div>

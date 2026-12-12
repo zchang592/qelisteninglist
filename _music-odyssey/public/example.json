@@ -1,0 +1,132 @@
+{
+  "schema_version": "1.0",
+  "package_id": "example-full",
+  "sources": [
+    {
+      "id": "example-notes",
+      "type": "supplement",
+      "title": "原创导入示例",
+      "status": "draft",
+      "visibility": "public"
+    }
+  ],
+  "chapters": [
+    {
+      "id": 14,
+      "context": "练习示例：用音乐中的角色与戏剧动作来理解歌剧。",
+      "status": "draft",
+      "refs": [
+        {
+          "sourceId": "example-notes",
+          "locator": "示例段落 A"
+        }
+      ]
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "example-opera",
+      "type": "Genre",
+      "title": "Opera",
+      "titleZh": "歌剧",
+      "note": "融合戏剧表演与音乐的舞台体裁。",
+      "chapterIds": [
+        14
+      ],
+      "eraIds": [
+        "seventeenth-century"
+      ],
+      "difficulty": 1,
+      "status": "draft",
+      "refs": [
+        {
+          "sourceId": "example-notes",
+          "locator": "示例段落 A"
+        }
+      ]
+    },
+    {
+      "id": "example-orfeo",
+      "type": "Work",
+      "title": "L’Orfeo",
+      "note": "以奥菲欧的神话为题材。",
+      "chapterIds": [
+        14
+      ],
+      "eraIds": [
+        "seventeenth-century"
+      ],
+      "difficulty": 1,
+      "date": {
+        "precision": "exact",
+        "kind": "premiere",
+        "year": 1607
+      },
+      "clues": [
+        "神话题材的戏剧。",
+        "Monteverdi 于 1607 年在曼图亚首演的歌剧。"
+      ],
+      "status": "draft",
+      "refs": [
+        {
+          "sourceId": "example-notes",
+          "locator": "示例段落 A"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "id": "example-relation",
+      "from": "example-orfeo",
+      "to": "example-opera",
+      "kind": "Example of",
+      "basis": "study",
+      "note": "从剧场语境理解体裁。",
+      "status": "draft",
+      "refs": [
+        {
+          "sourceId": "example-notes",
+          "locator": "示例段落 A"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "example-q",
+      "type": "Recall",
+      "knowledgeIds": [
+        "example-orfeo"
+      ],
+      "prompt": "L’Orfeo 的故事取材于哪里？",
+      "answer": "奥菲欧神话。",
+      "explanation": "注意音乐家的身份和故事中歌声的作用。",
+      "difficulty": 1,
+      "status": "draft",
+      "refs": [
+        {
+          "sourceId": "example-notes",
+          "locator": "示例段落 A"
+        }
+      ]
+    }
+  ],
+  "listening_links": [
+    {
+      "id": "example-map",
+      "catalog": "qe",
+      "catalogId": 12,
+      "mapping": "pending",
+      "workId": "example-orfeo",
+      "excerpt": "Overture",
+      "status": "draft",
+      "refs": [
+        {
+          "sourceId": "example-notes",
+          "locator": "示例段落 A"
+        }
+      ]
+    }
+  ]
+}

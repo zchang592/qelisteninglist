@@ -129,7 +129,7 @@ function TrainingSetup({ mode }: { mode: Mode }) {
   }
   return <div className="practice-board">
     {session ? <Session initial={session} onExit={() => setSession(undefined)}/> : <>
-      {pool.some(demonstration) && <p className="notice">演示数据单独标记，练习记录仅存本机。</p>}
+      {pool.some(demonstration) && <p className="notice">演示与本机预览单独统计，练习记录仅存本机。</p>}
       {retry && <p>重练上次题目 · <Link className="text-link" to={'/training/'+mode.id}>切换到自由练习</Link></p>}
       {target && !graph && <p>专项训练 · {knowledge.find(n=>n.id===target)?.title}
         <Link className="text-link" to={'/training/'+mode.id}>全部知识</Link></p>}

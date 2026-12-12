@@ -1,5 +1,7 @@
 import { Link } from 'react-router-dom';
 import { chapterNumber, chapterPath, type Chapter, type HistoricalEvent } from '../data';
+import { Sources } from './Sources';
+import { node } from '../data';
 import { Icon } from './Icon';
 
 export function ChapterIndex({ chapters }: { chapters: Chapter[] }) {
@@ -32,10 +34,18 @@ export function KnowledgeList({ entries }: {
   entries: { id: string; title: string; note: string; dates?: string }[];
 }) {
   return <ul className="knowledge-list">
-    {entries.map((entry) => <li key={entry.id}>
+    {entries.map((entry) => {
+      const item = node(entry.id);
+      const priority = {remember:'必须记住',understand:'应该理解',identify:'建议辨认',extend:'扩展知识'};
+      return <li key={entry.id}>
       {entry.dates && <span className="eyebrow" lang="en">{entry.dates}</span>}
       <h3 lang="en">{entry.title}</h3>
+      {item.priority && <small>复习建议 · {priority[item.priority]}</small>}
+      {item.composerId && <p>{node(item.composerId).title}</p>}
       <p>{entry.note}</p>
-    </li>)}
+      {item.points?.map(point=><p key={point}>{point}</p>)}
+      <Sources refs={item.refs}/>
+      <Link className="text-link" to={'/training/memory?node='+item.id}>训练 →</Link>
+    </li>})}
   </ul>;
 }

@@ -1,0 +1,8 @@
+{
+  "schema_version": "1.0",
+  "package_id": "example-source",
+  "sources": [{
+    "id": "example-notes", "type": "supplement", "title": "原创导入示例",
+    "status": "draft", "visibility": "public"
+  }]
+}

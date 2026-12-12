@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Link, NavLink, Outlet, useLocation } from 'react-router-dom';
 import { Icon, Lyre } from './Icon';
+import { previewKey } from '../data/import';
 import { listening } from '../lib/listening';
 
 const sections = [
@@ -12,6 +13,8 @@ const sections = [
 export function Layout() {
   const { pathname } = useLocation();
   const [menuOpen, setMenuOpen] = useState(false);
+  let preview = false;
+  try { preview = !!localStorage.getItem(previewKey); } catch { /* Storage unavailable */ }
   const onAtlasPage = /^\/(eras|chapters)\//.test(pathname);
 
   useEffect(() => {
@@ -24,6 +27,10 @@ export function Layout() {
       event.preventDefault();
       document.getElementById('main-content')?.focus();
     }}>跳转至内容</a>
+    {preview && <div className="container">本地预览 · 作答独立统计 <button className="plain" onClick={()=>{
+      localStorage.removeItem(previewKey);
+      location.reload();
+    }}>退出预览</button></div>}
     <header className="site-header">
       <div className="container header-inner">
         <Link to="/" className="brand" aria-label="Music Odyssey 首页" onClick={() => setMenuOpen(false)}>
@@ -60,6 +67,7 @@ export function Layout() {
         <nav aria-label="页脚导航">
           <Link to="/explore">Explore</Link>
           <Link to="/listening">Listening Archive</Link>
+          <Link to="/studio">Content Studio</Link>
           <a href={listening.archive.href}>QE Listening List</a>
         </nav>
       </div>

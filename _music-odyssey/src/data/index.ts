@@ -1,7 +1,7 @@
 import eraRecords from './eras.json';
 import chapterRecords from './chapters.json';
-import demo from './demo.json';
-import { packSchema, type Knowledge, type Pack } from './model';
+import { loadLibrary, previewActive } from './import';
+import type { Knowledge, Pack } from './model';
 
 export interface Era {
   id: string;
@@ -35,7 +35,7 @@ export interface Chapter {
   references?: Reference[];
 }
 
-export const library: Pack = packSchema.parse(demo);
+export const library: Pack = loadLibrary();
 export const eras: Era[] = eraRecords;
 export const knowledge = library.knowledge;
 export const composers = knowledge.filter(item => item.type === 'Composer');
@@ -58,7 +58,7 @@ export function node(id: string): Knowledge {
   return knowledge.find(item => item.id === id)!;
 }
 export function demonstration(entry: Pick<Knowledge,'refs'>) {
-  return entry.refs.some(ref => ref.sourceId === 'demo');
+  return previewActive || entry.refs.some(ref => ref.sourceId === 'demo');
 }
 export function chaptersIn(era: Era) {
   return chapters.filter((chapter) => chapter.eraId === era.id);

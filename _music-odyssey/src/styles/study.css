@@ -177,3 +177,14 @@ summary { cursor:pointer; }
 .round label, .round input { margin:10px 0; }
 .round section { margin-bottom:20px; }
 .practice-board { overflow-wrap:anywhere; }
+.studio .drop { padding:24px; border:1px dashed var(--accent); }
+.studio .drop input { max-width:100%; }
+.studio a { text-decoration:underline; }
+.studio-grid { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.4fr); gap:24px; }
+.studio-row { display:flex; gap:10px; border-bottom:1px solid var(--line); }
+.studio .plain { text-align:left; text-decoration:none; }
+.studio-list { max-height:65vh; overflow:auto; }
+.studio textarea, .studio pre { font: .84rem/1.6 monospace; white-space:pre-wrap; }
+.studio, .studio pre, .sources { overflow-wrap:anywhere; }
+.studio [role=status] { white-space:pre-wrap; color:var(--accent); }
+@media(max-width:690px) { .studio-grid { grid-template-columns:1fr; } .studio-list {max-height:38vh;} }

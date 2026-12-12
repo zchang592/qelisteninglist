@@ -37,3 +37,7 @@ npm run dev
 `public/art/` 中的歌剧院与六个历史时期插图由 OpenAI ImageGen 为本项目生成，依据时期风格创作。随项目部署的 WebP 已裁切压缩。图像是示意插图，手抄谱也仅用于表现视觉风格。站点标志及图标为项目绘制的 SVG。Inter 由 Fontsource 分发，使用 SIL Open Font License 1.1，许可位于 [public/licenses](public/licenses/)。
 
 聆听由 [QE Listening List](https://zchang592.github.io/qelisteninglist/) 提供，两个站点可互相跳转。Music Odyssey 的部署产物不含教材或音频文件。
+
+## 学习与内容管理
+
+[Training Arena](https://zchang592.github.io/qelisteninglist/music-odyssey/#/training) 和每日复习共用本机记录，可在 My Progress 导出和恢复。浏览器内内容整理请使用 [Content Studio](https://zchang592.github.io/qelisteninglist/music-odyssey/#/studio)，参考 [导入规范](CONTENT_SCHEMA.md) 与 [资料整理提示词](CONTENT_IMPORT_PROMPT.md)。

@@ -2,7 +2,8 @@ import { Link, useParams } from 'react-router-dom';
 import { ChapterIndex, HistoricalTimeline, KnowledgeList } from '../components/ChapterIndex';
 import { EmptyState, NotFound, TextLink, useTitle } from '../components/Elements';
 import { Icon } from '../components/Icon';
-import { chaptersIn, chapterPath, composers, concepts, eras, eraPath, works, type Era as EraRecord } from '../data';
+import { chaptersIn, chapterPath, composers, library, knowledge, concepts, eras, eraPath, works, type Era as EraRecord } from '../data';
+import { mastery, progressKey } from '../lib/practice';
 import { eraArt } from '../lib/art';
 import { useStudy } from '../lib/study';
 
@@ -13,7 +14,7 @@ function EraExhibit({ era }: { era: EraRecord }) {
   const inEra = (entry: { chapterIds: number[] }) => entry.chapterIds.some((id) => chapterIds.has(id));
   const techniques = concepts.filter((entry) => entry.kind === 'Technique' && inEra(entry));
   const events = group.flatMap((chapter) => chapter.events ?? []);
-  const { lastChapterId, bookmarkedIds } = useStudy();
+  const { lastChapterId, bookmarkedIds, stats } = useStudy();
   const recent = group.find((chapter) => chapter.id === lastChapterId);
   const saved = group.filter((chapter) => bookmarkedIds.includes(chapter.id));
   const index = eras.indexOf(era);
@@ -54,13 +55,14 @@ function EraExhibit({ era }: { era: EraRecord }) {
           <h2 id="era-progress" lang="en">Learning Progress</h2>
           {recent ? <TextLink to={chapterPath(recent.id)}>最近阅读 · Chapter {recent.id}</TextLink>
             : <p>打开本时期的任一章节，即可从首页继续阅读。</p>}
+          <p>已掌握 {knowledge.filter(inEra).filter(n=>mastery(stats.nodes.get(progressKey(n)))==='已掌握').length} / {knowledge.filter(inEra).length}</p>
           {saved.length > 0 && <p>已收藏 {saved.length} 章</p>}
           <Link className="subtle-link" to="/progress">My Progress</Link>
         </section>
       </div>
 
       <section className="era-collections" aria-labelledby="era-collection-title">
-        <p className="eyebrow"><span/>示例展品</p>
+        <p className="eyebrow"><span/>{library.package_id==='demo-v1'?'示例展品':'知识索引'}</p>
         <h2 id="era-collection-title" lang="en">In the Collection</h2>
         <div className="collection-grid">
           <section><h3 lang="en">Key Figures</h3><KnowledgeList entries={composers.filter(inEra)}/></section>

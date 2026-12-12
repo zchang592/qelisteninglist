@@ -5,6 +5,7 @@ import '@fontsource-variable/inter/wght.css';
 import { NotFound } from './components/Elements';
 import { Layout } from './components/Layout';
 import { StudyProvider } from './lib/study';
+import { Studio } from './pages/Studio';
 import { Chapter } from './pages/Chapter';
 import { Era } from './pages/Era';
 import { Explore } from './pages/Explore';
@@ -23,6 +24,7 @@ createRoot(document.getElementById('root')!).render(
       <StudyProvider>
         <Routes>
           <Route element={<Layout/>}>
+            <Route path="studio" element={<Studio/>}/>
             <Route index element={<Home/>}/>
             <Route path="explore" element={<Explore/>}/>
             <Route path="eras/:eraId" element={<Era/>}/>

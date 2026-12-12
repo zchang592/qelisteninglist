@@ -163,7 +163,7 @@ export function Session({ initial, daily, onExit }: { initial: Exercise[]; daily
     }
   }
   return <section key={index} className="round">
-    <p className="eyebrow">{demo ? '演示练习' : '学习练习'} · {index+1} / {queue.length} {daily && ' · 目标 '+daily+' 分钟'}</p>
+    <p className="eyebrow">{demo ? '演示 / 本机预览' : '学习练习'} · {index+1} / {queue.length} {daily && ' · 目标 '+daily+' 分钟'}</p>
     {ex.game==='timeline' ? <Chronology exercise={ex} finish={finish} answered={!!result}/>
       : <Recall task={ex.task} detective={ex.game==='detective'} finish={finish} answered={!!result}/>}
     {result && <>

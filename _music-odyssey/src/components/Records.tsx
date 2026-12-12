@@ -87,7 +87,7 @@ export function StudyStats() {
       <div className="controls">
         <h2>Learning record</h2>
         <select aria-label="统计范围" value={String(demo)} onChange={e=>setDemo(e.target.value==='true')}>
-          <option value="false">正式知识</option><option value="true">演示练习</option>
+          <option value="false">正式知识</option><option value="true">演示 / 本机预览</option>
         </select>
       </div>
       <p>{summary(pool)} · 作答 {records.length} 次 · {records.reduce((s,a)=>s+a.seconds,0)} 秒</p>
