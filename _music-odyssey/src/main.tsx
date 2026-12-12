@@ -7,6 +7,7 @@ import '@fontsource-variable/inter/wght.css';
 import { NotFound } from './components/Elements';
 import { Layout } from './components/Layout';
 import { StudyProvider } from './lib/study';
+import { Labs } from './pages/Labs';
 import { Studio } from './pages/Studio';
 import { Chapter } from './pages/Chapter';
 import { Era } from './pages/Era';
@@ -19,6 +20,7 @@ import './styles/home.css';
 import './styles/atlas.css';
 import './styles/themes.css';
 import './styles/study.css';
+import './styles/labs.css';
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
@@ -26,6 +28,7 @@ createRoot(document.getElementById('root')!).render(
       <AccountProvider><StudyProvider>
         <Routes>
           <Route element={<Layout/>}>
+            <Route path="labs/:lab" element={<Labs/>}/>
             <Route path="studio" element={<Studio/>}/>
             <Route index element={<Home/>}/>
             <Route path="explore" element={<Explore/>}/>

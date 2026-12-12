@@ -19,6 +19,7 @@ function title(row: Row) {
   if ('prompt' in row) return row.prompt;
   if ('from' in row) return row.from+' → '+row.to;
   if ('catalog' in row) return row.catalog+':'+String(row.catalogId).padStart(3,'0')+' · '+row.excerpt;
+  if ('linkId' in row) return row.linkId+' · 分段 '+row.part;
   return row.title ?? 'Ch. '+row.id;
 }
 export function Studio() {
@@ -72,6 +73,7 @@ export function Studio() {
   function output(preview=false) {
     const pack=releasePack(draft,selected,published);
     if (preview) {
+      sessionStorage.setItem(previewKey+'-owner',user?.id??'guest');
       sessionStorage.setItem(previewKey,format(pack));
       location.href='#/explore';
       location.reload();
@@ -85,7 +87,7 @@ export function Studio() {
     <CloudDraft draft={draft} stage={setPending}/>
     <div className="drop" onDragOver={e=>e.preventDefault()} onDrop={e=>{e.preventDefault();read(e.dataTransfer.files[0]);}}>
       <label>拖入或选择 JSON 内容包 <input type="file" accept=".json" onChange={e=>{read(e.target.files?.[0]);e.target.value='';}}/></label>
-      <p><a href={import.meta.env.BASE_URL+'minimal.json'} download>最小示例 ↓</a> · <a href={import.meta.env.BASE_URL+'example.json'} download>完整示例 ↓</a> · <a href={import.meta.env.BASE_URL+'schema.json'} download>Schema ↓</a></p>
+      <p><a href={import.meta.env.BASE_URL+'minimal.json'} download>最小示例 ↓</a> · <a href={import.meta.env.BASE_URL+'example.json'} download>完整示例 ↓</a> · <a href={import.meta.env.BASE_URL+'practice-example.json'} download>训练扩展示例 ↓</a> · <a href={import.meta.env.BASE_URL+'schema.json'} download>Schema ↓</a></p>
     </div>
     <p role="status" className="notice">{message}</p>
     {pending && diff && <div className="panel">
@@ -136,7 +138,7 @@ export function Studio() {
         <h2>{title(active.row)}</h2>
         {'context' in active.row && <p>{active.row.context}</p>}
         {'note' in active.row && <p>{active.row.note}</p>}
-        {'answer' in active.row && <details><summary>查看答案</summary>{active.row.answer} · {active.row.explanation}</details>}
+        {'answer' in active.row && <details><summary>查看答案</summary>{active.row.answer} · {'explanation' in active.row?active.row.explanation:active.row.location}</details>}
         <textarea aria-label="编辑记录" rows={16} value={editor} onChange={e=>setEditor(e.target.value)} readOnly={dataset==='demo'}/>
         {dataset!=='demo' && <div className="controls">{(['draft','reviewed'] as const).map(state=>
           <button key={state} className="button button-outline" onClick={()=>act(()=>edit(active.group,{...JSON.parse(editor),id:active.row.id,status:state}))}>

@@ -1,0 +1,154 @@
+.lab {
+  max-width: 980px;
+}
+.lab-top,
+.history-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+.history-row {
+  width: 100%;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+}
+.lab .od-panel h2 {
+  font-size: clamp(1.28rem, 2.1vw, 1.85rem);
+  line-height: 1.36;
+  letter-spacing: -0.028em;
+}
+.od-panel audio {
+  display: block;
+  width: 100%;
+  margin: 20px 0;
+}
+.od-panel label:has(input[type='checkbox']) {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 42px;
+  cursor: pointer;
+}
+.od-panel input[type='checkbox'] {
+  width: 17px;
+  height: 17px;
+  min-height: 0;
+  accent-color: var(--accent);
+}
+.specs {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 255px), 1fr));
+  gap: 8px 16px;
+}
+.specs > div {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 0;
+  border-top: 1px solid var(--line);
+  font-size: 0.83rem;
+  min-height: 90px;
+}
+.specs > div > label:first-child {
+  margin-right: auto;
+}
+.specs input[type='number'] {
+  display: block;
+  width: 4em;
+  background: transparent;
+  color: inherit;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  padding: 7px 3px;
+}
+.writer {
+  width: 100%;
+  resize: vertical;
+  display: block;
+  margin: 16px 0 7px;
+  min-height: 125px;
+  padding: 18px;
+  font: inherit;
+  line-height: 1.72;
+  background: var(--paper);
+  color: inherit;
+  border: 1px solid var(--line);
+}
+.writer.long {
+  min-height: 340px;
+}
+.writer.brief {
+  min-height: 85px;
+}
+.writer + small {
+  margin-right: 15px;
+}
+.clock {
+  font-variant-numeric: tabular-nums;
+  font-size: 1.45rem;
+}
+.lab button[aria-current='step'] {
+  box-shadow: 0 2px var(--accent);
+}
+.answer {
+  background: var(--paper);
+  padding: clamp(14px, 3vw, 28px);
+  margin: 18px 0;
+}
+.preserve {
+  white-space: pre-wrap;
+}
+.sound {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 18px 0;
+}
+progress {
+  height: 8px;
+  accent-color: var(--accent);
+  max-width: 100%;
+}
+.sound progress {
+  flex: 1;
+  min-width: 4rem;
+}
+.completion {
+  display: block;
+  width: 100%;
+  margin: 15px 0 28px;
+}
+.sheet {
+  max-height: 70vh;
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+.sheet img,
+.sheet canvas {
+  width: 100%;
+  display: block;
+  height: auto;
+}
+.lab button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+@media (max-width: 600px) {
+  .od-panel .controls > * {
+    max-width: 100%;
+    min-width: 0;
+  }
+  .od-panel .controls select,
+  .od-panel .controls input:not([type='checkbox']) {
+    max-width: 100%;
+    min-width: 0;
+  }
+  .lab .od-panel,
+  .od-panel {
+    padding: 16px;
+  }
+}

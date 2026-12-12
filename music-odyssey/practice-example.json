@@ -1,0 +1,161 @@
+{
+  "schema_version": "1.0",
+  "package_id": "practice-extension-sample",
+  "clips": [
+    {
+      "id": "qe-56-1",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "qe-list",
+          "locator": "QE 056 · assets/data.js · assets/local-recordings.js"
+        },
+        {
+          "sourceId": "ahwm10",
+          "chapter": "23",
+          "printPage": "544",
+          "pdfPage": 581,
+          "locator": "1.pdf"
+        },
+        {
+          "sourceId": "qe-list",
+          "locator": "assets/work-backgrounds.js · QE 56"
+        },
+        {
+          "sourceId": "ahwm10",
+          "chapter": "23",
+          "printPage": "544",
+          "pdfPage": 581,
+          "locator": "1.pdf"
+        }
+      ],
+      "linkId": "qe-56",
+      "part": 1,
+      "nawmLinkId": "nawm8-126",
+      "start": 0,
+      "feature": "对位",
+      "cue": "多个动机在终乐章中叠置。",
+      "genre": "交响曲",
+      "forces": "管弦乐队，多动机对位",
+      "harmony": "终乐章以 C 大调为主调，比较调性框架与对位织体。",
+      "difficulty": 2
+    }
+  ],
+  "scores": [
+    {
+      "id": "clue-seikilos",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "ahwm10",
+          "chapter": "1",
+          "printPage": "17",
+          "pdfPage": 54,
+          "locator": "1.pdf"
+        }
+      ],
+      "knowledgeIds": [
+        "seikilos"
+      ],
+      "prompt": "以塞基洛斯墓志铭为例，推测古希腊字母谱如何区分音高和时值。",
+      "answer": "字母记录音高，另加的符号提供时值信息。",
+      "clues": [
+        "先分辨字母本身和附加标记的功能。"
+      ],
+      "location": "教材文字线索",
+      "difficulty": 2
+    }
+  ],
+  "templates": [
+    {
+      "id": "personal-v1",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "practice-design",
+          "locator": "自主练习参数 v1"
+        }
+      ],
+      "title": "Practice Mock · 混合训练",
+      "sections": [
+        {
+          "kind": "Recall",
+          "count": 1,
+          "weight": 10
+        },
+        {
+          "kind": "Matching",
+          "count": 1,
+          "weight": 10
+        },
+        {
+          "kind": "Chronology",
+          "count": 1,
+          "weight": 10
+        },
+        {
+          "kind": "Listening",
+          "count": 1,
+          "weight": 10
+        },
+        {
+          "kind": "Score",
+          "count": 1,
+          "weight": 10
+        },
+        {
+          "kind": "Comparison",
+          "count": 1,
+          "weight": 10
+        },
+        {
+          "kind": "Essay",
+          "count": 1,
+          "weight": 10
+        }
+      ],
+      "rules": {
+        "minutes": 20,
+        "plays": 2,
+        "seconds": 30,
+        "back": true,
+        "pause": true
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "ahwm-01-ethos-essay",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "ahwm10",
+          "chapter": "1",
+          "printPage": "12",
+          "pdfPage": 49,
+          "locator": "1.pdf"
+        },
+        {
+          "sourceId": "ahwm10",
+          "chapter": "1",
+          "printPage": "13",
+          "pdfPage": 50,
+          "locator": "1.pdf"
+        }
+      ],
+      "type": "Essay",
+      "rubric": [
+        "区分数比与伦理教化的论证对象。",
+        "各提出一项证据，并说明其解释范围。"
+      ],
+      "prompt": "如何用音程数比和音乐教育说明希腊音乐思想的两种论证路径？",
+      "answer": "从协和音程的简单比例讨论秩序，再以模仿和品格解释教育作用。",
+      "explanation": "自评检查是否给出比例举例、Aristotle 的观点，以及两个论证分别回答的问题。",
+      "knowledgeIds": [
+        "ethos",
+        "harmonia"
+      ],
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "package_id": "ahwm10-ch01-39-v1",
+  "package_id": "ahwm10-labs-v1",
   "sources": [
     {
       "id": "ahwm10",
@@ -19,6 +19,13 @@
       "type": "listening",
       "visibility": "public",
       "url": "https://zchang592.github.io/qelisteninglist/"
+    },
+    {
+      "id": "practice-design",
+      "status": "published",
+      "title": "Music Odyssey · 自定义训练设计",
+      "type": "supplement",
+      "visibility": "public"
     }
   ],
   "chapters": [
@@ -2112,6 +2119,11 @@
       ],
       "type": "Work",
       "title": "La Messe de Nostre Dame",
+      "aliases": [
+        "Messe de Nostre Dame",
+        "Messe de Notre Dame",
+        "圣母弥撒"
+      ],
       "note": "早期成套的复调弥撒常用部分设置之一。",
       "chapterIds": [
         6
@@ -3299,6 +3311,10 @@
       "type": "Work",
       "title": "The Four Seasons",
       "titleZh": "四季",
+      "aliases": [
+        "Four Seasons",
+        "Le quattro stagioni"
+      ],
       "note": "Op. 8 中的四部协奏曲，各附十四行诗。诗作者的归属保留不确定性。",
       "chapterIds": [
         18
@@ -3563,7 +3579,8 @@
       "type": "Work",
       "title": "Orfeo ed Euridice",
       "aliases": [
-        "奥菲欧与欧律狄刻"
+        "奥菲欧与欧律狄刻",
+        "Orphée et Eurydice"
       ],
       "note": "Gluck 在维也纳推出的歌剧，年代为 1762 年。",
       "chapterIds": [
@@ -3755,7 +3772,10 @@
       "aliases": [
         "Jupiter",
         "K 551",
-        "朱庇特交响曲"
+        "朱庇特交响曲",
+        "Symphony No. 41",
+        "第41交响曲",
+        "第四十一交响曲"
       ],
       "note": "1788 年夏创作的 C 大调交响曲，别称 Jupiter。",
       "chapterIds": [
@@ -3798,6 +3818,13 @@
       ],
       "type": "Work",
       "title": "Symphony No. 40 in G minor, K. 550",
+      "aliases": [
+        "K 550",
+        "Symphony No. 40",
+        "第40交响曲",
+        "莫扎特第40交响曲",
+        "第四十交响曲"
+      ],
       "note": "与 K. 551 同在 1788 年夏写成，主调为 g 小调。",
       "chapterIds": [
         23
@@ -4599,7 +4626,9 @@
       "aliases": [
         "新世界交响曲",
         "自新大陆",
-        "From the New World"
+        "From the New World",
+        "New World Symphony",
+        "Symphony No. 9"
       ],
       "note": "在美国任职期间写成的 e 小调第九交响曲。",
       "chapterIds": [
@@ -5624,7 +5653,8 @@
       "title": "Piano Phase",
       "aliases": [
         "钢琴相位",
-        "钢琴移相"
+        "钢琴移相",
+        "钢琴相移"
       ],
       "note": "两架钢琴从齐奏的同一音型出发，其中一方逐渐超前。",
       "chapterIds": [
@@ -7616,6 +7646,1397 @@
       "basis": "study"
     }
   ],
+  "clips": [
+    {
+      "id": "qe-5-1",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "qe-list",
+          "locator": "QE 005 · assets/data.js · assets/local-recordings.js"
+        },
+        {
+          "sourceId": "ahwm10",
+          "chapter": "6",
+          "printPage": "114",
+          "pdfPage": 151,
+          "locator": "1.pdf"
+        },
+        {
+          "sourceId": "ahwm10",
+          "chapter": "6",
+          "printPage": "115",
+          "pdfPage": 152,
+          "locator": "1.pdf"
+        },
+        {
+          "sourceId": "qe-list",
+          "locator": "assets/work-backgrounds.js · QE 5"
+        },
+        {
+          "sourceId": "ahwm10",
+          "chapter": "6",
+          "printPage": "115",
+          "pdfPage": 152,
+          "locator": "1.pdf"
+        }
+      ],
+      "linkId": "qe-5",
+      "part": 1,
+      "nawmLinkId": "nawm8-25",
+      "start": 0,
+      "feature": "织体",
+      "cue": "留意多声部织体中的圣咏定旋律。",
+      "genre": "复调弥撒 · Kyrie",
+      "forces": "四声部，圣咏定旋律",
+      "difficulty": 2
+    },
+    {
+      "id": "qe-12-1",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "qe-list",
+          "locator": "QE 012 · assets/data.js · assets/local-recordings.js"
+        },
+        {
+          "sourceId": "ahwm10",
+          "chapter": "14",
+          "printPage": "306",
+          "pdfPage": 343,
+          "locator": "1.pdf"
+        },
+        {
+          "sourceId": "qe-list",
+          "locator": "QE 012 · assets/work-backgrounds.js"
+        },
+        {
+          "sourceId": "qe-list",
+          "locator": "assets/work-backgrounds.js · QE 12"
+        }
+      ],
+      "linkId": "qe-12",
+      "part": 1,
+      "start": 0,
+      "feature": "音色",
+      "cue": "开场铜管乐的仪式性号角音响。",
+      "genre": "歌剧开场托卡塔",
+      "forces": "铜管号角式音色",
+      "difficulty": 1
+    },
+    {
+      "id": "qe-13-1",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "qe-list",
+          "locator": "QE 013 · assets/data.js · assets/local-recordings.js"
+        },
+        {
+          "sourceId": "ahwm10",
+          "chapter": "18",
+          "printPage": "413",
+          "pdfPage": 450,
+          "locator": "1.pdf"
+        },
+        {
+          "sourceId": "qe-list",
+          "locator": "QE 013 · assets/work-backgrounds.js"
+        },
+        {
+          "sourceId": "qe-list",
+          "locator": "QE 014 · assets/work-backgrounds.js"
+        },
+        {
+          "sourceId": "qe-list",
+          "locator": "assets/work-backgrounds.js · QE 13"
+        }
+      ],
+      "linkId": "qe-13",
+      "part": 1,
+      "start": 0,
+      "feature": "音色",
+      "cue": "独奏小提琴和弦乐刻画春天的鸟鸣与流水。",
+      "genre": "小提琴协奏曲 · 春",
+      "forces": "独奏小提琴、弦乐与通奏低音",
+      "difficulty": 1
+    },
+    {
+      "id": "qe-13-2",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "qe-list",
+          "locator": "QE 013 · assets/data.js · assets/local-recordings.js"
+        },
+        {
+          "sourceId": "ahwm10",
+          "chapter": "18",
+          "printPage": "413",
+          "pdfPage": 450,
+          "locator": "1.pdf"
+        },
+        {
+          "sourceId": "qe-list",
+          "locator": "QE 013 · assets/work-backgrounds.js"
+        },
+        {
+          "sourceId": "qe-list",
+          "locator": "QE 014 · assets/work-backgrounds.js"
+        },
+        {
+          "sourceId": "qe-list",
+          "locator": "assets/work-backgrounds.js · QE 13"
+        }
+      ],
+      "linkId": "qe-13",
+      "part": 2,
+      "start": 0,
+      "feature": "音色",
+      "cue": "独奏小提琴和弦乐刻画春天的鸟鸣与流水。",
+      "genre": "小提琴协奏曲 · 春",
+      "forces": "独奏小提琴、弦乐与通奏低音",
+      "difficulty": 1
+    },
+    {
+      "id": "qe-13-3",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "qe-list",
+          "locator": "QE 013 · assets/data.js · assets/local-recordings.js"
+        },
+        {
+          "sourceId": "ahwm10",
+          "chapter": "18",
+          "printPage": "413",
+          "pdfPage": 450,
+          "locator": "1.pdf"
+        },
+        {
+          "sourceId": "qe-list",
+          "locator": "QE 013 · assets/work-backgrounds.js"
+        },
+        {
+          "sourceId": "qe-list",
+          "locator": "QE 014 · assets/work-backgrounds.js"
+        },
+        {
+          "sourceId": "qe-list",
+          "locator": "assets/work-backgrounds.js · QE 13"
+        }
+      ],
+      "linkId": "qe-13",
+      "part": 3,
+      "start": 0,
+      "feature": "音色",
+      "cue": "独奏小提琴和弦乐刻画春天的鸟鸣与流水。",
+      "genre": "小提琴协奏曲 · 春",
+      "forces": "独奏小提琴、弦乐与通奏低音",
+      "difficulty": 1
+    },
+    {
+      "id": "qe-14-1",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "qe-list",
+          "locator": "QE 014 · assets/data.js · assets/local-recordings.js"
+        },
+        {
+          "sourceId": "ahwm10",
+          "chapter": "18",
+          "printPage": "413",
+          "pdfPage": 450,
+          "locator": "1.pdf"
+        },
+        {
+          "sourceId": "qe-list",
+          "locator": "QE 013 · assets/work-backgrounds.js"
+        },
+        {
+          "sourceId": "qe-list",
+          "locator": "QE 014 · assets/work-backgrounds.js"
+        },
+        {
+          "sourceId": "qe-list",
+          "locator": "assets/work-backgrounds.js · QE 14"
+        }
+      ],
+      "linkId": "qe-14",
+      "part": 1,
+      "start": 0,
+      "feature": "节奏",
+      "cue": "终乐章急速重复的同音表现雷雨。",
+      "genre": "小提琴协奏曲 · 夏",
+      "forces": "独奏小提琴与弦乐",
+      "difficulty": 2
+    },
+    {
+      "id": "qe-14-2",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "qe-list",
+          "locator": "QE 014 · assets/data.js · assets/local-recordings.js"
+        },
+        {
+          "sourceId": "ahwm10",
+          "chapter": "18",
+          "printPage": "413",
+          "pdfPage": 450,
+          "locator": "1.pdf"
+        },
+        {
+          "sourceId": "qe-list",
+          "locator": "QE 013 · assets/work-backgrounds.js"
+        },
+        {
+          "sourceId": "qe-list",
+          "locator": "QE 014 · assets/work-backgrounds.js"
+        },
+        {
+          "sourceId": "qe-list",
+          "locator": "assets/work-backgrounds.js · QE 14"
+        }
+      ],
+      "linkId": "qe-14",
+      "part": 2,
+      "start": 0,
+      "feature": "节奏",
+      "cue": "终乐章急速重复的同音表现雷雨。",
+      "genre": "小提琴协奏曲 · 夏",
+      "forces": "独奏小提琴与弦乐",
+      "difficulty": 2
+    },
+    {
+      "id": "qe-14-3",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "qe-list",
+          "locator": "QE 014 · assets/data.js · assets/local-recordings.js"
+        },
+        {
+          "sourceId": "ahwm10",
+          "chapter": "18",
+          "printPage": "413",
+          "pdfPage": 450,
+          "locator": "1.pdf"
+        },
+        {
+          "sourceId": "qe-list",
+          "locator": "QE 013 · assets/work-backgrounds.js"
+        },
+        {
+          "sourceId": "qe-list",
+          "locator": "QE 014 · assets/work-backgrounds.js"
+        },
+        {
+          "sourceId": "qe-list",
+          "locator": "assets/work-backgrounds.js · QE 14"
+        }
+      ],
+      "linkId": "qe-14",
+      "part": 3,
+      "start": 0,
+      "feature": "节奏",
+      "cue": "终乐章急速重复的同音表现雷雨。",
+      "genre": "小提琴协奏曲 · 夏",
+      "forces": "独奏小提琴与弦乐",
+      "difficulty": 2
+    },
+    {
+      "id": "qe-15-1",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "qe-list",
+          "locator": "QE 015 · assets/data.js · assets/local-recordings.js"
+        },
+        {
+          "sourceId": "ahwm10",
+          "chapter": "18",
+          "printPage": "413",
+          "pdfPage": 450,
+          "locator": "1.pdf"
+        },
+        {
+          "sourceId": "qe-list",
+          "locator": "QE 013 · assets/work-backgrounds.js"
+        },
+        {
+          "sourceId": "qe-list",
+          "locator": "QE 014 · assets/work-backgrounds.js"
+        },
+        {
+          "sourceId": "qe-list",
+          "locator": "assets/work-backgrounds.js · QE 15"
+        }
+      ],
+      "linkId": "qe-15",
+      "part": 1,
+      "start": 0,
+      "feature": "音型",
+      "cue": "终乐章以号角式音型表现狩猎。",
+      "genre": "小提琴协奏曲 · 秋",
+      "forces": "独奏小提琴、弦乐与通奏低音",
+      "difficulty": 2
+    },
+    {
+      "id": "qe-15-2",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "qe-list",
+          "locator": "QE 015 · assets/data.js · assets/local-recordings.js"
+        },
+        {
+          "sourceId": "ahwm10",
+          "chapter": "18",
+          "printPage": "413",
+          "pdfPage": 450,
+          "locator": "1.pdf"
+        },
+        {
+          "sourceId": "qe-list",
+          "locator": "QE 013 · assets/work-backgrounds.js"
+        },
+        {
+          "sourceId": "qe-list",
+          "locator": "QE 014 · assets/work-backgrounds.js"
+        },
+        {
+          "sourceId": "qe-list",
+          "locator": "assets/work-backgrounds.js · QE 15"
+        }
+      ],
+      "linkId": "qe-15",
+      "part": 2,
+      "start": 0,
+      "feature": "音型",
+      "cue": "终乐章以号角式音型表现狩猎。",
+      "genre": "小提琴协奏曲 · 秋",
+      "forces": "独奏小提琴、弦乐与通奏低音",
+      "difficulty": 2
+    },
+    {
+      "id": "qe-15-3",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "qe-list",
+          "locator": "QE 015 · assets/data.js · assets/local-recordings.js"
+        },
+        {
+          "sourceId": "ahwm10",
+          "chapter": "18",
+          "printPage": "413",
+          "pdfPage": 450,
+          "locator": "1.pdf"
+        },
+        {
+          "sourceId": "qe-list",
+          "locator": "QE 013 · assets/work-backgrounds.js"
+        },
+        {
+          "sourceId": "qe-list",
+          "locator": "QE 014 · assets/work-backgrounds.js"
+        },
+        {
+          "sourceId": "qe-list",
+          "locator": "assets/work-backgrounds.js · QE 15"
+        }
+      ],
+      "linkId": "qe-15",
+      "part": 3,
+      "start": 0,
+      "feature": "音型",
+      "cue": "终乐章以号角式音型表现狩猎。",
+      "genre": "小提琴协奏曲 · 秋",
+      "forces": "独奏小提琴、弦乐与通奏低音",
+      "difficulty": 2
+    },
+    {
+      "id": "qe-16-1",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "qe-list",
+          "locator": "QE 016 · assets/data.js · assets/local-recordings.js"
+        },
+        {
+          "sourceId": "ahwm10",
+          "chapter": "18",
+          "printPage": "413",
+          "pdfPage": 450,
+          "locator": "1.pdf"
+        },
+        {
+          "sourceId": "qe-list",
+          "locator": "QE 013 · assets/work-backgrounds.js"
+        },
+        {
+          "sourceId": "qe-list",
+          "locator": "QE 014 · assets/work-backgrounds.js"
+        },
+        {
+          "sourceId": "qe-list",
+          "locator": "assets/work-backgrounds.js · QE 16"
+        }
+      ],
+      "linkId": "qe-16",
+      "part": 1,
+      "start": 0,
+      "feature": "对比",
+      "cue": "短促的反复音型与慢乐章舒展的旋律形成对照。",
+      "genre": "小提琴协奏曲 · 冬",
+      "forces": "独奏小提琴与弦乐",
+      "difficulty": 2
+    },
+    {
+      "id": "qe-16-2",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "qe-list",
+          "locator": "QE 016 · assets/data.js · assets/local-recordings.js"
+        },
+        {
+          "sourceId": "ahwm10",
+          "chapter": "18",
+          "printPage": "413",
+          "pdfPage": 450,
+          "locator": "1.pdf"
+        },
+        {
+          "sourceId": "qe-list",
+          "locator": "QE 013 · assets/work-backgrounds.js"
+        },
+        {
+          "sourceId": "qe-list",
+          "locator": "QE 014 · assets/work-backgrounds.js"
+        },
+        {
+          "sourceId": "qe-list",
+          "locator": "assets/work-backgrounds.js · QE 16"
+        }
+      ],
+      "linkId": "qe-16",
+      "part": 2,
+      "start": 0,
+      "feature": "对比",
+      "cue": "短促的反复音型与慢乐章舒展的旋律形成对照。",
+      "genre": "小提琴协奏曲 · 冬",
+      "forces": "独奏小提琴与弦乐",
+      "difficulty": 2
+    },
+    {
+      "id": "qe-16-3",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "qe-list",
+          "locator": "QE 016 · assets/data.js · assets/local-recordings.js"
+        },
+        {
+          "sourceId": "ahwm10",
+          "chapter": "18",
+          "printPage": "413",
+          "pdfPage": 450,
+          "locator": "1.pdf"
+        },
+        {
+          "sourceId": "qe-list",
+          "locator": "QE 013 · assets/work-backgrounds.js"
+        },
+        {
+          "sourceId": "qe-list",
+          "locator": "QE 014 · assets/work-backgrounds.js"
+        },
+        {
+          "sourceId": "qe-list",
+          "locator": "assets/work-backgrounds.js · QE 16"
+        }
+      ],
+      "linkId": "qe-16",
+      "part": 3,
+      "start": 0,
+      "feature": "对比",
+      "cue": "短促的反复音型与慢乐章舒展的旋律形成对照。",
+      "genre": "小提琴协奏曲 · 冬",
+      "forces": "独奏小提琴与弦乐",
+      "difficulty": 2
+    },
+    {
+      "id": "qe-31-1",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "qe-list",
+          "locator": "QE 031 · assets/data.js · assets/local-recordings.js"
+        },
+        {
+          "sourceId": "ahwm10",
+          "chapter": "19",
+          "printPage": "449",
+          "pdfPage": 486,
+          "locator": "1.pdf"
+        },
+        {
+          "sourceId": "qe-list",
+          "locator": "QE 031 · assets/work-backgrounds.js"
+        },
+        {
+          "sourceId": "qe-list",
+          "locator": "QE 032 · assets/work-backgrounds.js"
+        },
+        {
+          "sourceId": "qe-list",
+          "locator": "assets/work-backgrounds.js · QE 31"
+        }
+      ],
+      "linkId": "qe-31",
+      "part": 1,
+      "start": 0,
+      "feature": "声乐",
+      "cue": "在跑动的花腔与合唱的齐整宣告间转换。",
+      "genre": "清唱剧合唱",
+      "forces": "多声部合唱，花腔与齐整宣告对照",
+      "difficulty": 2
+    },
+    {
+      "id": "qe-32-1",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "qe-list",
+          "locator": "QE 032 · assets/data.js · assets/local-recordings.js"
+        },
+        {
+          "sourceId": "ahwm10",
+          "chapter": "19",
+          "printPage": "449",
+          "pdfPage": 486,
+          "locator": "1.pdf"
+        },
+        {
+          "sourceId": "qe-list",
+          "locator": "QE 031 · assets/work-backgrounds.js"
+        },
+        {
+          "sourceId": "qe-list",
+          "locator": "QE 032 · assets/work-backgrounds.js"
+        },
+        {
+          "sourceId": "qe-list",
+          "locator": "assets/work-backgrounds.js · QE 32"
+        }
+      ],
+      "linkId": "qe-32",
+      "part": 1,
+      "start": 0,
+      "feature": "编制",
+      "cue": "小号与定音鼓参与合唱的庆典音响。",
+      "genre": "清唱剧合唱",
+      "forces": "合唱与乐队，小号和定音鼓强化庆典色彩",
+      "difficulty": 1
+    },
+    {
+      "id": "qe-44-1",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "qe-list",
+          "locator": "QE 044 · assets/data.js · assets/local-recordings.js"
+        },
+        {
+          "sourceId": "ahwm10",
+          "chapter": "21",
+          "printPage": "487",
+          "pdfPage": 524,
+          "locator": "1.pdf"
+        },
+        {
+          "sourceId": "qe-list",
+          "locator": "QE 044 · assets/work-backgrounds.js"
+        },
+        {
+          "sourceId": "qe-list",
+          "locator": "assets/work-backgrounds.js · QE 44"
+        }
+      ],
+      "linkId": "qe-44",
+      "part": 1,
+      "start": 0,
+      "feature": "旋律",
+      "cue": "独唱旋律的反复强化哀叹。",
+      "genre": "歌剧咏叹调",
+      "forces": "独唱与乐队",
+      "difficulty": 2
+    },
+    {
+      "id": "qe-55-1",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "qe-list",
+          "locator": "QE 055 · assets/data.js · assets/local-recordings.js"
+        },
+        {
+          "sourceId": "ahwm10",
+          "chapter": "23",
+          "printPage": "544",
+          "pdfPage": 581,
+          "locator": "1.pdf"
+        },
+        {
+          "sourceId": "qe-list",
+          "locator": "QE 055 · assets/work-backgrounds.js"
+        },
+        {
+          "sourceId": "qe-list",
+          "locator": "assets/work-backgrounds.js · QE 55"
+        }
+      ],
+      "linkId": "qe-55",
+      "part": 1,
+      "start": 0,
+      "feature": "伴奏",
+      "cue": "先听中提琴的摆动，再听叹息式主题。",
+      "genre": "交响曲",
+      "forces": "管弦乐队，开头可注意中提琴",
+      "harmony": "g 小调为本乐章主调，留意局部色彩与主调的差别。",
+      "difficulty": 1
+    },
+    {
+      "id": "qe-56-1",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "qe-list",
+          "locator": "QE 056 · assets/data.js · assets/local-recordings.js"
+        },
+        {
+          "sourceId": "ahwm10",
+          "chapter": "23",
+          "printPage": "544",
+          "pdfPage": 581,
+          "locator": "1.pdf"
+        },
+        {
+          "sourceId": "qe-list",
+          "locator": "assets/work-backgrounds.js · QE 56"
+        },
+        {
+          "sourceId": "ahwm10",
+          "chapter": "23",
+          "printPage": "544",
+          "pdfPage": 581,
+          "locator": "1.pdf"
+        }
+      ],
+      "linkId": "qe-56",
+      "part": 1,
+      "nawmLinkId": "nawm8-126",
+      "start": 0,
+      "feature": "对位",
+      "cue": "多个动机在终乐章中叠置。",
+      "genre": "交响曲",
+      "forces": "管弦乐队，多动机对位",
+      "harmony": "终乐章以 C 大调为主调，比较调性框架与对位织体。",
+      "difficulty": 2
+    },
+    {
+      "id": "qe-85-1",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "qe-list",
+          "locator": "QE 085 · assets/data.js · assets/local-recordings.js"
+        },
+        {
+          "sourceId": "ahwm10",
+          "chapter": "25",
+          "printPage": "592",
+          "pdfPage": 40,
+          "locator": "2.pdf"
+        },
+        {
+          "sourceId": "qe-list",
+          "locator": "QE 085 · assets/work-backgrounds.js"
+        },
+        {
+          "sourceId": "qe-list",
+          "locator": "assets/work-backgrounds.js · QE 85"
+        }
+      ],
+      "linkId": "qe-85",
+      "part": 1,
+      "start": 0,
+      "feature": "节奏",
+      "cue": "钢琴持续的三连音与独唱的角色切换。",
+      "genre": "德语艺术歌曲",
+      "forces": "独唱与钢琴",
+      "difficulty": 1
+    },
+    {
+      "id": "qe-92-1",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "qe-list",
+          "locator": "QE 092 · assets/data.js · assets/local-recordings.js"
+        },
+        {
+          "sourceId": "ahwm10",
+          "chapter": "26",
+          "printPage": "637",
+          "pdfPage": 85,
+          "locator": "2.pdf"
+        },
+        {
+          "sourceId": "qe-list",
+          "locator": "assets/work-backgrounds.js · QE 92"
+        }
+      ],
+      "linkId": "qe-92",
+      "part": 1,
+      "start": 0,
+      "feature": "主题变化",
+      "cue": "对照各乐章，追踪代表爱人形象的固定乐思。",
+      "genre": "标题交响曲",
+      "forces": "大型管弦乐队",
+      "difficulty": 3
+    },
+    {
+      "id": "qe-92-2",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "qe-list",
+          "locator": "QE 092 · assets/data.js · assets/local-recordings.js"
+        },
+        {
+          "sourceId": "ahwm10",
+          "chapter": "26",
+          "printPage": "637",
+          "pdfPage": 85,
+          "locator": "2.pdf"
+        },
+        {
+          "sourceId": "qe-list",
+          "locator": "assets/work-backgrounds.js · QE 92"
+        }
+      ],
+      "linkId": "qe-92",
+      "part": 2,
+      "start": 0,
+      "feature": "主题变化",
+      "cue": "对照各乐章，追踪代表爱人形象的固定乐思。",
+      "genre": "标题交响曲",
+      "forces": "大型管弦乐队",
+      "difficulty": 3
+    },
+    {
+      "id": "qe-92-3",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "qe-list",
+          "locator": "QE 092 · assets/data.js · assets/local-recordings.js"
+        },
+        {
+          "sourceId": "ahwm10",
+          "chapter": "26",
+          "printPage": "637",
+          "pdfPage": 85,
+          "locator": "2.pdf"
+        },
+        {
+          "sourceId": "qe-list",
+          "locator": "assets/work-backgrounds.js · QE 92"
+        }
+      ],
+      "linkId": "qe-92",
+      "part": 3,
+      "start": 0,
+      "feature": "主题变化",
+      "cue": "对照各乐章，追踪代表爱人形象的固定乐思。",
+      "genre": "标题交响曲",
+      "forces": "大型管弦乐队",
+      "difficulty": 3
+    },
+    {
+      "id": "qe-92-4",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "qe-list",
+          "locator": "QE 092 · assets/data.js · assets/local-recordings.js"
+        },
+        {
+          "sourceId": "ahwm10",
+          "chapter": "26",
+          "printPage": "637",
+          "pdfPage": 85,
+          "locator": "2.pdf"
+        },
+        {
+          "sourceId": "qe-list",
+          "locator": "assets/work-backgrounds.js · QE 92"
+        }
+      ],
+      "linkId": "qe-92",
+      "part": 4,
+      "start": 0,
+      "feature": "主题变化",
+      "cue": "对照各乐章，追踪代表爱人形象的固定乐思。",
+      "genre": "标题交响曲",
+      "forces": "大型管弦乐队",
+      "difficulty": 3
+    },
+    {
+      "id": "qe-92-5",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "qe-list",
+          "locator": "QE 092 · assets/data.js · assets/local-recordings.js"
+        },
+        {
+          "sourceId": "ahwm10",
+          "chapter": "26",
+          "printPage": "637",
+          "pdfPage": 85,
+          "locator": "2.pdf"
+        },
+        {
+          "sourceId": "qe-list",
+          "locator": "assets/work-backgrounds.js · QE 92"
+        },
+        {
+          "sourceId": "ahwm10",
+          "chapter": "26",
+          "printPage": "637",
+          "pdfPage": 85,
+          "locator": "2.pdf"
+        }
+      ],
+      "linkId": "qe-92",
+      "part": 5,
+      "nawmLinkId": "nawm8-146",
+      "start": 0,
+      "feature": "主题变化",
+      "cue": "对照各乐章，追踪代表爱人形象的固定乐思。",
+      "genre": "标题交响曲",
+      "forces": "大型管弦乐队",
+      "difficulty": 3
+    },
+    {
+      "id": "qe-101-1",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "qe-list",
+          "locator": "QE 101 · assets/data.js · assets/local-recordings.js"
+        },
+        {
+          "sourceId": "ahwm10",
+          "chapter": "30",
+          "printPage": "741",
+          "pdfPage": 189,
+          "locator": "2.pdf"
+        },
+        {
+          "sourceId": "qe-list",
+          "locator": "QE 101 · assets/work-backgrounds.js"
+        },
+        {
+          "sourceId": "qe-list",
+          "locator": "assets/work-backgrounds.js · QE 101"
+        }
+      ],
+      "linkId": "qe-101",
+      "part": 1,
+      "start": 0,
+      "feature": "音色",
+      "cue": "第二乐章可留意英国管独奏。",
+      "genre": "交响曲",
+      "forces": "管弦乐队",
+      "difficulty": 2
+    },
+    {
+      "id": "qe-101-2",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "qe-list",
+          "locator": "QE 101 · assets/data.js · assets/local-recordings.js"
+        },
+        {
+          "sourceId": "ahwm10",
+          "chapter": "30",
+          "printPage": "741",
+          "pdfPage": 189,
+          "locator": "2.pdf"
+        },
+        {
+          "sourceId": "qe-list",
+          "locator": "QE 101 · assets/work-backgrounds.js"
+        },
+        {
+          "sourceId": "qe-list",
+          "locator": "assets/work-backgrounds.js · QE 101"
+        }
+      ],
+      "linkId": "qe-101",
+      "part": 2,
+      "start": 0,
+      "feature": "音色",
+      "cue": "第二乐章可留意英国管独奏。",
+      "genre": "交响曲",
+      "forces": "管弦乐队",
+      "difficulty": 2
+    },
+    {
+      "id": "qe-101-3",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "qe-list",
+          "locator": "QE 101 · assets/data.js · assets/local-recordings.js"
+        },
+        {
+          "sourceId": "ahwm10",
+          "chapter": "30",
+          "printPage": "741",
+          "pdfPage": 189,
+          "locator": "2.pdf"
+        },
+        {
+          "sourceId": "qe-list",
+          "locator": "QE 101 · assets/work-backgrounds.js"
+        },
+        {
+          "sourceId": "qe-list",
+          "locator": "assets/work-backgrounds.js · QE 101"
+        }
+      ],
+      "linkId": "qe-101",
+      "part": 3,
+      "start": 0,
+      "feature": "音色",
+      "cue": "第二乐章可留意英国管独奏。",
+      "genre": "交响曲",
+      "forces": "管弦乐队",
+      "difficulty": 2
+    },
+    {
+      "id": "qe-101-4",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "qe-list",
+          "locator": "QE 101 · assets/data.js · assets/local-recordings.js"
+        },
+        {
+          "sourceId": "ahwm10",
+          "chapter": "30",
+          "printPage": "741",
+          "pdfPage": 189,
+          "locator": "2.pdf"
+        },
+        {
+          "sourceId": "qe-list",
+          "locator": "QE 101 · assets/work-backgrounds.js"
+        },
+        {
+          "sourceId": "qe-list",
+          "locator": "assets/work-backgrounds.js · QE 101"
+        }
+      ],
+      "linkId": "qe-101",
+      "part": 4,
+      "start": 0,
+      "feature": "音色",
+      "cue": "第二乐章可留意英国管独奏。",
+      "genre": "交响曲",
+      "forces": "管弦乐队",
+      "difficulty": 2
+    },
+    {
+      "id": "qe-129-1",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "qe-list",
+          "locator": "QE 129 · assets/data.js · assets/local-recordings.js"
+        },
+        {
+          "sourceId": "ahwm10",
+          "chapter": "33",
+          "printPage": "822",
+          "pdfPage": 270,
+          "locator": "2.pdf"
+        },
+        {
+          "sourceId": "ahwm10",
+          "chapter": "33",
+          "printPage": "824",
+          "pdfPage": 272,
+          "locator": "2.pdf"
+        },
+        {
+          "sourceId": "ahwm10",
+          "chapter": "33",
+          "printPage": "825",
+          "pdfPage": 273,
+          "locator": "2.pdf"
+        },
+        {
+          "sourceId": "qe-list",
+          "locator": "assets/work-backgrounds.js · QE 129"
+        }
+      ],
+      "linkId": "qe-129",
+      "part": 1,
+      "start": 0,
+      "feature": "节拍",
+      "cue": "第一部分的少女之舞在均匀脉动上制造不规则重音。",
+      "genre": "芭蕾舞剧",
+      "forces": "大型管弦乐队",
+      "harmony": "留意尖锐的和弦音响、音型重复与重音位置变化的关系。",
+      "difficulty": 3
+    },
+    {
+      "id": "qe-129-2",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "qe-list",
+          "locator": "QE 129 · assets/data.js · assets/local-recordings.js"
+        },
+        {
+          "sourceId": "ahwm10",
+          "chapter": "33",
+          "printPage": "822",
+          "pdfPage": 270,
+          "locator": "2.pdf"
+        },
+        {
+          "sourceId": "ahwm10",
+          "chapter": "33",
+          "printPage": "824",
+          "pdfPage": 272,
+          "locator": "2.pdf"
+        },
+        {
+          "sourceId": "ahwm10",
+          "chapter": "33",
+          "printPage": "825",
+          "pdfPage": 273,
+          "locator": "2.pdf"
+        },
+        {
+          "sourceId": "qe-list",
+          "locator": "assets/work-backgrounds.js · QE 129"
+        }
+      ],
+      "linkId": "qe-129",
+      "part": 2,
+      "start": 0,
+      "feature": "节拍",
+      "cue": "第一部分的少女之舞在均匀脉动上制造不规则重音。",
+      "genre": "芭蕾舞剧",
+      "forces": "大型管弦乐队",
+      "harmony": "留意尖锐的和弦音响、音型重复与重音位置变化的关系。",
+      "difficulty": 3
+    },
+    {
+      "id": "qe-139-1",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "qe-list",
+          "locator": "QE 139 · assets/data.js · assets/local-recordings.js"
+        },
+        {
+          "sourceId": "ahwm10",
+          "chapter": "33",
+          "printPage": "810",
+          "pdfPage": 258,
+          "locator": "2.pdf"
+        },
+        {
+          "sourceId": "ahwm10",
+          "chapter": "33",
+          "printPage": "811",
+          "pdfPage": 259,
+          "locator": "2.pdf"
+        },
+        {
+          "sourceId": "ahwm10",
+          "chapter": "33",
+          "printPage": "812",
+          "pdfPage": 260,
+          "locator": "2.pdf"
+        },
+        {
+          "sourceId": "qe-list",
+          "locator": "assets/work-backgrounds.js · QE 139"
+        }
+      ],
+      "linkId": "qe-139",
+      "part": 1,
+      "start": 0,
+      "feature": "人声",
+      "cue": "节奏明确，音高呈语言式滑动。",
+      "genre": "声乐套曲",
+      "forces": "说唱女声与五位器乐演奏者，组合有变化",
+      "difficulty": 3
+    },
+    {
+      "id": "qe-155-1",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "qe-list",
+          "locator": "QE 155 · assets/data.js · assets/local-recordings.js"
+        },
+        {
+          "sourceId": "ahwm10",
+          "chapter": "38",
+          "printPage": "974",
+          "pdfPage": 422,
+          "locator": "2.pdf"
+        },
+        {
+          "sourceId": "qe-list",
+          "locator": "assets/work-backgrounds.js · QE 155"
+        }
+      ],
+      "linkId": "qe-155",
+      "part": 1,
+      "start": 0,
+      "feature": "节奏",
+      "cue": "相同音型先齐奏，随后逐渐错开。",
+      "genre": "极简主义相位作品",
+      "forces": "双钢琴或钢琴与录音带，具体版本需核对",
+      "difficulty": 3
+    }
+  ],
+  "scores": [
+    {
+      "id": "clue-seikilos",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "ahwm10",
+          "chapter": "1",
+          "printPage": "17",
+          "pdfPage": 54,
+          "locator": "1.pdf"
+        }
+      ],
+      "knowledgeIds": [
+        "seikilos"
+      ],
+      "prompt": "以塞基洛斯墓志铭为例，推测古希腊字母谱如何区分音高和时值。",
+      "answer": "字母记录音高，另加的符号提供时值信息。",
+      "clues": [
+        "先分辨字母本身和附加标记的功能。"
+      ],
+      "location": "教材文字线索",
+      "difficulty": 2
+    },
+    {
+      "id": "clue-heighted",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "ahwm10",
+          "chapter": "2",
+          "printPage": "30",
+          "pdfPage": 67,
+          "locator": "1.pdf"
+        }
+      ],
+      "knowledgeIds": [
+        "heighted"
+      ],
+      "prompt": "若早期圣咏记谱开始用符号的垂直距离给出相对音程，这是什么记谱法？有何取舍？",
+      "answer": "Heighted neumes 提高音高轮廓可读性，可能减少细微的表演提示。",
+      "clues": [
+        "比较音高信息与演唱细节。"
+      ],
+      "location": "教材文字线索",
+      "difficulty": 2
+    },
+    {
+      "id": "clue-sprechstimme",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "ahwm10",
+          "chapter": "33",
+          "printPage": "811",
+          "pdfPage": 259,
+          "locator": "2.pdf"
+        },
+        {
+          "sourceId": "ahwm10",
+          "chapter": "33",
+          "printPage": "810",
+          "pdfPage": 258,
+          "locator": "2.pdf"
+        },
+        {
+          "sourceId": "ahwm10",
+          "chapter": "33",
+          "printPage": "811",
+          "pdfPage": 259,
+          "locator": "2.pdf"
+        },
+        {
+          "sourceId": "ahwm10",
+          "chapter": "33",
+          "printPage": "812",
+          "pdfPage": 260,
+          "locator": "2.pdf"
+        }
+      ],
+      "knowledgeIds": [
+        "sprechstimme",
+        "pierrot"
+      ],
+      "prompt": "何种写法要求遵守谱面节奏，同时以说话式滑动近似处理音高？举一部作品。",
+      "answer": "Sprechstimme，例为勋伯格 Pierrot lunaire。",
+      "clues": [
+        "分别说明音高、节奏和发声。"
+      ],
+      "location": "教材文字线索",
+      "difficulty": 2
+    },
+    {
+      "id": "clue-pierrot",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "ahwm10",
+          "chapter": "33",
+          "printPage": "810",
+          "pdfPage": 258,
+          "locator": "2.pdf"
+        },
+        {
+          "sourceId": "ahwm10",
+          "chapter": "33",
+          "printPage": "811",
+          "pdfPage": 259,
+          "locator": "2.pdf"
+        },
+        {
+          "sourceId": "ahwm10",
+          "chapter": "33",
+          "printPage": "812",
+          "pdfPage": 260,
+          "locator": "2.pdf"
+        }
+      ],
+      "knowledgeIds": [
+        "pierrot"
+      ],
+      "prompt": "一首帕萨卡利亚反复使用先上行小三度再下行大三度的动机。请辨认曲目并说明写法。",
+      "answer": "Pierrot lunaire 第八首 Nacht。动机以不同时值在多个声部反复。",
+      "clues": [
+        "勋伯格的声乐套曲。"
+      ],
+      "location": "教材文字线索",
+      "difficulty": 2
+    },
+    {
+      "id": "clue-piano-phase",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "ahwm10",
+          "chapter": "38",
+          "printPage": "974",
+          "pdfPage": 422,
+          "locator": "2.pdf"
+        }
+      ],
+      "knowledgeIds": [
+        "piano-phase"
+      ],
+      "prompt": "两架钢琴重复相同音型，其中一方逐渐超前。该过程与单纯改变力度有什么区别？",
+      "answer": "Piano Phase 中相对时间位置发生改变，形成新的对齐与分组。",
+      "clues": [
+        "先听齐奏，再追踪相位差。"
+      ],
+      "location": "教材文字线索",
+      "clipId": "qe-155-1",
+      "difficulty": 2
+    }
+  ],
+  "templates": [
+    {
+      "id": "personal-v1",
+      "status": "published",
+      "refs": [
+        {
+          "sourceId": "practice-design",
+          "locator": "自主练习参数 v1"
+        }
+      ],
+      "title": "Practice Mock · 混合训练",
+      "sections": [
+        {
+          "kind": "Recall",
+          "count": 1,
+          "weight": 10
+        },
+        {
+          "kind": "Matching",
+          "count": 1,
+          "weight": 10
+        },
+        {
+          "kind": "Chronology",
+          "count": 1,
+          "weight": 10
+        },
+        {
+          "kind": "Listening",
+          "count": 1,
+          "weight": 10
+        },
+        {
+          "kind": "Score",
+          "count": 1,
+          "weight": 10
+        },
+        {
+          "kind": "Comparison",
+          "count": 1,
+          "weight": 10
+        },
+        {
+          "kind": "Essay",
+          "count": 1,
+          "weight": 10
+        }
+      ],
+      "rules": {
+        "minutes": 20,
+        "plays": 2,
+        "seconds": 30,
+        "back": true,
+        "pause": true
+      }
+    }
+  ],
   "questions": [
     {
       "id": "ahwm-01-nikkal-why",
@@ -7716,6 +9137,10 @@
         }
       ],
       "type": "Essay",
+      "rubric": [
+        "区分数比与伦理教化的论证对象。",
+        "各提出一项证据，并说明其解释范围。"
+      ],
       "prompt": "如何用音程数比和音乐教育说明希腊音乐思想的两种论证路径？",
       "answer": "从协和音程的简单比例讨论秩序，再以模仿和品格解释教育作用。",
       "explanation": "自评检查是否给出比例举例、Aristotle 的观点，以及两个论证分别回答的问题。",
@@ -9232,6 +10657,10 @@
         }
       ],
       "type": "Essay",
+      "rubric": [
+        "界定乐队间奏与独唱的对比。",
+        "用旋律弧线与调性感解释历史参照，避免仅用作曲家姓名代替分析。"
+      ],
       "prompt": "以 Batter my heart 为例，怎样论证风格融合发生在音乐内部？",
       "answer": "比较乐队间奏的后极简主义技法和声部的调性、弧形旋律与情感力度，再指出后者如何让人联想到十九世纪歌剧。",
       "explanation": "分别论证乐队、声乐和历史参照三个维度，避免只列风格名。",

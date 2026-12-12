@@ -47,3 +47,9 @@ npm run dev
 ## 账号与离线
 
 [My Progress](https://zchang592.github.io/qelisteninglist/music-odyssey/#/progress) 提供登录、同步状态、备份及安装说明。游客继续在本机学习。云端启用与限制见 [同步说明](SYNC.md)。
+
+## Phase 06 训练
+
+[站内导听](https://zchang592.github.io/qelisteninglist/music-odyssey/#/listening) 使用原 QE 的目录、录音和作品说明。其余入口在 Training Arena，包含盲听、乐谱辨认、写作与自定义考试。具体覆盖见 [资源进度](CONTENT_PROGRESS.md)。PDF.js 按需渲染本机谱例，采用 [Apache 2.0](public/licenses/pdfjs.txt)。
+
+考试草稿在当前浏览器按账号与训练类型自动保存。考试模式交卷前隐藏答案，计时按设备时间恢复。录音失败时选择跳过可排除该题。开放题交卷后填写自评或教师分数，最终确认才写入统一历史。成绩、答题文本和订正会随学习数据备份，启用数据库后参与同步。原 QE 站点独立盲听的分数仍由原站保管。

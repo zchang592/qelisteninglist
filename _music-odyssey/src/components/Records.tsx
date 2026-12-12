@@ -114,7 +114,7 @@ export function StudyStats() {
       {[...records].reverse().map(a=><p key={a.id}>
         <small>{new Date(a.at).toLocaleString()} · {a.game} · {a.seconds} 秒</small><br/>
         {a.ids.map(id=>knowledge.find(n=>n.id===id)?.title ?? id).join(' / ')} · {a.grade} {a.game!=='memory' && ' · '+a.points+' 分'}
-        {!passed(a.grade) && <Link className="text-link" to={'/training/'+a.game+'?retry='+encodeURIComponent(a.item)}>重练 →</Link>}
+        {!passed(a.grade) && <Link className="text-link" to={a.item.startsWith('private/')?'/labs/score':(['memory','detective','timeline'].includes(a.game)?'/training/':'/labs/')+a.game+'?retry='+encodeURIComponent(a.item)}>重练 →</Link>}
       </p>)}
     </section>
     <Backup/>

@@ -10,6 +10,12 @@ import { useStudy } from '../lib/study';
 import { artUrl } from '../lib/art';
 import { listening } from '../lib/listening';
 
+const labs=[
+  ['listening','Blind Listening','从真实录音辨认作品、时期与作曲家，练习 A/B 对照。','headphones'],
+  ['score','Score Identification','阅读私有谱例或练习教材中的记谱与技法线索。','book'],
+  ['essay','Essay Lab','计时写作、对比论证、检查证据与自评订正。','cards'],
+  ['mock','Practice Mock','自选题型、分值与时限，交卷后查看薄弱环节。','arena'],
+] as const;
 const modes = [
   { id: 'civilization', title: 'Music Civilization', description: '沿知识节点，探索音乐技法与写作传统的关联。', icon: 'network' },
   { id: 'timeline', title: 'Timeline Challenge', description: '调整作品的先后顺序，再对照年代。', icon: 'clock' },
@@ -48,6 +54,11 @@ export function Training() {
       </div>
     </section>
     <div className="container arena-grid">
+        {labs.map(([id,title,description,icon])=><Link key={id} to={'/labs/'+id} className="arena-entry">
+          <span className="arena-icon"><Icon name={icon} size={29}/></span>
+          <h2>{title}</h2><p>{description}</p>
+          <span className="card-arrow"><Icon name="right" size={20}/></span>
+        </Link>)}
       {modes.map((mode) => <Link to={'/training/' + mode.id} key={mode.id} className={'arena-entry mode-' + mode.id}>
         <span className="arena-icon"><Icon name={mode.icon} size={29}/></span>
         <h2 lang="en">{mode.title}</h2>

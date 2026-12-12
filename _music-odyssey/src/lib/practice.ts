@@ -10,7 +10,7 @@ const timestamp = z.int().min(0).max(8640000000000000);
 export const attemptSchema = z.strictObject({
   id: z.uuid(), ids: z.array(z.string().min(1)).min(1), item: z.string().min(1),
   grade: z.enum(grades), at: timestamp, seconds: z.int().min(0).max(86400),
-  points: z.int().min(0).max(100), game: z.enum(['memory','detective','timeline']),
+  points: z.int().min(0).max(100), game: z.enum(['memory','detective','timeline','listening','score','essay','mock']),
   demo: z.boolean(), daily: z.uuid().optional(),
 });
 export type Attempt = z.infer<typeof attemptSchema>;

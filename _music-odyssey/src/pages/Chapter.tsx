@@ -74,6 +74,7 @@ function ChapterReading({ chapter, era }: { chapter: ChapterRecord; era: Era }) 
           <p>{work.listening ?? '声音线索待听辨核查。'}</p>
           {work.listening && <Sources refs={work.refs}/>}
           {links.map(l=><div key={l.id}><p>{l.catalog}:{String(l.catalogId).padStart(3,'0')} · {l.excerpt} · {{confirmed:'目录已核对',pending:'待核对',unmatched:'未匹配'}[l.mapping]}</p>
+            {l.catalog==='qe'&&l.mapping==='confirmed'&&<TextLink to={'/listening?qe='+l.catalogId}>站内导听 →</TextLink>}
             <Sources refs={l.refs}/></div>)}
           <ExternalLink href={listeningForWork(work).href} className="text-link">{listeningForWork(work).title}</ExternalLink>
         </li>;

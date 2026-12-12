@@ -1,3 +1,4 @@
+import { tracks } from '../lib/recordings';
 import { z } from 'zod';
 import { packSchema, entities, type Pack } from './model';
 import eras from './eras.json';
@@ -14,7 +15,15 @@ export const allRows = (pack: Pack) => groups.flatMap(group =>
   pack[group].map(row => ({ group, row, key: keyOf(group,row) })));
 export const emptyPack = () => packSchema.parse({schema_version:'1.0',package_id:'local'});
 export const localKey = 'music-odyssey:studio:1';
+// Never reuse a private preview when the QE account changes in this tab.
 export const previewKey = 'music-odyssey:preview:1';
+export function previewOwner(){
+  try{
+    const raw=JSON.parse(localStorage.getItem('dmus-qe-admin-session-v1')??'null');
+    if(!raw)return 'guest';
+    return z.uuid().parse(JSON.parse(atob(raw.access_token.split('.')[1].replace(/-/g,'+').replace(/_/g,'/'))).sub);
+  }catch{return undefined}
+}
 
 export function merge(base: Pack, incoming: Pack, replace = true) {
   const result = emptyPack();
@@ -69,7 +78,7 @@ export function validate(value: unknown, base: Pack = emptyPack(), release = fal
   const nodes = new Map(full.knowledge.map(n=>[n.id,n]));
   for (const {key,row} of allRows(full)) {
     if ('refs' in row) {
-      const refs = [...row.refs,...('sections' in row ? row.sections?.flatMap(s=>s.refs) ?? [] : [])];
+      const refs = [...row.refs,...('context' in row ? row.sections?.flatMap(s=>s.refs) ?? [] : [])];
       for (const ref of refs) if (!sources.has(ref.sourceId)) error(key,'缺少来源 '+ref.sourceId);
     }
     if (release && 'visibility' in row && (row.visibility!=='public' || row.type==='demo')) error(key,'不可公开或演示来源');
@@ -93,6 +102,20 @@ export function validate(value: unknown, base: Pack = emptyPack(), release = fal
   for (const link of full.listening_links) {
     if (nodes.get(link.workId)?.type!=='Work' || link.catalogId>(link.catalog==='qe'?160:229)) error('listening_links/'+link.id,'作品或曲库编号无效');
   }
+  for(const c of full.clips){
+    const key='clips/'+c.id;
+    const link=full.listening_links.find(l=>l.id===c.linkId&&l.catalog==='qe');
+    const recording=link&&tracks(link.catalogId)[c.part-1];
+    if(!link||!recording||!recording.duration||c.start>=(c.end??recording.duration)||(c.end??0)>recording.duration)error(key,'录音或时间范围无效');
+    if(c.nawmLinkId&&!full.listening_links.some(l=>l.id===c.nawmLinkId&&l.catalog==='nawm8'&&l.workId===link?.workId&&l.mapping==='confirmed'))error(key,'选段关联无效');
+  }
+  for(const s of full.scores){
+    if(s.knowledgeIds.some(id=>!nodes.has(id))||s.clipId&&!full.clips.some(c=>c.id===s.clipId))error('scores/'+s.id,'谱例关联无效');
+    if(s.asset&&(!s.license||!s.credit))error('scores/'+s.id,'须填写公开授权与署名');
+  }
+  for(const t of full.templates){
+    if(t.eraIds?.some(id=>!eras.some(e=>e.id===id))||new Set(t.sections.map(s=>s.kind)).size!==t.sections.length)error('templates/'+t.id,'范围无效或题型重复');
+  }
   if (errors.size) throw Error('无效记录 '+errors.size+'\n'+Array.from(errors,([key,issues])=>key+' · '+issues.join(' / ')).join('\n'));
   return batch;
 }
@@ -111,6 +134,7 @@ export function releasePack(draft: Pack, selected: string[], base: Pack) {
 export let previewActive = false;
 export function loadLibrary() {
   try {
+    if(sessionStorage.getItem(previewKey+'-owner')!==previewOwner())sessionStorage.removeItem(previewKey);
     const preview=sessionStorage.getItem(previewKey);
     if (preview) {
       const merged=merge(published,validate(JSON.parse(preview),published,true));

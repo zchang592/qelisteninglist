@@ -1,3 +1,4 @@
+import { ArchivePlayer } from '../components/Media';
 import { Account } from '../components/Account';
 import { StudyStats, Daily } from '../components/Records';
 import { Link } from 'react-router-dom';
@@ -80,6 +81,7 @@ export function Archive() {
         </div>
       </div>
     </section>
+    <div className="container"><ArchivePlayer/></div>
     <div className="container archive-links">
       <section>
         <Icon name="headphones" size={28}/>

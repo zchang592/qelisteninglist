@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { chapterNumber, chapterPath, type Chapter, type HistoricalEvent } from '../data';
 import { Sources } from './Sources';
+import { relatedAudio } from '../lib/labs';
 import { useStudy } from '../lib/study';
 import { node } from '../data';
 import { Icon } from './Icon';
@@ -39,6 +40,7 @@ export function KnowledgeList({ entries }: {
   return <ul className="knowledge-list">
     {entries.map((entry) => {
       const item = node(entry.id);
+      const audio=relatedAudio(item.id);
       const priority = {remember:'必须记住',understand:'应该理解',identify:'建议辨认',extend:'扩展知识'};
       return <li key={entry.id}>
       {entry.dates && <span className="eyebrow" lang="en">{entry.dates}</span>}
@@ -51,6 +53,7 @@ export function KnowledgeList({ entries }: {
       <div className="controls">
         <Link className="text-link" to={'/training/memory?node='+item.id}>训练 →</Link>
         <Link className="text-link" to={'/training/civilization?node='+item.id}>关联图谱</Link>
+        {audio&&<Link className="text-link" to={'/listening?qe='+audio.qe}>相关聆听</Link>}
         <button className="plain text-link" aria-pressed={stars.includes(item.id)} onClick={()=>toggleStar(item.id)}>{stars.includes(item.id)?'已收藏':'收藏'}</button>
       </div>
     </li>})}

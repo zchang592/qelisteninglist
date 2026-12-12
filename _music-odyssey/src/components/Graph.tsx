@@ -4,6 +4,7 @@ import { chapterPath, knowledge, node, relationships, type Era } from '../data';
 import type { Knowledge } from '../data/model';
 import { mastery, normalize, progressKey } from '../lib/practice';
 import { useStudy } from '../lib/study';
+import { relatedAudio } from '../lib/labs';
 import { Sources } from './Sources';
 
 export function Graph({ pool, eras, initial }: { initial: string; pool: Knowledge[]; eras: Era[] }) {
@@ -72,6 +73,7 @@ export function Graph({ pool, eras, initial }: { initial: string; pool: Knowledg
         {center.composerId && <p>作曲家 · {node(center.composerId).title}</p>}
         {neighbors.length===0 && <p>尚无已核对的直接关联，可切换节点或阅读本章。</p>}
         <Sources refs={center.refs}/>
+        {relatedAudio(center.id)&&<Link className="text-link" to={'/listening?qe='+relatedAudio(center.id)?.qe}>相关聆听 →</Link>}
         {edges.map(edge => <div key={edge.id}>
           <p>{edge.basis === 'study' ? '学习关联' : '历史关联'} · {node(edge.from).title} / {edge.kind} / {node(edge.to).title}</p>
           <p>{edge.note}</p><Sources refs={edge.refs}/>

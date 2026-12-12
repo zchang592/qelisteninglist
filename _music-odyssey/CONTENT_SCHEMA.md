@@ -23,3 +23,12 @@ git push origin HEAD:main
 发布文件仅包含原创整理及可公开来源定位。请保留教材、原始笔记、个人备份和未审核内容在仓库外。
 
 人物按资料中承担的角色区分。Composer 可作为作品的 composerId，Performer 通过有来源的关系关联演出或录音。两者均可记录出生和逝世年份。NAWM 同一编号下的子选段分别使用稳定 ID，保留 catalogId 的整数部分，完整编号及字母写入 excerpt。
+
+## 训练扩展
+
+1.0 新增可选数组。参见 [训练样本包](public/practice-example.json)，可在已含第十版专题的工作区试读。保留来源、稳定 ID、审核状态和版本。增量导入仍走同一校验、冲突预览和导出流程。
+
+- clips 的 linkId 指向 QE 映射，part 从 1 开始，对应原始录音列表。start/end 单位为秒。未给截点时采用录音边界。nawmLinkId 需人工核对具体选段，不能仅按作品关联。公开前核对版本、出处、难度和听辨提示。
+- scores 必须提供知识点、来源、位置、题干、线索、参考答案和难度。无 asset 即文字题。公开文件只允许 scores/ 下已去除答案提示的 PNG、WebP、JPG 或 PDF，需填写 license 和 credit。不得将私有上传、整本教材或未授权谱例加入 public。用 clipId 衔接同一作品的听辨。
+- questions 可附 rubric。Essay、Comparison、Why、How、Short answer 等使用自评，参考要点在答后展示。
+- templates 使用 sections 指定题型、题数、每题分值，rules 指定分钟、播放次数、片段秒数、返回和暂停。可用 chapterIds、eraIds 限定范围。全部模板为自主训练，正式考试范围待确认。
